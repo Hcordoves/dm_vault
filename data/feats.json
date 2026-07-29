@@ -1,1 +1,1217 @@
-[{"slug": "ace-driver", "name": "Ace Driver", "desc": "You are a virtuoso of driving and piloting vehicles, able to push them beyond their normal limits and maneuver them with fluid grace through hazardous situations. You gain the following benefits:", "prerequisite": "Prerequisite: Proficiency with a type of vehicle", "effects_desc": ["You gain an expertise die on ability checks made to drive or pilot a vehicle.", "While piloting a vehicle, you can use your reaction to take the Brake or Maneuver vehicle actions.", "A vehicle you load can carry 25% more cargo than normal.", "Vehicles you are piloting only suffer a malfunction when reduced to 25% of their hit points, not 50%. In addition, when the vehicle does suffer a malfunction, you roll twice on the maneuver table and choose which die to use for the result.", "Vehicles you are piloting gain a bonus to their Armor Class equal to half your proficiency bonus.", "When you Brake, you can choose to immediately stop the vehicle without traveling half of its movement speed directly forward."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "athletic", "name": "Athletic", "desc": "Your enhanced physical training grants you the following benefits:", "prerequisite": null, "effects_desc": ["Your Strength or Dexterity score increases by 1, to a maximum of 20.", "When you are prone, standing up uses only 5 feet of your movement (instead of half).", "Your speed is not halved from climbing.", "You can make a running long jump or a running high jump after moving 5 feet on foot (instead of 10 feet)."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "attentive", "name": "Attentive", "desc": "Always aware of your surroundings, you gain the following benefits:", "prerequisite": null, "effects_desc": ["When rolling initiative you gain a +5 bonus.", "You can only be surprised if you are unconscious. A creature attacking you does not gain advantage from being hidden from you or unseen by you."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "battle-caster", "name": "Battle Caster", "desc": "You're comfortable casting, even in the chaos of battle.", "prerequisite": "Requires the ability to cast at least one spell of 1st-level or higher", "effects_desc": ["You gain a 1d6 expertise die on concentration checks to maintain spells you have cast.", "While wielding weapons and shields, you may cast spells with a seen component.", "Instead of making an opportunity attack with a weapon, you may use your reaction to cast a spell with a casting time of 1 action. The spell must be one that only targets that creature."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "boundless-reserves", "name": "Boundless Reserves", "desc": "You have learned to harness your inner vitality to replenish your ki. You gain the following benefits:", "prerequisite": "*Wisdom 13 or higher and the Ki class feature*", "effects_desc": ["* Increase your Wisdom score by 1, to a maximum of 20.", "* When you start your turn and have no ki points remaining, you can use a reaction to spend one Hit Die. Roll the die and add your Constitution modifier to it. You regain expended ki points equal to up to half the total (minimum of 1). You can never have more ki points than the maximum for your level. Hit Dice spent using this feat can't be used to regain hit points during a short rest. You regain spent Hit Dice as normal."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "brutal-attack", "name": "Brutal Attack", "desc": "After making a melee attack, you may reroll any weapon damage and choose the better result. This feat can be used no more than once per turn.", "prerequisite": null, "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "bull-rush", "name": "Bull Rush", "desc": "Your headlong rush devastates your foes.\nAfter dashing (with the Dash Action) at least ten feet towards a foe, you may perform a bonus action to select one of the following options.\nAttack. Make one melee weapon attack, dealing an extra 5 damage on a hit.\nShove. Use the Shove maneuver, pushing the target 10 feet directly away on a success.", "prerequisite": null, "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "combat-thievery", "name": "Combat Thievery", "desc": "You know how to trade blows for more than inflicting harm.", "prerequisite": null, "effects_desc": ["You gain proficiency with the Deceptive Stance and Painful Pickpocket maneuvers, and do not have to spend exertion to activate them.", "You gain an expertise die on Sleight of Hand checks."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "covert-training", "name": "Covert Training", "desc": "You have absorbed some of the lessons of the world of spies, criminals, and others who operate in the shadows. You gain the following benefits:", "prerequisite": null, "effects_desc": ["You gain proficiency with thieves' tools, the poisoner's kit, or a rare weapon with the stealthy property.", "You gain two skill tricks of your choice from the rogue class."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "crafting-expert", "name": "Crafting Expert", "desc": "You have devoted time to studying and practicing the art of crafting, gaining the following benefits:\nThis feat can be selected multiple times, choosing a different type of crafted item each time.", "prerequisite": null, "effects_desc": ["Choose one of the following types of crafted item: armor, engineered items, potions, rings and rods, staves and wands, weapons, wondrous items. You gain advantage on checks made to craft, maintain, and repair that type of item.", "You gain an expertise die on checks made to craft, maintain, and repair items.", "You gain proficiency with two tools of your choice."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "crossbow-expertise", "name": "Crossbow Expertise", "desc": "Crossbows are lethal in your hands.", "prerequisite": null, "effects_desc": ["Crossbows you wield do not have the loading quality.", "You do not suffer disadvantage when attacking creatures adjacent to you.", "If you take the attack action while wielding a hand crossbow in your off-hand, you may use your bonus action to attack with it."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "deadeye", "name": "Deadeye", "desc": "Your natural talent or skill makes you lethal with a ranged weapon.", "prerequisite": "Prerequisite: 8th level or higher", "effects_desc": ["You gain proficiency with the Farshot Stance and Ricochet maneuvers, and do not have to spend exertion to activate them.", "Cover does not grant your targets an AC bonus when you make attacks against them with a ranged weapon.", "Before making an attack with a ranged weapon you are proficient with, you may choose to forgo your proficiency bonus on the attack roll, applying twice your proficiency bonus to damage instead."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "deflector", "name": "Deflector", "desc": "Your lightning reflexes make you hard to hit.\nYou may expend your reaction to increase your AC by an amount equal to your proficiency bonus against an attack targeting you in melee.\nThis feat can only be used while holding a finesse weapon that you're proficient with.", "prerequisite": "Prerequisite: Dexterity 13 or higher", "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "destinys-call", "name": "Destiny's Call", "desc": "You are more in tune with the nature of who you truly are and what you can become.", "prerequisite": null, "effects_desc": ["An ability score of your choice increases by 1.", "When you gain inspiration through your destiny's source of inspiration, you can choose one party member within 30 feet of you. That party member gains inspiration if they don't have it already. Once you inspire a party member in this way, you can't use this feature again on that party member until you finish a long rest."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "diehard", "name": "Diehard", "desc": "You are difficult to wear down and kill. You gain the following benefits:", "prerequisite": "*Constitution 13 or higher*", "effects_desc": ["* Increase your Constitution score by 1, up to a maximum of 20.", "* You have advantage on saving throws against effects that cause you to suffer a level of exhaustion.", "* You have advantage on death saving throws."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "dual-wielding-expert", "name": "Dual-Wielding Expert", "desc": "You are a whirlwind of steel.", "prerequisite": null, "effects_desc": ["Wielding a weapon in each hand grants you a +1 bonus to AC.", "You may dual-wield any two weapons without the two-handed quality.", "You can sheathe or unsheathe two weapons as part of your movement action."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "dungeoneer", "name": "Dungeoneer", "desc": "You've honed your senses to subterranean danger and opportunity.", "prerequisite": null, "effects_desc": ["You have advantage on checks made to detect hidden openings, passages, or doors.", "You have advantage on saving throws made against traps and resistance to any damage they inflict.", "Your travel speed does not adversely affect your passive perception score."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "empathic", "name": "Empathic", "desc": "You have a heightened awareness of the feelings and motivations of those around you.", "prerequisite": null, "effects_desc": ["Your Wisdom or Charisma score increases by 1.", "You gain an expertise die on Insight checks made against other creatures.", "When using a social skill and making a Charisma check against another creature, you score a critical success on a roll of 19–20."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "fear-breaker", "name": "Fear Breaker", "desc": "You have a habit of snatching victory from the jaws of defeat. You gain the following benefits:", "prerequisite": null, "effects_desc": ["You gain proficiency with the Victory Pose maneuver and do not have to spend exertion to activate it. In addition, you may use this maneuver with up to three different weapons you select instead of just one, and affect allies within 60 feet.", "An ally affected by your Victory Pose gains an expertise die on their next saving throw against fear, and if they are rattled the condition ends for them."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "floriographer", "name": "Floriographer", "desc": "You have studied the secret language of Floriography. You gain the following benefits:", "prerequisite": "*Proficiency in one of the following skills: Arcana, History, or Nature*", "effects_desc": ["* Increase your Intelligence or Wisdom score by 1, to a maximum of 20.", "* You learn Floriography, the language of flowers. Similar to Druidic and Thieves' Cant, Floriography is a secret language often used to communicate subtle ideas, symbolic meaning, and even basic messages. Floriography is conveyed through the combinations of colors, styles, and even types of flowers in bouquets, floral arrangements, and floral illustrations, often with a gift-giving component.", "* Your fluency with the subtle messages in floral displays gives you a keen eye for discerning subtle or hidden messages elsewhere. You have advantage on Intelligence (Investigation) and Wisdom (Insight) checks to notice and discern hidden messages of a visual nature, such as the runes of a magic trap or the subtle hand signals passing between two individuals."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "forest-denizen", "name": "Forest Denizen", "desc": "You are familiar with the ways of the forest. You gain the following benefits:", "prerequisite": "*N/A*", "effects_desc": ["* Increase your Wisdom score by 1, to a maximum of 20.", "* You can discern if a plant or fungal growth is safe to eat.", "* You learn to speak, read, and write Sylvan.", "* You have advantage on Strength (Athletics) and Dexterity (Acrobatics) checks you make to escape from being grappled or restrained as long as you are being grappled or restrained by nonmagical vegetation or a beast's action such as a giant frog's bite or a spider's web."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "fortunate", "name": "Fortunate", "desc": "Be it the gods, fate, or dumb luck, something is looking out for you.\nYou may choose to invoke your luck to do the following:\nMultiple creatures with the Fortunate feat may invoke luck. If this occurs, the result is resolved as normal.\nYou may invoke your luck up to three times per long rest.", "prerequisite": null, "effects_desc": ["Before determining the result of an attack roll, an ability check, or a saving throw, roll a second d20 and select which die to use. If you have disadvantage, you may instead spend a fate point to choose one of the d20 rolls and reroll it.", "Before determining the result of an attack made against you, roll a second d20 and select which die to use."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "friend-of-the-forest", "name": "Friend of the Forest", "desc": "After spending some time in forests, you have attuned yourself to the ways of the woods and the creatures in it.  ", "prerequisite": "*N/A*", "effects_desc": ["* You learn the *treeheal* (see the Magic and Spells chapter) cantrip and two other druid cantrips of your choice.", "* You also learn the *speak with animals* spell and can cast it once without expending a spell slot. Once you cast it, you must finish a short or long rest before you can cast it in this way again. Your spellcasting ability for these spells is Wisdom."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "giant-foe", "name": "Giant Foe", "desc": "Your experience fighting giants, such as ogres, trolls, and frost giants, has taught you how to avoid their deadliest blows and how to wield mighty weapons to better combat them. You gain the following benefits:", "prerequisite": "*A Small or smaller race*", "effects_desc": ["* Increase your Strength score by 1, to a maximum of 20.", "* If you normally have disadvantage on attack rolls made with weapons with the Heavy property due to your size, you don't have disadvantage on those attack rolls.", "* When a giant attacks you, any critical hit from it against you becomes a normal hit.", "* Whenever you make an Intelligence (History) check related to the culture or origins of a giant, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "grappler", "name": "Grappler", "desc": "You've developed the skills necessary to hold your own in close-quarters grappling. You gain the following benefits:", "prerequisite": "Prerequisite: Strength 13 or higher", "effects_desc": ["You have advantage on attack rolls against a creature you are grappling.", "You can use your action to try to pin a creature grappled by you. The creature makes a Strength or Dexterity saving throw against your maneuver DC. On a failure, you and the creature are both restrained until the grapple ends."], "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd"}, {"slug": "guarded-warrior", "name": "Guarded Warrior", "desc": "You punish foes that try to target your allies.", "prerequisite": null, "effects_desc": ["Your successful opportunity attacks reduce a creature's speed to 0 until the end of the turn.", "You may use your reaction to make a melee attack against a foe that targets one of your allies with an attack.", "You may make attacks of opportunity against creatures that have taken the disengage action when they leave your threatened area."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "hardy-adventurer", "name": "Hardy Adventurer", "desc": "You can endure punishment that would break lesser beings.", "prerequisite": null, "effects_desc": ["Your maximum hitpoint total gains a bonus equal to twice your character level, increasing by 2 for each level you gain after taking this feat.", "During a short rest, you regain 1 additional hit point per hit die spent to heal."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "harrier", "name": "Harrier", "desc": "You have learned to maximize the strategic impact of your misty step. You appear in a flash and, while your foe is disoriented, attack with deadly precision. You gain the following benefits:", "prerequisite": "*The Shadow Traveler shadow fey trait or the ability to cast the* misty step *spell*", "effects_desc": ["* Increase your Strength or Dexterity score by 1, to a maximum of 20.", "* When you use your Shadow Traveler trait or cast misty step, you have advantage on the next attack you make before the end of your turn."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "heavily-outfitted", "name": "Heavily Outfitted", "desc": "You have learned to fight in heavy armor", "prerequisite": "Requires proficiency with medium armor", "effects_desc": ["Raise your Strength attribute by 1, up to the attribute cap of 20.", "Learn the heavy armor proficiency."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "heavy-armor-expertise", "name": "Heavy Armor Expertise", "desc": "Plate and chain are your fortress.", "prerequisite": "Requires proficiency with heavy armor", "effects_desc": ["Raise your Strength attribute by 1, up to the attribute cap of 20.", "You reduce incoming physical (piercing, slashing, or bludgeoning) damage by 3 so long as you are wearing heavy armor. This bonus is negated if the damage is dealt by a magical weapon."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "heraldic-training", "name": "Heraldic Training", "desc": "You have studied the specialized techniques used by the divine agents known as heralds. You gain the following benefits:", "prerequisite": null, "effects_desc": ["You gain proficiency in your choice of one martial weapon, one rare weapon, or shields.", "You gain two divine lessons of your choice from the herald class."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "idealistic-leader", "name": "Idealistic Leader", "desc": "The strength of your principles inspires others to follow you with impressive dedication that makes up for whatever your stronghold lacks. You gain the following benefits:", "prerequisite": null, "effects_desc": ["Any stronghold you have or buy that is of frugal quality is automatically upgraded to average quality at no additional cost.", "You gain a new follower for every 50 staff you have in your stronghold, rather than every 100 staff.", "When you fulfill your destiny, choose a number of followers equal to your proficiency bonus. Each is upgraded to their most expensive version."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "inner-resilience", "name": "Inner Resilience", "desc": "Your internal discipline gives you access to a small pool of ki points. You gain the following benefits:", "prerequisite": "*Wisdom 13 or higher*", "effects_desc": ["* Increase your Wisdom score by 1, to a maximum of 20", "* You have 3 ki points, which you can spend to fuel the Patient Defense or Step of the Wind features from the monk class. When you spend a ki point, it is unavailable until you finish a short or long rest, at the end of which you draw all of your expended ki back into yourself. You must spend at least 30 minutes of the rest meditating to regain your ki points", "* If you already have ki points, your ki point maximum increases by 3 instead."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "intuitive", "name": "Intuitive", "desc": "You've trained your powers of observation to nearly superhuman levels.", "prerequisite": null, "effects_desc": ["Raise your Intelligence or Wisdom attribute by 1, up to the attribute cap of 20.", "You can read lips. You understand what a creature is saying If you are able to see its vocal apparatus while it speaks in a language you know.", "Increase your passive perception and investigation scores by +5."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "keen-intellect", "name": "Keen Intellect", "desc": "Your mind is a formidable weapon.", "prerequisite": null, "effects_desc": ["Raise your Intelligence attribute by 1, up to the attribute cap of 20.", "With perfect clarity, you can recall anything that you've seen, read, or heard in the past, as far back as 1 week per point of your intelligence modifier.", "You can instantly locate true north.", "You precisely know the time without the need for a clock."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "lightly-outfitted", "name": "Lightly Outfitted", "desc": "You've learned to fight in light armor.", "prerequisite": null, "effects_desc": ["Raise your Strength or Dexterity Attribute by 1, up to the attribute cap of 20.", "Learn the light armor proficiency."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "linguistics-expert", "name": "Linguistics Expert", "desc": "Your gift for languages borders on the supernatural.", "prerequisite": null, "effects_desc": ["Raise your Intelligence attribute by 1, up to the attribute cap of 20.", "Select three languages and gain the ability to read, write, and speak them.", "By spending an hour, you can develop a cipher that you are able to teach to others. Anyone who knows the cipher can encode and read hidden messages made with it; the apparent text must be at least four times longer than the hidden message. Other creatures can detect the presence of the cipher if they spend a minute examining it and succeed on an Investigation check against a DC equal to 8 + your proficiency bonus + your Intelligence modifier. If the check succeeds by 5 or more, they can read the hidden message."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "martial-scholar", "name": "Martial Scholar", "desc": "You have taken the time to learn some advanced combat techniques. You gain the following benefits:", "prerequisite": "Prerequisite: Proficiency with at least one martial weapon", "effects_desc": ["You gain proficiency in a combat tradition of your choice.", "You learn two combat maneuvers from a combat tradition you know. If you don't already know any combat maneuvers, both must be 1st degree. Combat maneuvers gained from this feat do not count toward the maximum number of combat maneuvers you know.", "Your exertion pool increases by 3. If you do not have an exertion pool, you gain an exertion pool with 3 exertion, regaining your exertion whenever you finish a short or long rest."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "medium-armor-expert", "name": "Medium Armor Expert", "desc": "Medium armor is like a second skin for you.", "prerequisite": "Requires proficiency with medium armor.", "effects_desc": ["You do not suffer disadvantage on stealth checks while wearing medium armor.", "The maximum Dexterity modifier you can add to your Armor Class increases from 2 to 3 when you are wearing medium armor."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "moderately-outfitted", "name": "Moderately Outfitted", "desc": "", "prerequisite": "Requires proficiency with light armor", "effects_desc": ["Raise your Strength or Dexterity Attribute by 1, up to the attribute cap of 20.", "Learn the medium armor and shield proficiencies."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "monster-hunter", "name": "Monster Hunter", "desc": "You are a peerless slayer of beasts most foul. You gain the following benefits:", "prerequisite": "Prerequisite: Proficiency with Survival, 8th level or higher", "effects_desc": ["You gain an expertise die on checks made to learn information about the Legends and Lore of a creature you can see.", "You learn the altered strike cantrip.", "You gain proficiency with the Douse maneuver and do not have to spend exertion to activate it.", "You gain the tracking skill specialty in Survival."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "mounted-warrior", "name": "Mounted Warrior", "desc": "You fight as if you were born to the saddle.", "prerequisite": null, "effects_desc": ["You gain proficiency with the Lancer Strike maneuver and do not have to spend exertion to activate it.", "Attacks targeting your mount target you instead, if you choose.", "Your mount gains Evasion, as per the 7th level rogue class feature, while you are riding it."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "mystical-talent", "name": "Mystical Talent", "desc": "You've learned to channel the spark of magic in you.", "prerequisite": null, "effects_desc": ["Select a spell list and learn 2 of its cantrips.", "From the same list, select a 1st level spell. Without expending a spell slot, you may cast this spell once per long rest. Additionally, you may cast this spell using spell slots of the same level.", "The spellcasting ability for these spells is the same as the spellcasting class from which the spells are drawn."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "natural-warrior", "name": "Natural Warrior", "desc": "The urge to fight runs hot in your veins and you take to battle naturally. You gain the following benefits:", "prerequisite": null, "effects_desc": ["Your Speed increases by 5 feet.", "When making an Acrobatics or Athletics check during combat, you can choose to use your Strength or Dexterity modifier for either skill.", "You gain proficiency with the Bounding Strike maneuver and do not have to spend exertion to activate it.", "You can roll 1d4 in place of your normal damage for unarmed strikes. When rolling damage for your unarmed strikes, you can choose to deal bludgeoning, piercing, or slashing damage."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "part-of-the-pack", "name": "Part of the Pack", "desc": "Wolves are never seen to be far from your side and consider you to be a packmate. You gain the following benefits:", "prerequisite": "*Proficiency in the Animal Handling skill*", "effects_desc": ["* Through growls, barks, and gestures, you can communicate simple ideas with canines. For the purposes of this feat, a \"canine\" is any beast with dog or wolf-like features. You can understand them in return, though this is often limited to knowing the creature's current or most recent state, such as \"hungry\", \"content\", or \"in danger.\"", "* As an action, you can howl to summon a wolf to assist you. The wolf appears in 1d4 rounds and remains within 50 feet of you until 1 hour elapses or until it dies, whichever occurs first. You can't control the wolf, but it doesn't attack you or your companions. It acts on its own initiative, and it attacks creatures attacking you or your companions. If you are 5th level or higher, your howl summons a number of wolves equal to your proficiency bonus. When your howl summons multiple wolves, you have a 50 percent chance that one of the wolves is a dire wolf instead. Your summoned pack can have no more than one dire wolf. While at least one wolf is with you, you have advantage on Wisdom (Survival) checks to hunt for food or to find shelter. At the GM's discretion, you may not be able to summon a wolf or multiple wolves if you are indoors or in a region where wolves aren't native, such as the middle of the sea. Once you have howled to summon a wolf or wolves with this feat, you must finish a long rest before you can do so again."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "physician", "name": "Physician", "desc": "Your mastery of mundane healing arts borders on the mystical.", "prerequisite": null, "effects_desc": ["A dying creature regains hit points equal to your Wisdom modifier when you stabilize it using a healing satchel.", "You may grant an adjacent creature hit points equal to their highest hit die plus 1d6+4 as an action. A creature may only benefit from this ability once per long rest."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "polearm-savant", "name": "Polearm Savant", "desc": "You've honed fighting with hafted weapons, including glaives, halberds, pikes, quarterstaffs, or any other similar weapons.", "prerequisite": null, "effects_desc": ["Creatures entering your threatened area provoke attacks of opportunity while you are wielding a hafted weapon.", "You may expend your bonus action to make a haft attack after taking the attack action with a hafted weapon. This attack uses the same attribute modifier as the primary attack and inflicts a d4 bludgeoning damage."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "power-caster", "name": "Power Caster", "desc": "", "prerequisite": "Requires the ability to cast one spell", "effects_desc": ["Double the range on any spells you cast requiring an attack roll.", "Cover does not grant your targets an AC bonus when you make attacks against them with a ranged spell.", "Select and learn one cantrip requiring an attack roll from any spell list. The spellcasting ability for these spells is the same as the spellcasting class from which the spell is drawn."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "powerful-attacker", "name": "Powerful Attacker", "desc": "You reap a bloody harvest with a two-handed weapon.", "prerequisite": null, "effects_desc": ["You gain proficiency with the Cleaving Swing maneuver and do not have to spend exertion to activate it", "Before you make an attack with a heavy weapon you are proficient with, you can choose to make the attack roll with disadvantage. If the attack hits, you deal 10 extra damage."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "primordial-caster", "name": "Primordial Caster", "desc": "Your blood seethes with elemental power.\nSelect an elemental damage type (acid, cold, fire, lightning, or thunder).\nThis feat can be selected multiple times, choosing a different damage type each time.", "prerequisite": "Requires the ability to cast one spell.", "effects_desc": ["Your spells dealing that damage type ignore any damage resistance possessed by the target.", "When you cast a spell that deals damage of the chosen type, you deal 1 additional damage for every damage die with a result of 1."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "rallying-speaker", "name": "Rallying Speaker", "desc": "Your words can set even the coldest hearts ablaze.\nYou may deliver a rousing oratory that bolsters your allies. After speaking for ten minutes, you may grant temporary hit points equal to your level + your charisma modifier to up to 6 friendly creatures (including yourself) that hear and understand you within 30 feet. A creature can only gain the benefits of this feat once per long rest.", "prerequisite": "Requires Charisma 13", "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "rapid-drinker", "name": "Rapid Drinker", "desc": "Through a lifestyle of hard, competitive drinking, you’ve learned how to quaff drinks at an incredibly accelerated pace. You gain the following benefits:", "prerequisite": "*N/A*", "effects_desc": ["* You can drink a potion as a Bonus action, instead of as an action.", "* You have advantage on any saving throws triggered by ingesting an alcoholic or dangerous substance."], "document__slug": "taldorei", "document__title": "Critical Role: Tal’Dorei Campaign Setting", "document__url": "https://https://greenronin.com/blog/2017/09/25/ronin-round-table-integrating-wizards-5e-adventures-with-the-taldorei-campaign-setting/"}, {"slug": "resonant-bond", "name": "Resonant Bond", "desc": "You lose resonance with an item if another creature attunes to it or gains resonance with it. You can also voluntarily end the resonance by focusing on the item during a short rest, or during a long rest if the item is not in your possession.", "prerequisite": "You're able to form a greater bond with magic items. During a short rest, you can focus on a non-consumable magic item and create a unique bond with it called resonance. You can have resonance with only one item at a time. Attempting to resonate with another item fails until you end the resonance with your current item. When you resonate with an item, you gain the following benefits:", "effects_desc": ["If the resonant item requires attunement and you meet the prerequisites to do so, you become attuned to the item. If you don't meet the prerequisites, both the attunement and resonance with the item fails. This attunement doesn't count toward the maximum number of items you can be attuned to. Unlike other attuned items, your attunement to this item doesn't end from being more than 100 feet away from it for 24 hours.", "As a bonus action, you can summon a resonant item, which appears instantly in your hand so long as it is located on the same plane of existence. You must have a free hand to use this feature and be able to hold the item. Once you summon the item in this way, you can't do so again until you finish a short or long rest.", "If the resonant item is sentient, you have advantage on Charisma checks and saving throws made when resolving a conflict with the item.", "If the resonant item is an artifact, you can ignore the effects of one minor detrimental property."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "rimecaster", "name": "Rimecaster", "desc": "You are from an area with a cold climate and have learned to adapt your magic to reflect your heritage. You gain the following benefits:", "prerequisite": "*A race or background from a cold climate and the ability to cast at least one spell*", "effects_desc": ["* When you cast a spell that deals damage, you can use a reaction to change the type of damage the spell deals to cold damage.", "* When you cast a spell that deals cold damage, you gain resistance to cold damage until the start of your next turn. If you already have resistance to cold damage, you are immune to cold damage until the start of your next turn instead."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "rite-master", "name": "Rite Master", "desc": "You have delved into ancient mysteries.\nWhen you acquire this feat, select from the bard, cleric, druid, herald, sorcerer, warlock, or wizard spell list and choose two 1st level spells with the ritual tag, which are entered into your ritual book. These spells use the same casting attribute as the list from which they were drawn.\nWhen you discover spells in written form from your chosen spell list, you may add them to you your ritual book by spending 50 gp and two hours per level of the spell. In order to copy spells in this manner, they cannot be greater than half your character level, rounding up.\nYou may cast any spells in your ritual book as rituals so long as the book is in your possession.", "prerequisite": "Requires intelligence or Wisdom 13 or higher", "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "shield-focus", "name": "Shield Focus", "desc": "A shield is a nearly impassable barrier in your hands.", "prerequisite": null, "effects_desc": ["Using your shield, you may expend your bonus action to make a shove maneuver against an adjacent creature when you take the attack action.", "When you have a shield in your hand, you may apply its AC bonus to dexterity saves made against effects that target you.", "While wielding a shield, you may expend your reaction following a successful Dexterity saving throw to take no damage from a spell or effect."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "skillful", "name": "Skillful", "desc": "Your versatility makes you an asset in nearly any situation.\nLearn three skills, languages, or tool proficiencies in any combination. If you already have proficiency in a chosen skill, you instead gain a skill specialty with that skill.", "prerequisite": null, "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "skirmisher", "name": "Skirmisher", "desc": "You are as swift and elusive as the wind.", "prerequisite": null, "effects_desc": ["Any form of movement you possess is increased by 10 feet.", "Difficult terrain does not impede your movement when you have taken the dash action.", "Your attacks prevent creatures from making opportunity attacks against you."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "sorcerous-vigor", "name": "Sorcerous Vigor", "desc": "When your magical reserves are low, you can call on your lifeforce to fuel your magic.", "prerequisite": "*Charisma 13 or higher and the Sorcery Points class feature*", "effects_desc": ["* Increase your Charisma score by 1, to a maximum of 20.", "* When you start your turn and have no sorcery points remaining, you can use a reaction to spend one Hit Die. Roll the die and add your Constitution modifier to it. You regain expended sorcery points equal to up to half the total (minimum of 1). You can never have more sorcery points than the maximum for your level. Hit Dice spent using this feat can't be used to regain hit points during a short rest. You regain spent Hit Dice as normal."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "spellbreaker", "name": "Spellbreaker", "desc": "You are a terrifying foe to enemy spellcasters.", "prerequisite": null, "effects_desc": ["You gain proficiency with the Purge Magic maneuver and do not have to spend exertion to activate it.", "Targets forced to make concentration checks as a result of damage you deal suffer disadvantage.", "You gain magic resistance against all spells cast within 30 feet of you."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "stalker", "name": "Stalker", "desc": "You are an expert at hunting prey. You are never more at home than when on a hunt, and your quarry rarely escapes you. You gain the following benefits:", "prerequisite": "*N/A*", "effects_desc": ["* You gain proficiency in the Stealth and Survival skills.", "* You have advantage on Wisdom (Survival) checks made to track a creature you have seen in the past 24 hours."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "stalwart", "name": "Stalwart", "desc": "You can quickly recover from injuries that leave lesser creatures broken.", "prerequisite": null, "effects_desc": ["Raise your Constitution attribute by 1, up to the attribute cap of 20.", "You regain an additional number of hit points equal to double your Constitution modifier (minimum 2) whenever you roll a hit die to regain hit points."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "stealth-expert", "name": "Stealth Expert", "desc": "The shadows embrace you as if you were born to them.", "prerequisite": "Requires Dexterity 13 or higher", "effects_desc": ["When lightly obscured, you may attempt the hide action.", "You remain hidden after missing a ranged attack.", "Your Wisdom (Perception) checks are not adversely affected by dim light."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "street-fighter", "name": "Street Fighter", "desc": "You've left a trail of broken opponents in the back alleys and barrooms of your home.", "prerequisite": null, "effects_desc": ["Raise your Strength or Constitution attribute by 1, up to the attribute cap of 20.", "You can roll 1d4 in place of your normal damage for unarmed strikes.", "Learn the improvised weapons proficiency.", "You may expend your bonus action to attempt the Grapple maneuver on an enemy you've hit with an unarmed or improvised weapon attack."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "stunning-sniper", "name": "Stunning Sniper", "desc": "You have mastered the use of ranged weapons to cripple your target from a distance.", "prerequisite": "*Proficiency with a ranged weapon*", "effects_desc": ["* When you score a critical hit on a ranged attack roll, you can stun the target until the start of your next turn instead of doubling the damage."], "document__slug": "toh", "document__title": "Tome of Heroes", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/"}, {"slug": "surgical-combatant", "name": "Surgical Combatant", "desc": "Your knowledge of anatomy and physiology is a boon to your allies and a bane to your foes. You gain the following benefits:", "prerequisite": null, "effects_desc": ["You gain proficiency with the Dangerous Strikes maneuver and do not have to spend exertion to activate it.", "You gain proficiency in Medicine. If you are already proficient, you instead gain an expertise die.", "You gain an expertise die on Medicine checks made to diagnose the cause of or treat wounds."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "survivor", "name": "Survivor", "desc": "You use every last ounce of energy to survive, even in the worst of circumstances.", "prerequisite": null, "effects_desc": ["When you are reduced to 0 or fewer hit points, you can use your reaction to move up to your Speed before falling unconscious. Moving in this way doesn't provoke opportunity attacks.", "On the first turn that you start with 0 hit points and must make a death saving throw, you make that saving throw with advantage.", "When you take massive damage that would kill you instantly, you can use your reaction to make a death saving throw. If the saving throw succeeds, you instead fall unconscious and are dying.", "Medicine checks made to stabilize you have advantage.", "When a creature successfully stabilizes you, at the start of your next turn you regain 1 hit point. Once you have used this feature, you can't use it again until you finish a long rest."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "swift-combatant", "name": "Swift Combatant", "desc": "You are naturally quick and use that to your advantage in battle. You gain the following benefits:", "prerequisite": "Prerequisite: 8th level or higher", "effects_desc": ["Your Speed increases by 5 feet.", "You gain proficiency with the Charge, Rapid Drink, and Swift Stance maneuvers, and do not have to spend exertion to activate them."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "tactical-support", "name": "Tactical Support", "desc": "Your tactical expertise gives your allies an edge in combat.", "prerequisite": null, "effects_desc": ["When using the Help action to aid an ally in attacking a creature, the targeted creature can be up to 30 feet away instead of 5 feet.", "If an ally benefiting from your Help action scores a critical hit on the targeted creature, you can use your reaction to make a single weapon attack against that creature. Your attack scores a critical hit on a roll of 19–20. If you already have a feature that increases the range of your critical hits, your critical hit range for that attack is increased by 1 (maximum 17–20).", "When a creature is damaged by an attack that was aided by the use of your Help action, you don't provoke opportunity attacks from that creature until the end of your next turn."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "tenacious", "name": "Tenacious", "desc": "", "prerequisite": "Choose an attribute and raise it by 1, up to the attribute cap of 20, and become proficient with saving throws using the selected attribute.", "effects_desc": [], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "thespian", "name": "Thespian", "desc": "Your mastery of the dramatic arts is useful both on and off the stage.", "prerequisite": null, "effects_desc": ["Raise your Charisma attribute by 1, up to the attribute cap of 20.", "When adopting another persona, gain advantage on Deception and Performance checks.", "You may perfectly mimic the voice or sounds of another creature. A creature with a reason to be suspicious may attempt a Wisdom (Insight) check opposed by your Charisma (Deception) to see through your ruse."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "weapons-specialist", "name": "Weapons Specialist", "desc": "Nearly any weapon is lethal in your hands.", "prerequisite": null, "effects_desc": ["Raise your Strength or Dexterity Attribute by 1, to the attribute cap of 20.", "Select and learn any four weapon proficiencies. Three of these must be a simple or martial weapons. The fourth choice can be a simple, martial, or rare weapon."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "well-heeled", "name": "Well-Heeled", "desc": "You can maneuver effortlessly through the corridors of power and prestige. You gain the following benefits:", "prerequisite": "Prerequisite: Prestige rating of 2 or higher", "effects_desc": ["You are treated as royalty (or as closely as possible) by most commoners and traders, and as an equal when meeting other authority figures (who make time in their schedule to see you when requested to do so).", "You have passive investments and income that allow you to maintain a high quality of living. You have a rich lifestyle and do not need to pay for it.", "You gain a second Prestige Center. This must be an area where you have spent at least a week of time."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}, {"slug": "woodcraft-training", "name": "Woodcraft Training", "desc": "You have learned to survive in the wilds, a useful skill for almost any adventurer. You gain the following benefits:", "prerequisite": null, "effects_desc": ["You gain proficiency with the herbalism kit, navigator's kit, a simple ranged weapon, or a martial ranged weapon.", "You gain two exploration knacks of your choice from the ranger class."], "document__slug": "a5e", "document__title": "Level Up Advanced 5e", "document__url": "https://a5esrd.com/a5esrd"}]
+[
+  {
+    "slug": "tireless-reveler",
+    "name": "Tireless Reveler",
+    "source": "ABH",
+    "desc": "When an ally you can see within 60 feet of yourself expends Heroic Inspiration, you can gain Heroic Inspiration if you lack it. You can use this benefit a number of times equal to your Proficiency, and you regain all expended uses when you finish a Short Rest or Long Rest.",
+    "body": "# Tireless Reveler\n\nWhen an ally you can see within 60 feet of yourself expends Heroic Inspiration, you can gain Heroic Inspiration if you lack it. You can use this benefit a number of times equal to your Proficiency, and you regain all expended uses when you finish a Short Rest or Long Rest.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "vampire-hunter",
+    "name": "Vampire Hunter",
+    "source": "ABH",
+    "desc": "You gain the following benefits.",
+    "body": "# Vampire Hunter\n\nYou gain the following benefits.\n\n\n### Adroit Escape\nYou have Advantage on checks to escape from nonmagical restraints or the Grappled condition.\n\n\n### Vitality Ward\nWhen you take Necrotic damage, you can take a Reaction to mitigate the damage. Roll a number of d6s equal to your Proficiency, and add them together. Reduce the Necrotic damage you take by this total. Once you use this benefit, you can't use it again until you finish a Short Rest or Long Rest.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "vampires-plaything",
+    "name": "Vampire's Plaything",
+    "source": "ABH",
+    "desc": "You gain the following benefits.",
+    "body": "# Vampire's Plaything\n\nYou gain the following benefits.\n\n\n### Decanting\nWhen you finish a Long Rest, you can create one Potion of Healing or an Antitoxin, as long as you have an empty vial or flask. These liquids evaporate when you finish another Long Rest.\n\n\n### Timely Retreat\nYou can take a Bonus Action to take the Dash action or the Disengage action. You can use this benefit a number of times equal to your Proficiency, and you recover all expended uses when you finish a Long Rest.\n\n\n### Vampiric Connection\nThe DM determines the fate of your former vampire master. While you and your former vampire master are on the same plane of existence, the vampire can communicate with you telepathically, and you can choose to allow the vampire to perceive through your senses.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "rune-shaper",
+    "name": "Rune Shaper",
+    "source": "BGG",
+    "desc": "You've studied the magic of Giant runes, granting you the following benefits:",
+    "body": "# Rune Shaper\n\nYou've studied the magic of Giant runes, granting you the following benefits:\n\n- You learn the comprehend languages spell. You can cast this spell without expending a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast this spell using any spell slots you have.\n- You know a number of runes equal to half your proficiency bonus (rounded down), chosen from the Rune Spells table. Whenever you finish a long rest, you can inscribe each rune you know onto one nonmagical weapon, armor, piece of clothing, or other object you touch. You temporarily learn the 1st-level spells that correspond to the runes you inscribed, as specified on the Rune Spells table, and you know those spells until you finish a long rest, when the runes fade. While you are wearing or carrying any rune-marked object, you can cast the spells associated with those runes using any spell slots you have.\nYou can also invoke a rune inscribed on an object you are wearing or carrying and cast its associated spell without expending a spell slot or using material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Your spellcasting ability for this feat is Intelligence, Wisdom, or Charisma (choose when you select this feat).\nEach time you gain a level, you can replace one of the runes you know with another one from the Rune Spells table.\nRune | Spell\n--- | ---\nCloud | Fog cloud\nDeath | Inflict wounds\nDragon | Chromatic orb\nEnemy | Disguise self\nFire | Burning hands\nFriend | Speak with animals\nFrost | Armor of Agathys\nHill | Goodberry\nJourney | Longstrider\nKing | Command\nMountain | Entangle\nStone | Sanctuary\nStorm | Thunderwave",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "strike-of-the-giants",
+    "name": "Strike of the Giants",
+    "source": "BGG",
+    "desc": "You have absorbed primeval magic that gives you an echo of the might of giants. When you take this feat, choose one of the benefits listed below. Once per turn, when you hit a target with a melee weapon attack or a ranged weapon attack using a thrown weapon, you can imbue the attack with an additional effect depending on the benefit you chose:",
+    "body": "# Strike of the Giants\n\nYou have absorbed primeval magic that gives you an echo of the might of giants. When you take this feat, choose one of the benefits listed below. Once per turn, when you hit a target with a melee weapon attack or a ranged weapon attack using a thrown weapon, you can imbue the attack with an additional effect depending on the benefit you chose:\n\n\n### Cloud Strike\nThe target takes an extra 1d4 thunder damage. If the target is a creature, it must succeed on a Wisdom saving throw, or you become invisible to it until the start of your next turn or until immediately after you make an attack roll or cast a spell.\n\n\n### Fire Strike\nThe target takes an extra 1d10 fire damage.\n\n\n### Frost Strike\nThe target takes an extra 1d6 cold damage. If the target is a creature, it must succeed on a Constitution saving throw, or its speed is reduced to 0 until the start of your next turn.\n\n\n### Hill Strike\nThe target takes an extra 1d6 damage of the weapon's type. If the target is a creature, it must succeed on a Strength saving throw or have the prone condition.\n\n\n### Stone Strike\nThe target takes an extra 1d6 force damage. If the target is a creature, it must succeed on a Strength saving throw or be pushed 10 feet from you in a straight line.\n\n\n### Storm Strike\nThe target takes an extra 1d6 lightning damage. If the target is a creature, it must succeed on a Constitution saving throw, or it has disadvantage on attack rolls until the start of your next turn.The saving throw DC for these effects equals 8 + your proficiency bonus + your Strength or Constitution modifier.You can use this feat a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "initiate-of-high-sorcery",
+    "name": "Initiate of High Sorcery",
+    "source": "Dragonlance Shadow of the Dragon Queen",
+    "desc": "You've received training from magic-users affiliated with the Mages of High Sorcery.",
+    "body": "# Initiate of High Sorcery\n\nYou've received training from magic-users affiliated with the Mages of High Sorcery.\n\nChoose one of the three moons of Krynn to influence your magic: the black moon, Nuitari; the red moon, Lunitari; or the white moon, Solinari. You learn one cantrip of your choice from the wizard spell list and two 1st-level spells based on the moon you choose, as specified in the Lunar Spells table.\n\n\n**Lunar Spells**\n\nMoon | 1st-Level Spell\n--- | ---\nNuitari | Choose two from dissonant whispers, false life, hex, and ray of sickness\nLunitari | Choose two from color spray, disguise self, feather fall, and longstrider\nSolinari | Choose two from comprehend languages, detect evil and good, protection from evil and good, and shield\n\n\nYou can cast each of the chosen 1st-level spells without a spell slot, and you must finish a long rest before you can cast them in this way again. You can also cast the spells using any spell slots you have.\n\nYour spellcasting ability for this feat's spells is Intelligence, Wisdom, or Charisma (choose when you select this feat).",
+    "category": "General",
+    "prerequisite": "Level 1; Dragonlance; Level 1; Dragonlance; Dragonlance"
+  },
+  {
+    "slug": "squire-of-solamnia",
+    "name": "Squire of Solamnia",
+    "source": "Dragonlance Shadow of the Dragon Queen",
+    "desc": "Your training in the ways of the Knights of Solamnia grants you these benefits:",
+    "body": "# Squire of Solamnia\n\nYour training in the ways of the Knights of Solamnia grants you these benefits:\n\n- Mounting or dismounting costs you only 5 feet of movement.\n- Once per turn, when you make a weapon attack roll against a creature, you can cause the attack roll to have advantage. If the attack hits, you roll a d8 and add the number rolled as a bonus to the attack's damage roll. You can use this benefit a number of times equal to your proficiency bonus, but a use is expended only if the attack hits. You regain all expended uses when you finish a long rest.\n\n\nKnights of Solamnia are only ever members of one of their organization's orders. In the course of their training, most knights begin as members of the Knights of the Crown and then move on to join other orders. Whether a character follows this path or another, they retain what they learned as a member of an order even if they join another. Characters can change what knightly order they're a part of, but they always have access to any Knight of Solamnia feats they've acquired.",
+    "category": "General",
+    "prerequisite": "Level 1; Dragonlance; Level 1; Dragonlance; Dragonlance"
+  },
+  {
+    "slug": "aberrant-dragonmark",
+    "name": "Aberrant Dragonmark",
+    "source": "Eberron Rising from the Last War",
+    "desc": "You have manifested an aberrant dragonmark. Determine its appearance and the flaw associated with it. You gain the following benefits:",
+    "body": "# Aberrant Dragonmark\n\nYou have manifested an aberrant dragonmark. Determine its appearance and the flaw associated with it. You gain the following benefits:\n\n- You learn a cantrip of your choice from the sorcerer spell list. In addition, choose a 1st-level spell from the sorcerer spell list. You learn that spell and can cast it through your mark. Once you cast it, you must finish a short or long rest before you can cast it again through the mark. Constitution is your spellcasting ability for these spells.\n- When you cast the 1st-level spell through your mark, you can expend one of your Hit Dice and roll it. If you roll an even number, you gain a number of temporary hit points equal to the number rolled. If you roll an odd number, one random creature within 30 feet of you (not including you) takes force damage equal to the number rolled. If no other creatures are in range, you take the damage.\n\n\nYou also develop a random flaw from the Aberrant Dragonmark Flaws table.\n\n\n**Aberrant Dragonmark Flaws**\n\nd8 | Flaw\n--- | ---\n1 | Your mark is a source of constant physical pain.\n2 | Your mark whispers to you. Its meaning can be unclear.\n3 | When you're stressed, the mark hisses audibly.\n4 | The skin around the mark is burned, scaly, or withered.\n5 | Animals are uneasy around you.\n6 | You have a mood swing any time you use your mark.\n7 | Your looks change slightly whenever you use the mark.\n8 | You have horrific nightmares after you use your mark.\n\n\n**Option: Greater Aberrant Powers.** At the DM's option, a character who has the Aberrant Dragonmark feat has a chance of manifesting greater power. Upon reaching 10th level, such a character has a 10 chance of gaining an epic boon from among the options in chapter 7 of the Dungeon Master's Guide. If the character fails to gain a boon, they have a 10 chance the next time they gain a level.If the character gains a boon, the DM chooses it or determines it randomly. The character also permanently loses one of their Hit Dice, and their hit point maximum is reduced by an amount equal to a roll of that die plus their Constitution modifier (minimum reduction of 1). This reduction can't be reversed by any means.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "revenant-blade",
+    "name": "Revenant Blade",
+    "source": "Eberron Rising from the Last War",
+    "desc": "You are descended from a master of the double-bladed scimitar, and some of that mastery has passed on to you. You gain the following benefits:",
+    "body": "# Revenant Blade\n\nYou are descended from a master of the double-bladed scimitar, and some of that mastery has passed on to you. You gain the following benefits:\n\n- While you are holding a double-bladed scimitar with two hands, you gain a +1 bonus to Armor Class.\n- A double-bladed scimitar has the F property when you wield it.",
+    "category": "General",
+    "prerequisite": "elf"
+  },
+  {
+    "slug": "aberrant-dragonmark",
+    "name": "Aberrant Dragonmark",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Aberrant Dragonmark\n\nYou gain the following benefits.\n\n\n### Aberrant Fortitude\nWhen you fail a Constitution saving throw, you can take a Reaction to roll 1d4 and add the number rolled to the save, potentially turning the failure into a success. Once you've used this benefit, you can't use it again until you finish a Long Rest.\n\n\n### Aberrant Magic\nYou know one cantrip of your choice from the Sorcerer spell list. Also, choose a level 1 spell from that spell list. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Short Rest or Long Rest. You can also cast this spell using any spell slots you have. Constitution is your spellcasting ability for this spell.\n\n\n### Aberrant Surge\nWhen you cast the level 1 spell from this feat, you can expend one of your Hit Point Dice and roll it. If you roll an even number, you gain a number of Temporary Hit Points equal to the number rolled. If you roll an odd number, one creature within 30 feet of you (not including you) takes Force damage equal to the number rolled. If no other creatures are in range, you take the damage.",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-detection",
+    "name": "Mark of Detection",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Detection\n\nYou gain the following benefits.\n\n\n### Deductive Intuition\nWhen you make an Intelligence (Investigation) or Wisdom (Insight) check, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Magical Detection\nYou always have the Detect Magic and Detect Poison and Disease spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).When you reach character level 3, you also always have the See Invisibility spell prepared and can cast it the same way.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Detection Spells table are added to that feature's spell list.\n**Mark of Detection Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Detect Evil and Good, Identify\n2 | Detect Thoughts, Find Traps\n3 | Clairvoyance, Nondetection\n4 | Arcane Eye, Divination\n5 | Legend Lore",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-finding",
+    "name": "Mark of Finding",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Finding\n\nYou gain the following benefits.\n\n\n### Hunter's Intuition\nWhen you make a Wisdom (Perception or Survival) check, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Finder's Magic\nYou always have the Hunter's Mark spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).When you reach character level 3, you also always have the Locate Object spell prepared and can cast it the same way.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Finding Spells table are added to that feature's spell list.\n**Mark of Finding Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Faerie Fire, Longstrider\n2 | Locate Animals or Plants, Mind Spike\n3 | Clairvoyance, Speak with Plants\n4 | Divination, Locate Creature\n5 | Commune with Nature",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-handling",
+    "name": "Mark of Handling",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Handling\n\nYou gain the following benefits.\n\n\n### Wild Intuition\nWhen you make an Intelligence (Nature) or Wisdom (Animal Handling) check, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Primal Connection\nYou always have the Animal Friendship and Speak with Animals spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).\n\n\n### Monstrous Connections\nWhen you reach character level 3, you can target a Monstrosity when you cast Animal Friendship or Speak with Animals if the creature's Intelligence score is 3 or lower.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Handling Spells table are added to that feature's spell list.\n**Mark of Handling Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Command, Find Familiar\n2 | Beast Sense, Calm Emotions\n3 | Beacon of Hope, Conjure Animals\n4 | Aura of Life, Dominate Beast\n5 | Awaken",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-healing",
+    "name": "Mark of Healing",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Healing\n\nYou gain the following benefits.\n\n\n### Medical Intuition\nWhen you make a Wisdom (Medicine) check or an ability check using a Herbalism Kit, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Healing Touch\nYou always have the Cure Wounds spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).When you reach character level 3, you also always have the Lesser Restoration spell prepared and can cast it the same way.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Healing Spells table are added to that feature's spell list.\n**Mark of Healing Spells**\n\nSpell Level | Spells\n--- | ---\n1 | False Life, Healing Word\n2 | Arcane Vigor, Prayer of Healing\n3 | Aura of Vitality, Mass Healing Word\n4 | Aura of Life, Aura of Purity\n5 | Greater Restoration",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-hospitality",
+    "name": "Mark of Hospitality",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Hospitality\n\nYou gain the following benefits.\n\n\n### Ever Hospitable\nWhen you make a Charisma (Persuasion) check or an ability check using Brewer's Supplies or Cook's Utensils, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Innkeeper's Magic\nYou always have the Purify Food and Drink and Unseen Servant spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).When you reach character level 3, you also always have the Calm Emotions spell prepared and can cast it the same way\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Hospitality Spells table are added to that feature's spell list.\n**Mark of Hospitality Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Goodberry, Sleep\n2 | Aid, Enhance Ability\n3 | Create Food and Water, Leomund's Tiny Hut\n4 | Aura of Purity, Mordenkainen's Private Sanctum\n5 | Hallow",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-making",
+    "name": "Mark of Making",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Making\n\nYou gain the following benefits.\n\n\n### Artisan's Intuition\nWhen you make an Intelligence (Arcana) check or an ability check using Artisan's Tools, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Spellsmith\nYou know the Mending cantrip. You also always have the Magic Weapon spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Making Spells table are added to that feature's spell list.\n**Mark of Making Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Identify, Tenser's Floating Disk\n2 | Continual Flame, Spiritual Weapon\n3 | Conjure Barrage, Elemental Weapon\n4 | Fabricate, Stone Shape\n5 | Creation",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-passage",
+    "name": "Mark of Passage",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Passage\n\nYou gain the following benefits.\n\n\n### Courier's Speed\nYour Speed increases by 5 feet.\n\n\n### Intuitive Motion\nWhen you make a Strength (Athletics) or Dexterity (Acrobatics) check, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Magical Passage\nYou always have the Misty Step spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Passage Spells table are added to that feature's spell list.\n**Mark of Passage Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Expeditious Retreat, Jump\n2 | Find Steed, Pass without Trace\n3 | Blink, Phantom Steed\n4 | Dimension Door, Freedom of Movement\n5 | Teleportation Circle",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-scribing",
+    "name": "Mark of Scribing",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Scribing\n\nYou gain the following benefits.\n\n\n### Gifted Scribe\nWhen you make an Intelligence (History) check or an ability check using Calligrapher's Supplies, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Scribe's Insight\nYou know the Message cantrip. You also always have the Comprehend Languages spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).When you reach character level 3, you also always have the Magic Mouth spell prepared and can cast it the same way.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Scribing Spells table are added to that feature's spell list.\n**Mark of Scribing Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Command, Illusory Script\n2 | Animal Messenger, Silence\n3 | Sending, Tongues\n4 | Arcane Eye, Confusion\n5 | Dream",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-sentinel",
+    "name": "Mark of Sentinel",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Sentinel\n\nYou gain the following benefits.\n\n\n### Sentinel's Intuition\nWhen you make a Wisdom (Insight or Perception) check, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Guardian's Shield\nYou always have the Shield spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).\n\n\n### Vigilant Guardian\nWhen a creature you can see within 5 feet of you is hit by an attack roll, you can take a Reaction to swap places with that creature, and you are hit by the attack instead. You can use this feature a number of times equal to your Proficiency and regain all expended uses when you finish a Long Rest.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Sentinel Spells table are added to that feature's spell list.\n**Mark of Sentinel Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Compelled Duel, Shield of Faith\n2 | Warding Bond, Zone of Truth\n3 | Counterspell, Protection from Energy\n4 | Death Ward, Guardian of Faith\n5 | Bigby's Hand",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-shadow",
+    "name": "Mark of Shadow",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Shadow\n\nYou gain the following benefits.\n\n\n### Cunning Intuition\nWhen you make a Dexterity (Stealth) or Charisma (Performance) check, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Shape Shadows\nYou know the Minor Illusion cantrip. You also always have the Invisibility spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Shadow Spells table are added to that feature's spell list.\n**Mark of Shadow Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Disguise Self, Silent Image\n2 | Darkness, Pass without Trace\n3 | Clairvoyance, Major Image\n4 | Greater Invisibility, Hallucinatory Terrain\n5 | Mislead",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-storm",
+    "name": "Mark of Storm",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Storm\n\nYou gain the following benefits.\n\n\n### Windwright's Intuition\nWhen you make a Dexterity (Acrobatics) check or an ability check using Navigator's Tools, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Storm's Boon\nYou have Resistance to Lightning damage.\n\n\n### Storm Magic\nYou know the Thunderclap cantrip. When you reach character level 3, you also always have the Gust of Wind spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Storm Spells table are added to that feature's spell list.\n**Mark of Storm Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Feather Fall, Fog Cloud\n2 | Levitate, Shatter\n3 | Sleet Storm, Wind Wall\n4 | Conjure Minor Elementals, Control Water\n5 | Conjure Elemental",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "mark-of-warding",
+    "name": "Mark of Warding",
+    "source": "EFA",
+    "desc": "You gain the following benefits.",
+    "body": "# Mark of Warding\n\nYou gain the following benefits.\n\n\n### Warder's Intuition\nWhen you make an Intelligence (Investigation) check or an ability check using Thieves' Tools, you can roll 1d4 and add the number rolled to the ability check.\n\n\n### Wards and Seals\nYou always have the Alarm and Mage Armor spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest.You can also cast these spells using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).When you reach character level 3, you also always have the Arcane Lock spell prepared and can cast it the same way.\n\n\n### Spells of the Mark\nIf you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Warding Spells table are added to that feature's spell list.\n**Mark of Warding Spells**\n\nSpell Level | Spells\n--- | ---\n1 | Armor of Agathys, Sanctuary\n2 | Knock, Nystul's Magic Aura\n3 | Glyph of Warding, Magic Circle\n4 | Leomund's Secret Chest, Mordenkainen's Faithful Hound\n5 | Antilife Shell",
+    "category": "D",
+    "prerequisite": "Eberron"
+  },
+  {
+    "slug": "gift-of-the-chromatic-dragon",
+    "name": "Gift of the Chromatic Dragon",
+    "source": "Fizban's Treasury of Dragons",
+    "desc": "You've manifested some of the power of chromatic dragons, granting you the following benefits:",
+    "body": "# Gift of the Chromatic Dragon\n\nYou've manifested some of the power of chromatic dragons, granting you the following benefits:\n\n- As a bonus action, you can touch a simple or martial weapon and infuse it with one of the following damage types: acid, cold, fire, lightning, or poison. For the next minute, the weapon deals an extra 1d4 damage of the chosen type when it hits. After you use this bonus action, you can't do so again until you finish a long rest.\n- When you take acid, cold, fire, lightning, or poison damage, you can use your reaction to give yourself resistance to that instance of damage. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "gift-of-the-gem-dragon",
+    "name": "Gift of the Gem Dragon",
+    "source": "Fizban's Treasury of Dragons",
+    "desc": "You've manifested some of the power of gem dragons, granting you the following benefits:",
+    "body": "# Gift of the Gem Dragon\n\nYou've manifested some of the power of gem dragons, granting you the following benefits:\n\n- When you take damage from a creature that is within 10 feet of you, you can use your reaction to emanate telekinetic energy. The creature that dealt damage to you must make a Strength saving throw (DC equals 8 + your proficiency bonus + the ability modifier of the score increased by this feat). On a failed save, the creature takes 2d8 force damage and is pushed up to 10 feet away from you. On a successful save, the creature takes half as much damage and isn't pushed. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "gift-of-the-metallic-dragon",
+    "name": "Gift of the Metallic Dragon",
+    "source": "Fizban's Treasury of Dragons",
+    "desc": "You've manifested some of the power of metallic dragons, granting you the following benefits:",
+    "body": "# Gift of the Metallic Dragon\n\nYou've manifested some of the power of metallic dragons, granting you the following benefits:\n\n- You learn the cure wounds spell. You can cast this spell without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a long rest. You can also cast this spell using spell slots you have. The spell's spellcasting ability is Intelligence, Wisdom, or Charisma when you cast it with this feat (choose when you gain the feat).\n- You can manifest protective wings that can shield you or others. When you or another creature you can see within 5 feet of you is hit by an attack roll, you can use your reaction to manifest spectral wings from your back for a moment. You grant a bonus to the target's AC equal to your proficiency bonus against that attack roll, potentially causing it to miss. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "cult-of-the-dragon-initiate",
+    "name": "Cult of the Dragon Initiate",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Cult of the Dragon Initiate\n\nYou gain the following benefits.\n\n\n### Dragon's Tongue\nYou know Draconic. If you already know Draconic when you select this feat, you instead learn one language of your choice from the language tables in the Player's Handbook or Chapter 2 of this book.\n\n\n### Dragon's Terror\nYou can take a Magic action to instill terror in a creature you can see within 30 feet of yourself. The target must succeed on a Wisdom saving throw (DC 8 plus your Wisdom modifier and Proficiency) or have the Frightened condition until the end of your next turn. If the target succeeds on the save or when the effect ends for a target, the target is immune to this effect for 24 hours.\n\n\n### Inspired by Fear\nWhen you cause a creature to have the Frightened condition and you are the source of its fear, you can gain Heroic Inspiration if you lack it. Once you use this benefit, you can't use it again until you finish a Short Rest or Long Rest.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "emerald-enclave-fledgling",
+    "name": "Emerald Enclave Fledgling",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Emerald Enclave Fledgling\n\nYou gain the following benefits.\n\n\n### Speak with Animals\nYou always have the Speak with Animals spell prepared and can cast it with any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat). When you cast this spell as a Ritual, its duration is 8 hours.\n\n\n### Tag Team\nWhen you take the Help action, you can switch places with a willing ally within 5 feet of yourself as part of that same action. This movement doesn't provoke Opportunity Attack. You can't use this benefit if the ally has the Incapacitated condition.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "harper-agent",
+    "name": "Harper Agent",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Harper Agent\n\nYou gain the following benefits.\n\n\n### Thieves' Cant\nYou know Thieves' Cant.\n\n\n### Instrument Training\nYou gain proficiency with a Musical Instrument of your choice.\n\n\n### Distracting Melody\nWhen you take the Help action to assist an ally's attack roll, the enemy you're distracting can be within 30 feet of you, rather than within 5 feet of you, provided the enemy can see or hear you.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "lords-alliance-agent",
+    "name": "Lords' Alliance Agent",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Lords' Alliance Agent\n\nYou gain the following benefits.\n\n\n### Inspiring Strike\nOnce per turn when you score a Critical Hit against a creature, you can choose an ally within 30 feet of yourself who can see or hear you and who lacks Heroic Inspiration. That ally gains Heroic Inspiration.\n\n\n### Reassert Honor\nWhen an enemy you can see deals damage to an ally of yours that is within 5 feet of you, you have Advantage on your next attack roll against that enemy before the end of your next turn.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "purple-dragon-rook",
+    "name": "Purple Dragon Rook",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Purple Dragon Rook\n\nYou gain the following benefits.\n\n\n### Entreat\nYou gain proficiency in one of the following skills: Insight, Performance, or Persuasion.\n\n\n### Rallying Cry\nWhen you roll Initiative and don't have the Incapacitated condition, you can choose a number of creatures equal to your Proficiency that you can see within 30 feet of yourself. Those creatures gain Heroic Inspiration.Once you use this benefit, you can't do so again until you finish a Long Rest.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "spellfire-spark",
+    "name": "Spellfire Spark",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Spellfire Spark\n\nYou gain the following benefits.\n\n\n### Magic Absorption\nOnce per turn, when you take damage from a spell or magical effect, you reduce the total damage taken by 1d4. You can't use this benefit if you have the Incapacitated condition.\n\n\n### Spellfire Flame\nYou learn the Sacred Flame cantrip. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat). You can also cast this cantrip as a Bonus Action a number of times equal to your Proficiency, and you regain all expended uses when you finish a Long Rest.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "tyro-of-the-gauntlet",
+    "name": "Tyro of the Gauntlet",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Tyro of the Gauntlet\n\nYou gain the following benefits.\n\n\n### Stand as One\nWhen an ally within 5 feet of you is subjected to an effect that would push or pull it, you can take a Reaction to prevent that ally from being pushed or pulled. To receive this benefit, the ally can't have the Incapacitated condition.\n\n\n### Vigilant\nWhen you take the Ready action, the next attack roll made against you has Disadvantage before the start of your next turn.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "zhentarim-ruffian",
+    "name": "Zhentarim Ruffian",
+    "source": "FRHoF",
+    "desc": "You gain the following benefits.",
+    "body": "# Zhentarim Ruffian\n\nYou gain the following benefits.\n\n\n### Exploit Opening\nWhen you roll damage for an Opportunity Attack, you can roll the damage dice twice and use either roll against the target.\n\n\n### Family First\nIf you have Heroic Inspiration when you roll Initiative, you can expend it to give yourself and your allies Advantage on that Initiative roll.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "child-of-the-sun",
+    "name": "Child of the Sun",
+    "source": "LFL",
+    "desc": "You gain the following benefits.",
+    "body": "# Child of the Sun\n\nYou gain the following benefits.\n\n\n### Eyes of Eirdu\nYou and allies within 10 feet of you have Advantage on saving throws made to avoid or end the Blinded condition.\n\n\n### Faerie Fire\nYou learn the Faerie Fire spell. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat). You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.When you cast Faerie Fire without a spell slot using this benefit, taking damage can't break your Concentration on the spell.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "shadowmoor-hexer",
+    "name": "Shadowmoor Hexer",
+    "source": "LFL",
+    "desc": "You gain the following benefits.",
+    "body": "# Shadowmoor Hexer\n\nYou gain the following benefits.\n\n\n### Hex\nYou always have the Hex spell prepared. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat). You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.\n\n\n### Curse Magic\nWhen a creature that you've cursed with Hex hits you with an attack roll, the creature takes Psychic damage equal to your Proficiency. A creature takes this damage only once per turn.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "svirfneblin-magic",
+    "name": "Svirfneblin Magic",
+    "source": "Mordenkainen's Tome of Foes",
+    "desc": "You have inherited the innate spellcasting ability of your ancestors. This ability allows you to cast nondetection on yourself at will, without needing a material component. You can also cast each of the following spells once with this ability: blindness/deafness, blur, and disguise self. You regain the ability to cast these spells when you finish a long rest.",
+    "body": "# Svirfneblin Magic\n\nYou have inherited the innate spellcasting ability of your ancestors. This ability allows you to cast nondetection on yourself at will, without needing a material component. You can also cast each of the following spells once with this ability: blindness/deafness, blur, and disguise self. You regain the ability to cast these spells when you finish a long rest.\n\nIntelligence is your spellcasting ability for these spells, and you cast them at their lowest possible levels.",
+    "category": "General",
+    "prerequisite": "gnome"
+  },
+  {
+    "slug": "actor",
+    "name": "Actor",
+    "source": "Player's Handbook",
+    "desc": "Skilled at mimicry and dramatics, you gain the following benefits:",
+    "body": "# Actor\n\nSkilled at mimicry and dramatics, you gain the following benefits:\n\n- You have advantage on Charisma (Deception) and Charisma (Performance) checks when trying to pass yourself off as a different person.\n- You can mimic the speech of another person or the sounds made by other creatures. You must have heard the person speaking, or heard the creature make the sound, for at least 1 minute. A successful Wisdom (Insight) check contested by your Charisma (Deception) check allows a listener to determine that the effect is faked.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "alert",
+    "name": "Alert",
+    "source": "Player's Handbook",
+    "desc": "Always on the lookout for danger, you gain the following benefits:",
+    "body": "# Alert\n\nAlways on the lookout for danger, you gain the following benefits:\n\n- You gain a +5 bonus to initiative.\n- You can't be surprised while you are conscious.\n- Other creatures don't gain advantage on attack rolls against you as a result of being unseen by you.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "athlete",
+    "name": "Athlete",
+    "source": "Player's Handbook",
+    "desc": "You have undergone extensive physical training to gain the following benefits:",
+    "body": "# Athlete\n\nYou have undergone extensive physical training to gain the following benefits:\n\n- When you are prone, standing up uses only 5 feet of your movement.\n- Climbing doesn't cost you extra movement.\n- You can make a running long jump or a running high jump after moving only 5 feet on foot, rather than 10 feet.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "charger",
+    "name": "Charger",
+    "source": "Player's Handbook",
+    "desc": "When you use your action to Dash, you can use a bonus action to make one melee weapon attack or to shove a creature.",
+    "body": "# Charger\n\nWhen you use your action to Dash, you can use a bonus action to make one melee weapon attack or to shove a creature.\n\nIf you move at least 10 feet in a straight line immediately before taking this bonus action, you either gain a +5 bonus to the attack's damage roll (if you chose to make a melee attack and hit) or push the target up to 10 feet away from you (if you chose to shove and you succeed).",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "crossbow-expert",
+    "name": "Crossbow Expert",
+    "source": "Player's Handbook",
+    "desc": "Thanks to extensive practice with the crossbow, you gain the following benefits:",
+    "body": "# Crossbow Expert\n\nThanks to extensive practice with the crossbow, you gain the following benefits:\n\n- You ignore the loading quality of crossbows with which you are proficient.\n- Being within 5 feet of a hostile creature doesn't impose disadvantage on your ranged attack rolls.\n- When you use the Attack action and attack with a one-handed weapon, you can use a bonus action to attack with a hand crossbow you are holding.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "defensive-duelist",
+    "name": "Defensive Duelist",
+    "source": "Player's Handbook",
+    "desc": "When you are wielding a finesse weapon with which you are proficient and another creature hits you with a melee attack, you can use your reaction to add your proficiency bonus to your AC for that attack, potentially causing the attack to miss you.",
+    "body": "# Defensive Duelist\n\nWhen you are wielding a finesse weapon with which you are proficient and another creature hits you with a melee attack, you can use your reaction to add your proficiency bonus to your AC for that attack, potentially causing the attack to miss you.",
+    "category": "General",
+    "prerequisite": "DEX 13+"
+  },
+  {
+    "slug": "dual-wielder",
+    "name": "Dual Wielder",
+    "source": "Player's Handbook",
+    "desc": "You master fighting with two weapons, gaining the following benefits:",
+    "body": "# Dual Wielder\n\nYou master fighting with two weapons, gaining the following benefits:\n\n- You gain a +1 bonus to AC while you are wielding a separate melee weapon in each hand.\n- You can use two-weapon fighting even when the one-handed melee weapons you are wielding aren't light.\n- You can draw or stow two one-handed weapons when you would normally be able to draw or stow only one.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "dungeon-delver",
+    "name": "Dungeon Delver",
+    "source": "Player's Handbook",
+    "desc": "Alert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:",
+    "body": "# Dungeon Delver\n\nAlert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:\n\n- You have advantage on Wisdom (Perception) and Intelligence (Investigation) checks made to detect the presence of secret doors.\n- You have advantage on saving throws made to avoid or resist traps.\n- You have resistance to the damage dealt by traps.\n- Traveling at a fast pace doesn't impose the normal -5 penalty on your passive Wisdom (Perception) score.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "durable",
+    "name": "Durable",
+    "source": "Player's Handbook",
+    "desc": "Hardy and resilient, you gain the following benefits:",
+    "body": "# Durable\n\nHardy and resilient, you gain the following benefits:\n\n- When you roll a Hit Die to regain hit points, the minimum number of hit points you regain from the roll equals twice your Constitution modifier (minimum of 2).",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "elemental-adept",
+    "name": "Elemental Adept",
+    "source": "Player's Handbook",
+    "desc": "When you gain this feat, choose one of the following damage types: acid, cold, fire, lightning, or thunder.",
+    "body": "# Elemental Adept\n\nWhen you gain this feat, choose one of the following damage types: acid, cold, fire, lightning, or thunder.\n\nSpells you cast ignore resistance to damage of the chosen type. In addition, when you roll damage for a spell you cast that deals damage of that type, you can treat any 1 on a damage die as a 2.\n\nYou can select this feat multiple times. Each time you do so, you must choose a different damage type.",
+    "category": "General",
+    "prerequisite": "Spellcasting"
+  },
+  {
+    "slug": "grappler",
+    "name": "Grappler",
+    "source": "Player's Handbook",
+    "desc": "You've developed the skills necessary to hold your own in close-quarters grappling. You gain the following benefits:",
+    "body": "# Grappler\n\nYou've developed the skills necessary to hold your own in close-quarters grappling. You gain the following benefits:\n\n- You have advantage on attack rolls against a creature you are grappling.\n- You can use your action to try to pin a creature grappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.",
+    "category": "General",
+    "prerequisite": "STR 13+"
+  },
+  {
+    "slug": "great-weapon-master",
+    "name": "Great Weapon Master",
+    "source": "Player's Handbook",
+    "desc": "You've learned to put the weight of a weapon to your advantage, letting its momentum empower your strikes. You gain the following benefits:",
+    "body": "# Great Weapon Master\n\nYou've learned to put the weight of a weapon to your advantage, letting its momentum empower your strikes. You gain the following benefits:\n\n- On your turn, when you score a critical hit with a melee weapon or reduce a creature to 0 hit points with one, you can make one melee weapon attack as a bonus action.\n- Before you make a melee attack with a heavy weapon that you are proficient with, you can choose to take a -5 penalty to the attack roll. If the attack hits, you add +10 to the attack's damage.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "healer",
+    "name": "Healer",
+    "source": "Player's Handbook",
+    "desc": "You are an able physician, allowing you to mend wounds quickly and get your allies back in the fight. You gain the following benefits:",
+    "body": "# Healer\n\nYou are an able physician, allowing you to mend wounds quickly and get your allies back in the fight. You gain the following benefits:\n\n- When you use a healer's kit to stabilize a dying creature, that creature also regains 1 hit point.\n- As an action, you can spend one use of a healer's kit to tend to a creature and restore 1d6 + 4 hit points to it, plus additional hit points equal to the creature's maximum number of Hit Dice. The creature can't regain hit points from this feat again until it finishes a short or long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "heavily-armored",
+    "name": "Heavily Armored",
+    "source": "Player's Handbook",
+    "desc": "You have trained to master the use of heavy armor, gaining the following benefits:",
+    "body": "# Heavily Armored\n\nYou have trained to master the use of heavy armor, gaining the following benefits:\n\n- You gain proficiency with heavy armor.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "heavy-armor-master",
+    "name": "Heavy Armor Master",
+    "source": "Player's Handbook",
+    "desc": "You can use your armor to deflect strikes that would kill others. You gain the following benefits:",
+    "body": "# Heavy Armor Master\n\nYou can use your armor to deflect strikes that would kill others. You gain the following benefits:\n\n- While you are wearing heavy armor, bludgeoning, piercing, and slashing damage that you take from nonmagical attacks is reduced by 3.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "inspiring-leader",
+    "name": "Inspiring Leader",
+    "source": "Player's Handbook",
+    "desc": "You can spend 10 minutes inspiring your companions, shoring up their resolve to fight. When you do so, choose up to six friendly creatures (which can include yourself) within 30 feet of you who can see or hear you and who can understand you. Each creature can gain temporary hit points equal to your level + your Charisma modifier. A creature can't gain temporary hit points from this feat again until it has finished a short or long rest.",
+    "body": "# Inspiring Leader\n\nYou can spend 10 minutes inspiring your companions, shoring up their resolve to fight. When you do so, choose up to six friendly creatures (which can include yourself) within 30 feet of you who can see or hear you and who can understand you. Each creature can gain temporary hit points equal to your level + your Charisma modifier. A creature can't gain temporary hit points from this feat again until it has finished a short or long rest.",
+    "category": "General",
+    "prerequisite": "CHA 13+"
+  },
+  {
+    "slug": "keen-mind",
+    "name": "Keen Mind",
+    "source": "Player's Handbook",
+    "desc": "You have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits:",
+    "body": "# Keen Mind\n\nYou have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits:\n\n- You always know which way is north.\n- You always know the number of hours left before the next sunrise or sunset.\n- You can accurately recall anything you have seen or heard within the past month.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "lightly-armored",
+    "name": "Lightly Armored",
+    "source": "Player's Handbook",
+    "desc": "You have trained to master the use of light armor, gaining the following benefits:",
+    "body": "# Lightly Armored\n\nYou have trained to master the use of light armor, gaining the following benefits:\n\n- You gain proficiency with light armor.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "linguist",
+    "name": "Linguist",
+    "source": "Player's Handbook",
+    "desc": "You have studied languages and codes, gaining the following benefits:",
+    "body": "# Linguist\n\nYou have studied languages and codes, gaining the following benefits:\n\n- You learn three languages of your choice.\n- You can ably create written ciphers. Others can't decipher a code you create unless you teach them, they succeed on an Intelligence check (DC equal to your Intelligence score + your proficiency bonus), or they use magic to decipher it.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "lucky",
+    "name": "Lucky",
+    "source": "Player's Handbook",
+    "desc": "You have inexplicable luck that seems to kick in at just the right moment.",
+    "body": "# Lucky\n\nYou have inexplicable luck that seems to kick in at just the right moment.\n\nYou have 3 luck points. Whenever you make an attack roll, an ability check, or a saving throw, you can spend one luck point to roll an additional d20. You can choose to spend one of your luck points after you roll the die, but before the outcome is determined. You choose which of the d20s is used for the attack roll, ability check, or saving throw.\n\nYou can also spend one luck point when an attack roll is made against you. Roll a d20, and then choose whether the attack uses the attacker's roll or yours. If more than one creature spends a luck point to influence the outcome of a roll, the points cancel each other out; no additional dice are rolled.\n\nYou regain your expended luck points when you finish a long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "mage-slayer",
+    "name": "Mage Slayer",
+    "source": "Player's Handbook",
+    "desc": "You have practiced techniques useful in melee combat against spellcasters, gaining the following benefits:",
+    "body": "# Mage Slayer\n\nYou have practiced techniques useful in melee combat against spellcasters, gaining the following benefits:\n\n- When a creature within 5 feet of you casts a spell, you can use your reaction to make a melee weapon attack against that creature.\n- When you damage a creature that is concentration on a spell, that creature has disadvantage on the saving throw it makes to maintain its concentration.\n- You have advantage on saving throws against spells cast by creatures within 5 feet of you.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "magic-initiate",
+    "name": "Magic Initiate",
+    "source": "Player's Handbook",
+    "desc": "Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two cantrips of your choice from that class's spell list.",
+    "body": "# Magic Initiate\n\nChoose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two cantrips of your choice from that class's spell list.\n\nIn addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.\n\nYour spellcasting ability for these spells depends on the class you chose: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or Intelligence for wizard.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "martial-adept",
+    "name": "Martial Adept",
+    "source": "Player's Handbook",
+    "desc": "You have martial training that allows you to perform special combat maneuvers. You gain the following benefits:",
+    "body": "# Martial Adept\n\nYou have martial training that allows you to perform special combat maneuvers. You gain the following benefits:\n\n- You learn two maneuvers of your choice from among those available to the fighter archetype in the fighter class. If a maneuver you use requires your target to make a saving throw to resist the maneuver's effects, the saving throw DC equals 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice).\n- You gain one superiority die, which is a d6 (this die is added to any superiority dice you have from another source). This die is used to fuel your maneuvers. A superiority die is expended when you use it. You regain your expended superiority dice when you finish a short or long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "medium-armor-master",
+    "name": "Medium Armor Master",
+    "source": "Player's Handbook",
+    "desc": "You have practiced moving in medium armor to gain the following benefits:",
+    "body": "# Medium Armor Master\n\nYou have practiced moving in medium armor to gain the following benefits:\n\n- Wearing medium armor doesn't impose disadvantage on your Dexterity (Stealth) checks.\n- When you wear medium armor, you can add 3, rather than 2, to your AC if you have a Dexterity of 16 or higher.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "mobile",
+    "name": "Mobile",
+    "source": "Player's Handbook",
+    "desc": "You are exceptionally speedy and agile. You gain the following benefits:",
+    "body": "# Mobile\n\nYou are exceptionally speedy and agile. You gain the following benefits:\n\n- Your speed increases by 10 feet.\n- When you use the Dash action, difficult terrain doesn't cost you extra movement on that turn.\n- When you make a melee attack against a creature, you don't provoke opportunity attacks from that creature for the rest of the turn, whether you hit or not.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "moderately-armored",
+    "name": "Moderately Armored",
+    "source": "Player's Handbook",
+    "desc": "You have trained to master the use of medium armor and shields, gaining the following benefits:",
+    "body": "# Moderately Armored\n\nYou have trained to master the use of medium armor and shields, gaining the following benefits:\n\n- You gain proficiency with medium armor and shields.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "mounted-combatant",
+    "name": "Mounted Combatant",
+    "source": "Player's Handbook",
+    "desc": "You are a dangerous foe to face while mounted. While you are mounted and aren't incapacitated, you gain the following benefits:",
+    "body": "# Mounted Combatant\n\nYou are a dangerous foe to face while mounted. While you are mounted and aren't incapacitated, you gain the following benefits:\n\n- You have advantage on melee attack rolls against any unmounted creature that is smaller than your mount.\n- You can force an attack targeted at your mount to target you instead.\n- If your mount is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "observant",
+    "name": "Observant",
+    "source": "Player's Handbook",
+    "desc": "Quick to notice details of your environment, you gain the following benefits:",
+    "body": "# Observant\n\nQuick to notice details of your environment, you gain the following benefits:\n\n- If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.\n- You have a +5 bonus to your passive Wisdom (Perception) and passive Intelligence (Investigation) scores.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "polearm-master",
+    "name": "Polearm Master",
+    "source": "Player's Handbook",
+    "desc": "You can keep your enemies at bay with reach weapons. You gain the following benefits:",
+    "body": "# Polearm Master\n\nYou can keep your enemies at bay with reach weapons. You gain the following benefits:\n\n- When you take the Attack action and attack with only a glaive, halberd, quarterstaff, or spear, you can use a bonus action to make a melee attack with the opposite end of the weapon; this attack uses the same ability modifier as the primary attack. The weapon's damage die for this attack is a d4, and the attack deals bludgeoning damage.\n- While you are wielding a glaive, halberd, pike, quarterstaff, or spear, other creatures provoke an opportunity attack from you when they enter the reach you have with that weapon.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "resilient",
+    "name": "Resilient",
+    "source": "Player's Handbook",
+    "desc": "Choose one ability score. You gain the following benefits:",
+    "body": "# Resilient\n\nChoose one ability score. You gain the following benefits:\n\n- You gain proficiency in saving throws using the chosen ability.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "ritual-caster",
+    "name": "Ritual Caster",
+    "source": "Player's Handbook",
+    "desc": "You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them.",
+    "body": "# Ritual Caster\n\nYou have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them.\n\nWhen you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class's spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or Intelligence for wizard.\n\nIf you come across a spell in written form, such as a magical spell scroll or a wizard's spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell's level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.",
+    "category": "General",
+    "prerequisite": "INT 13+; WIS 13+"
+  },
+  {
+    "slug": "savage-attacker",
+    "name": "Savage Attacker",
+    "source": "Player's Handbook",
+    "desc": "Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.",
+    "body": "# Savage Attacker\n\nOnce per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "sentinel",
+    "name": "Sentinel",
+    "source": "Player's Handbook",
+    "desc": "You have mastered techniques to take advantage of every drop in any enemy's guard, gaining the following benefits:",
+    "body": "# Sentinel\n\nYou have mastered techniques to take advantage of every drop in any enemy's guard, gaining the following benefits:\n\n- When you hit a creature with an opportunity attack, the creature's speed becomes 0 for the rest of the turn.\n- Creatures provoke opportunity attacks from you even if they take the Disengage action before leaving your reach.\n- When a creature within 5 feet of you makes an attack against a target other than you (and that target doesn't have this feat), you can use your reaction to make a melee weapon attack against the attacking creature.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "sharpshooter",
+    "name": "Sharpshooter",
+    "source": "Player's Handbook",
+    "desc": "You have mastered ranged weapons and can make shots that others find impossible. You gain the following benefits:",
+    "body": "# Sharpshooter\n\nYou have mastered ranged weapons and can make shots that others find impossible. You gain the following benefits:\n\n- Attacking at long range doesn't impose disadvantage on your ranged weapon attack rolls.\n- Your ranged weapon attacks ignore Cover and Cover.\n- Before you make an attack with a ranged weapon that you are proficient with, you can choose to take a -5 penalty to the attack roll. If the attack hits, you add +10 to the attack's damage.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "shield-master",
+    "name": "Shield Master",
+    "source": "Player's Handbook",
+    "desc": "You use shields not just for protection but also for offense. You gain the following benefits while you are wielding a shield:",
+    "body": "# Shield Master\n\nYou use shields not just for protection but also for offense. You gain the following benefits while you are wielding a shield:\n\n- If you take the Attack action on your turn, you can use a bonus action to try to shove a creature within 5 feet of you with your shield.\n- If you aren't incapacitated, you can add your shield's AC bonus to any Dexterity saving throw you make against a spell or other harmful effect that targets only you.\n- If you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can use your reaction to take no damage if you succeed on the saving throw, interposing your shield between yourself and the source of the effect.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "skilled",
+    "name": "Skilled",
+    "source": "Player's Handbook",
+    "desc": "You gain proficiency in any combination of three skills or tools of your choice.",
+    "body": "# Skilled\n\nYou gain proficiency in any combination of three skills or tools of your choice.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "skulker",
+    "name": "Skulker",
+    "source": "Player's Handbook",
+    "desc": "You are expert at slinking through shadows. You gain the following benefits:",
+    "body": "# Skulker\n\nYou are expert at slinking through shadows. You gain the following benefits:\n\n- You can try to hide when you are lightly obscured from the creature from which you are hiding.\n- When you are hidden from a creature and miss it with a ranged weapon attack, making the attack doesn't reveal your position.\n- Dim light doesn't impose disadvantage on your Wisdom (Perception) checks relying on sight.",
+    "category": "General",
+    "prerequisite": "DEX 13+"
+  },
+  {
+    "slug": "spell-sniper",
+    "name": "Spell Sniper",
+    "source": "Player's Handbook",
+    "desc": "You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:",
+    "body": "# Spell Sniper\n\nYou have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:\n\n- When you cast a spell that requires you to make an attack roll, the spell's range is doubled.\n- Your ranged spell attacks ignore Cover and Cover.\n- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or Intelligence for wizard.",
+    "category": "General",
+    "prerequisite": "Spellcasting"
+  },
+  {
+    "slug": "tavern-brawler",
+    "name": "Tavern Brawler",
+    "source": "Player's Handbook",
+    "desc": "Accustomed to rough-and-tumble fighting using whatever weapons happen to be at hand, you gain the following benefits:",
+    "body": "# Tavern Brawler\n\nAccustomed to rough-and-tumble fighting using whatever weapons happen to be at hand, you gain the following benefits:\n\n- You are proficient with improvised weapons.\n- Your unarmed strike uses a d4 for damage.\n- When you hit a creature with an unarmed strike or an improvised weapon on your turn, you can use a bonus action to attempt to grapple the target.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "tough",
+    "name": "Tough",
+    "source": "Player's Handbook",
+    "desc": "Your hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points.",
+    "body": "# Tough\n\nYour hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "war-caster",
+    "name": "War Caster",
+    "source": "Player's Handbook",
+    "desc": "You have practiced casting spells in the midst of combat, learning techniques that grant you the following benefits:",
+    "body": "# War Caster\n\nYou have practiced casting spells in the midst of combat, learning techniques that grant you the following benefits:\n\n- You have advantage on Constitution saving throws that you make to maintain your concentration on a spell when you take damage.\n- You can perform the somatic components of spells even when you have weapons or a shield in one or both hands.\n- When a hostile creature's movement provokes an opportunity attack from you, you can use your reaction to cast a spell at the creature, rather than making an opportunity attack. The spell must have a casting time of 1 action and must target only that creature.",
+    "category": "General",
+    "prerequisite": "Spellcasting"
+  },
+  {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "source": "Player's Handbook",
+    "desc": "You have practiced extensively with a variety of weapons, gaining the following benefits:",
+    "body": "# Weapon Master\n\nYou have practiced extensively with a variety of weapons, gaining the following benefits:\n\n- You gain proficiency with four weapons of your choice. Each one must be a simple or a martial weapon.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "quicksmithing",
+    "name": "Quicksmithing",
+    "source": "PSK",
+    "desc": "You have mastered the art of on-the-fly invention, improvement, and jury-rigging. You can use your talents to create immediate, short-term magical effects similar to spells, given time and an adequate supply of aether.",
+    "body": "# Quicksmithing\n\nYou have mastered the art of on-the-fly invention, improvement, and jury-rigging. You can use your talents to create immediate, short-term magical effects similar to spells, given time and an adequate supply of aether.\n\nWhen you choose this feat, you master two magical effects, each of which recreates the effect of a 1st-level spell that has the ritual tag. These spells can come from any class list, but Intelligence is your spellcasting ability for them.\n\nIf you come across a schematic geared toward quicksmithing or study with another quicksmith, you might be able to add another spell to the effects you have mastered. The spell's level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of mastering the spell takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents aether you use as you experiment with the spell effect to master it.\n\nIn addition, you have proficiency with artisan's tools (quicksmith's tools). Using those tools, you can spend 1 hour and 10 gp worth of materials to construct a Tiny clockwork device (AC 5, 1 hp). The device ceases to function after 24 hours unless you spend 1 hour repairing it to keep it functioning. You can use your action to dismantle the device, at which point you can reclaim the materials used to create it. You can have up to three such devices active at a time.\n\nWhen you create a device, choose one of the following options:\n\n\n### Clockwork Toy\nThis toy is a clockwork animal, monster, or person, such as a frog, mouse, bird, dragon, or soldier. When placed on the ground, the toy moves 5 feet across the ground on each of your turns in a random direction. It makes noises as appropriate to the creature it represents.\n\n\n### Fire Starter\nThis device produces a miniature flame, which you can use to light a candle, torch, or campfire. Using the device requires your action.\n\n\n### Music Box\nWhen opened, this music box plays a single song at a moderate volume. The box stops playing when it reaches the song's end or when it is closed.",
+    "category": "General",
+    "prerequisite": "INT 13+"
+  },
+  {
+    "slug": "servo-crafting",
+    "name": "Servo Crafting",
+    "source": "PSK",
+    "desc": "You are skilled in the creation of servo—tiny constructs that function as personal assistants. You can cast the find familiar spell as a ritual, creating a servo to serve as your familiar instead of an animal. A servo's statistics appear in the \"Artifact Creatures\" section of this document. In every other way, a servo familiar functions as described in the find familiar spell.",
+    "body": "# Servo Crafting\n\nYou are skilled in the creation of servo—tiny constructs that function as personal assistants. You can cast the find familiar spell as a ritual, creating a servo to serve as your familiar instead of an animal. A servo's statistics appear in the \"Artifact Creatures\" section of this document. In every other way, a servo familiar functions as described in the find familiar spell.\n\nYou can communicate telepathically with your servo familiar and perceive through its senses as long as you are on the same plane of existence. You can speak through your servo in your own voice.\n\nAdditionally, when you take the Attack action, you can forgo one of your own attacks to allow your servo familiar to make one attack of its own.",
+    "category": "General",
+    "prerequisite": "INT 13+"
+  },
+  {
+    "slug": "vampiric-exultation",
+    "name": "Vampiric Exultation",
+    "source": "PSX",
+    "desc": "As an action, you can transform the lower half of your body into an inky black vapor, allowing you to float through the air. While transformed, you have a flying speed of 30 feet. You can maintain this form for up to 10 minutes. Once you use this ability, you can't use it again until you finish a short or long rest.",
+    "body": "# Vampiric Exultation\n\nAs an action, you can transform the lower half of your body into an inky black vapor, allowing you to float through the air. While transformed, you have a flying speed of 30 feet. You can maintain this form for up to 10 minutes. Once you use this ability, you can't use it again until you finish a short or long rest.",
+    "category": "General",
+    "prerequisite": "Vampire (Ixalan)"
+  },
+  {
+    "slug": "scion-of-the-outer-planes",
+    "name": "Scion of the Outer Planes",
+    "source": "SatO",
+    "desc": "Your connection to an Outer Plane infuses you with the energy there. Choose a type of plane listed in the Planar Infusion table. Your choice gives you resistance to a damage type and the ability to cast a cantrip, as specified in the table. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).",
+    "body": "# Scion of the Outer Planes\n\nYour connection to an Outer Plane infuses you with the energy there. Choose a type of plane listed in the Planar Infusion table. Your choice gives you resistance to a damage type and the ability to cast a cantrip, as specified in the table. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).\n\nPlane | Damage Resistance | Cantrip\n--- | --- | ---\nChaotic Outer Plane | Poison | Minor illusion\nEvil Outer Plane | Necrotic | Chill touch\nGood Outer Plane | Radiant | Sacred flame\nLawful Outer Plane | Force | Guidance\nThe Outlands | Psychic | Mage hand",
+    "category": "General",
+    "prerequisite": "Planescape"
+  },
+  {
+    "slug": "strixhaven-initiate",
+    "name": "Strixhaven Initiate",
+    "source": "Strixhaven Curriculum of Chaos",
+    "desc": "You have studied some magical theory and have learned a few spells associated with Strixhaven University.",
+    "body": "# Strixhaven Initiate\n\nYou have studied some magical theory and have learned a few spells associated with Strixhaven University.\n\nChoose one of Strixhaven's colleges: Lorehold, Prismari, Quandrix, Silverquill, or Witherbloom. You learn two cantrips and one 1st-level spell based on the college you choose, as specified in the Strixhaven Spells table.\n\nYou can cast the chosen 1st-level spell without a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast the spell using any spell slots you have.\n\nYour spellcasting ability for this feat's spells is Intelligence, Wisdom, or Charisma (choose when you select this feat).\n\n\n**Strixhaven Spells**\n\nCollege | Cantrips | 1st-Level Spell\n--- | --- | ---\nLorehold | Choose two from light, sacred flame, and thaumaturgy. | Choose one 1st-level cleric or wizard spell.\nPrismari | Choose two from fire bolt, prestidigitation, and ray of frost. | Choose one 1st-level bard or sorcerer spell.\nQuandrix | Choose two from druidcraft, guidance, and mage hand. | Choose one 1st-level druid or wizard spell.\nSilverquill | Choose two from sacred flame, thaumaturgy, and vicious mockery. | Choose one 1st-level bard or cleric spell.\nWitherbloom | Choose two from chill touch, druidcraft, and spare the dying. | Choose one 1st-level druid or wizard spell.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "artificer-initiate",
+    "name": "Artificer Initiate",
+    "source": "Tasha's Cauldron",
+    "desc": "You've learned some of an artificer's inventiveness:",
+    "body": "# Artificer Initiate\n\nYou've learned some of an artificer's inventiveness:\n\n- You learn one cantrip of your choice from the artificer spell list, and you learn one 1st-level spell of your choice from that list. Intelligence is your spellcasting ability for these spells.\n- You can cast this feat's 1st-level spell without a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast the spell using any spell slots you have.\n- You gain proficiency with one type of artisan's tools of your choice, and you can use that type of tool as a spellcasting focus for any spell you cast that uses Intelligence as its spellcasting ability.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "chef",
+    "name": "Chef",
+    "source": "Tasha's Cauldron",
+    "desc": "Time spent mastering the culinary arts has paid off, granting you the following benefits:",
+    "body": "# Chef\n\nTime spent mastering the culinary arts has paid off, granting you the following benefits:\n\n- You gain proficiency with cook's utensils if you don't already have it.\n- As part of a short rest, you can cook special food, provided you have ingredients and cook's utensils on hand. You can prepare enough of this food for a number of creatures equal to 4 + your proficiency bonus. At the end of the short rest, any creature who eats the food and spends one or more Hit Dice to regain hit points regains an extra 1d8 hit points.\n- With one hour of work or when you finish a long rest, you can cook a number of treats equal to your proficiency bonus. These special treats last 8 hours after being made. A creature can use a bonus action to eat one of those treats to gain temporary hit points equal to your proficiency bonus.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "crusher",
+    "name": "Crusher",
+    "source": "Tasha's Cauldron",
+    "desc": "You are practiced in the art of crushing your enemies, granting you the following benefits:",
+    "body": "# Crusher\n\nYou are practiced in the art of crushing your enemies, granting you the following benefits:\n\n- Once per turn, when you hit a creature with an attack that deals bludgeoning damage, you can move it 5 feet to an unoccupied space, provided the target is no more than one size larger than you.\n- When you score a critical hit that deals bludgeoning damage to a creature, attack rolls against that creature are made with advantage until the start of your next turn.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "eldritch-adept",
+    "name": "Eldritch Adept",
+    "source": "Tasha's Cauldron",
+    "desc": "Studying occult lore, you learn one Eldritch Invocation option of your choice from the warlock class. Your spellcasting ability for the invocation is Intelligence, Wisdom, or Charisma (choose when you select this feat). If the invocation has a prerequisite of any kind, you can choose that invocation only if you're a warlock who meets the prerequisite.",
+    "body": "# Eldritch Adept\n\nStudying occult lore, you learn one Eldritch Invocation option of your choice from the warlock class. Your spellcasting ability for the invocation is Intelligence, Wisdom, or Charisma (choose when you select this feat). If the invocation has a prerequisite of any kind, you can choose that invocation only if you're a warlock who meets the prerequisite.\n\nWhenever you gain a level, you can replace the invocation with another one from the warlock class.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "fey-touched",
+    "name": "Fey Touched",
+    "source": "Tasha's Cauldron",
+    "desc": "Your exposure to the Feywild's magic has changed you, granting you the following benefits:",
+    "body": "# Fey Touched\n\nYour exposure to the Feywild's magic has changed you, granting you the following benefits:\n\n- You learn the misty step spell and one 1st-level spell of your choice. The 1st-level spell must be from the divination or enchantment school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "fighting-initiate",
+    "name": "Fighting Initiate",
+    "source": "Tasha's Cauldron",
+    "desc": "Your martial training has helped you develop a particular style of fighting. As a result, you learn one Fighting Style option of your choice from the fighter class. If you already have a style, the one you choose must be different.",
+    "body": "# Fighting Initiate\n\nYour martial training has helped you develop a particular style of fighting. As a result, you learn one Fighting Style option of your choice from the fighter class. If you already have a style, the one you choose must be different.\n\nWhenever you reach a level that grants the Ability Score Improvement feature, you can replace this feat's fighting style with another one from the fighter class that you don't have.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "gunner",
+    "name": "Gunner",
+    "source": "Tasha's Cauldron",
+    "desc": "You have a quick hand and keen eye when employing firearms, granting you the following benefits:",
+    "body": "# Gunner\n\nYou have a quick hand and keen eye when employing firearms, granting you the following benefits:\n\n- You gain proficiency with firearms (see \"Firearms\" in the Dungeon Master's Guide).\n- You ignore the LD property of firearms.\n- Being within 5 feet of a hostile creature doesn't impose disadvantage on your ranged attack rolls.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "metamagic-adept",
+    "name": "Metamagic Adept",
+    "source": "Tasha's Cauldron",
+    "desc": "You've learned how to exert your will on your spells to alter how they function:",
+    "body": "# Metamagic Adept\n\nYou've learned how to exert your will on your spells to alter how they function:\n\n- You learn two Metamagic options of your choice from the sorcerer class. You can use only one Metamagic option on a spell when you cast it, unless the option says otherwise. Whenever you reach a level that grants the Ability Score Improvement feature, you can replace one of these Metamagic options with another one from the sorcerer class.\n- You gain 2 sorcery points to spend on Metamagic (these points are added to any sorcery points you have from another source but can be used only on Metamagic). You regain all spent sorcery points when you finish a long rest.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "piercer",
+    "name": "Piercer",
+    "source": "Tasha's Cauldron",
+    "desc": "You have achieved a penetrating precision in combat, granting you the following benefits:",
+    "body": "# Piercer\n\nYou have achieved a penetrating precision in combat, granting you the following benefits:\n\n- Once per turn, when you hit a creature with an attack that deals piercing damage, you can reroll one of the attack's damage dice, and you must use the new roll.\n- When you score a critical hit that deals piercing damage to a creature, you can roll one additional damage die when determining the extra piercing damage the target takes.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "poisoner",
+    "name": "Poisoner",
+    "source": "Tasha's Cauldron",
+    "desc": "You can prepare and deliver deadly poisons, granting you the following benefits:",
+    "body": "# Poisoner\n\nYou can prepare and deliver deadly poisons, granting you the following benefits:\n\n- When you make a damage roll that deals poison damage, it ignores resistance to poison damage.\n- You can apply poison to a weapon or piece of ammunition as a bonus action, instead of an action.\n- You gain proficiency with the poisoner's kit if you don't already have it. With one hour of work using a poisoner's kit and expending 50 gp worth of materials, you can create a number of doses of potent poison equal to your proficiency bonus. Once applied to a weapon or piece of ammunition, the poison retains its potency for 1 minute or until you hit with the weapon or ammunition. When a creature takes damage from the coated weapon or ammunition, that creature must succeed on a 14 Constitution saving throw or take 2d8 poison damage and become poisoned until the end of your next turn.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "shadow-touched",
+    "name": "Shadow Touched",
+    "source": "Tasha's Cauldron",
+    "desc": "Your exposure to the Shadowfell's magic has changed you, granting you the following benefits:",
+    "body": "# Shadow Touched\n\nYour exposure to the Shadowfell's magic has changed you, granting you the following benefits:\n\n- You learn the invisibility spell and one 1st-level spell of your choice. The 1st-level spell must be from the illusion or necromancy school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "skill-expert",
+    "name": "Skill Expert",
+    "source": "Tasha's Cauldron",
+    "desc": "You have honed your proficiency with particular skills, granting you the following benefits:",
+    "body": "# Skill Expert\n\nYou have honed your proficiency with particular skills, granting you the following benefits:\n\n- You gain proficiency in one skills of your choice.\n- Choose one skill in which you have proficiency. You gain expertise with that skill, which means your proficiency bonus is doubled for any ability check you make with it. The skill you choose must be one that isn't already benefiting from a feature, such as Expertise, that doubles your proficiency bonus.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "slasher",
+    "name": "Slasher",
+    "source": "Tasha's Cauldron",
+    "desc": "You've learned where to cut to have the greatest results, granting you the following benefits:",
+    "body": "# Slasher\n\nYou've learned where to cut to have the greatest results, granting you the following benefits:\n\n- Once per turn when you hit a creature with an attack that deals slashing damage, you can reduce the speed of the target by 10 feet until the start of your next turn.\n- When you score a critical hit that deals slashing damage to a creature, you grievously wound it. Until the start of your next turn, the target has disadvantage on all attack rolls.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "telekinetic",
+    "name": "Telekinetic",
+    "source": "Tasha's Cauldron",
+    "desc": "You learn to move things with your mind, granting you the following benefits:",
+    "body": "# Telekinetic\n\nYou learn to move things with your mind, granting you the following benefits:\n\n- You learn the mage hand cantrip. You can cast it without verbal or somatic components, and you can make the spectral hand invisible. If you already know this spell, its range increases by 30 feet when you cast it. Its spellcasting ability is the ability increased by this feat.\n- As a bonus action, you can try to telekinetically shove one creature you can see within 30 feet of you. When you do so, the target must succeed on a Strength saving throw (8 + your proficiency bonus + the ability modifier of the score increased by this feat) or be moved 5 feet toward you or away from you. A creature can willingly fail this save.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "telepathic",
+    "name": "Telepathic",
+    "source": "Tasha's Cauldron",
+    "desc": "You awaken the ability to mentally connect with others, granting you the following benefits:",
+    "body": "# Telepathic\n\nYou awaken the ability to mentally connect with others, granting you the following benefits:\n\n- You can speak telepathically to any creature you can see within 60 feet of you. Your telepathic utterances are in a language you know, and the creature understands you only if it knows that language. Your communication doesn't give the creature the ability to respond to you telepathically.\n- You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast it this way again. Your spellcasting ability for the spell is the ability increased by this feat. If you have spell slots of 2nd level or higher, you can cast this spell with them.",
+    "category": "General",
+    "prerequisite": null
+  },
+  {
+    "slug": "bountiful-luck",
+    "name": "Bountiful Luck",
+    "source": "Xanathar's Guide",
+    "desc": "Your people have extraordinary luck, which you have learned to mystically lend to your companions when you see them falter. You're not sure how you do it; you just wish it, and it happens. Surely a sign of fortune's favor!",
+    "body": "# Bountiful Luck\n\nYour people have extraordinary luck, which you have learned to mystically lend to your companions when you see them falter. You're not sure how you do it; you just wish it, and it happens. Surely a sign of fortune's favor!\n\nWhen an ally you can see within 30 feet of you rolls a 1 on the d20 for an attack roll, an ability check, or a saving throw, you can use your reaction to let the ally reroll the die. The ally must use the new roll.\n\nWhen you use this ability, you can't use your Lucky racial trait before the end of your next turn.",
+    "category": "General",
+    "prerequisite": "halfling"
+  },
+  {
+    "slug": "dragon-fear",
+    "name": "Dragon Fear",
+    "source": "Xanathar's Guide",
+    "desc": "When angered, you radiate menace. You gain the following benefits:",
+    "body": "# Dragon Fear\n\nWhen angered, you radiate menace. You gain the following benefits:\n\n- Instead of exhaling destructive energy, you can expend a use of your Breath Weapon trait to roar, forcing each creature of your choice within 30 feet of you to make a Wisdom saving throw (8 + your proficiency bonus + your Charisma modifier). A target automatically succeeds on the save if it can't hear or see you. On a failed save, a target becomes frightened of you for 1 minute. If the frightened target takes any damage, it can repeat the saving throw, ending the effect on itself on a success.",
+    "category": "General",
+    "prerequisite": "dragonborn"
+  },
+  {
+    "slug": "dragon-hide",
+    "name": "Dragon Hide",
+    "source": "Xanathar's Guide",
+    "desc": "You manifest scales and claws reminiscent of your draconic ancestors. You gain the following benefits:",
+    "body": "# Dragon Hide\n\nYou manifest scales and claws reminiscent of your draconic ancestors. You gain the following benefits:\n\n- Your scales harden. While you aren't wearing armor, you can calculate your AC as 13 + your Dexterity modifier. You can use a shield and still gain this benefit.\n- You grow retractable claws from the tips of your fingers. Extending or retracting the claws requires no action. The claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal slashing damage equal to 1d4 + your Strength modifier, instead of the normal bludgeoning damage for an unarmed strike.",
+    "category": "General",
+    "prerequisite": "dragonborn"
+  },
+  {
+    "slug": "drow-high-magic",
+    "name": "Drow High Magic",
+    "source": "Xanathar's Guide",
+    "desc": "You learn more of the magic typical of dark elves. You learn the detect magic spell and can cast it at will, without expending a spell slot. You also learn levitate and dispel magic, each of which you can cast once without expending a spell slot. You regain the ability to cast those two spells in this way when you finish a long rest. Charisma is your spellcasting ability for all three spells.",
+    "body": "# Drow High Magic\n\nYou learn more of the magic typical of dark elves. You learn the detect magic spell and can cast it at will, without expending a spell slot. You also learn levitate and dispel magic, each of which you can cast once without expending a spell slot. You regain the ability to cast those two spells in this way when you finish a long rest. Charisma is your spellcasting ability for all three spells.",
+    "category": "General",
+    "prerequisite": "elf"
+  },
+  {
+    "slug": "dwarven-fortitude",
+    "name": "Dwarven Fortitude",
+    "source": "Xanathar's Guide",
+    "desc": "You have the blood of dwarf heroes flowing through your veins. You gain the following benefits:",
+    "body": "# Dwarven Fortitude\n\nYou have the blood of dwarf heroes flowing through your veins. You gain the following benefits:\n\n- Whenever you take the Dodge action in combat, you can spend one Hit Die to heal yourself. Roll the die, add your Constitution modifier, and regain a number of hit points equal to the total (minimum of 1).",
+    "category": "General",
+    "prerequisite": "dwarf"
+  },
+  {
+    "slug": "elven-accuracy",
+    "name": "Elven Accuracy",
+    "source": "Xanathar's Guide",
+    "desc": "The accuracy of elves is legendary, especially that of elf archers and spellcasters. You have uncanny aim with attacks that rely on precision rather than brute force. You gain the following benefits:",
+    "body": "# Elven Accuracy\n\nThe accuracy of elves is legendary, especially that of elf archers and spellcasters. You have uncanny aim with attacks that rely on precision rather than brute force. You gain the following benefits:\n\n- Whenever you have advantage on an attack roll using Dexterity, Intelligence, Wisdom, or Charisma, you can reroll one of the dice once.",
+    "category": "General",
+    "prerequisite": "elf; half-elf"
+  },
+  {
+    "slug": "fade-away",
+    "name": "Fade Away",
+    "source": "Xanathar's Guide",
+    "desc": "Your people are clever, with a knack for illusion magic. You have learned a magical trick for fading away when you suffer harm. You gain the following benefits:",
+    "body": "# Fade Away\n\nYour people are clever, with a knack for illusion magic. You have learned a magical trick for fading away when you suffer harm. You gain the following benefits:\n\n- Immediately after you take damage, you can use a reaction to magically become invisible until the end of your next turn or until you attack, deal damage, or force someone to make a saving throw. Once you use this ability, you can't do so again until you finish a short or long rest.",
+    "category": "General",
+    "prerequisite": "gnome"
+  },
+  {
+    "slug": "fey-teleportation",
+    "name": "Fey Teleportation",
+    "source": "Xanathar's Guide",
+    "desc": "Your study of high elven lore has unlocked fey power that few other elves possess, except your eladrin cousins. Drawing on your fey ancestry, you can momentarily stride through the Feywild to shorten your path from one place to another. You gain the following benefits:",
+    "body": "# Fey Teleportation\n\nYour study of high elven lore has unlocked fey power that few other elves possess, except your eladrin cousins. Drawing on your fey ancestry, you can momentarily stride through the Feywild to shorten your path from one place to another. You gain the following benefits:\n\n- You learn to speak, read, and write Sylvan.\n- You learn the misty step spell and can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a short or long rest. Intelligence is your spellcasting ability for this spell.",
+    "category": "General",
+    "prerequisite": "elf"
+  },
+  {
+    "slug": "flames-of-phlegethos",
+    "name": "Flames of Phlegethos",
+    "source": "Xanathar's Guide",
+    "desc": "You learn to call on hellfire to serve your commands. You gain the following benefits:",
+    "body": "# Flames of Phlegethos\n\nYou learn to call on hellfire to serve your commands. You gain the following benefits:\n\n- When you roll fire damage for a spell you cast, you can reroll any roll of 1 on the fire damage dice, but you must use the new roll, even if it is another 1.\n- Whenever you cast a spell that deals fire damage, you can cause flames to wreathe you until the end of your next turn. The flames don't harm you or your possessions, and they shed bright light out to 30 feet and dim light for an additional 30 feet. While the flames are present, any creature within 5 feet of you that hits you with a melee attack takes 1d4 fire damage.",
+    "category": "General",
+    "prerequisite": "tiefling"
+  },
+  {
+    "slug": "infernal-constitution",
+    "name": "Infernal Constitution",
+    "source": "Xanathar's Guide",
+    "desc": "Fiendish blood runs strong in you, unlocking a resilience akin to that possessed by some fiends. You gain the following benefits:",
+    "body": "# Infernal Constitution\n\nFiendish blood runs strong in you, unlocking a resilience akin to that possessed by some fiends. You gain the following benefits:\n\n- You have resistance to cold and poison damage.\n- You have advantage on saving throws against being poisoned.",
+    "category": "General",
+    "prerequisite": "tiefling"
+  },
+  {
+    "slug": "orcish-fury",
+    "name": "Orcish Fury",
+    "source": "Xanathar's Guide",
+    "desc": "Your fury burns tirelessly. You gain the following benefits:",
+    "body": "# Orcish Fury\n\nYour fury burns tirelessly. You gain the following benefits:\n\n- When you hit with an attack using a simple or martial weapon, you can roll one of the weapon's damage dice an additional time and add it as extra damage of the weapon's damage type. Once you use this ability, you can't use it again until you finish a short or long rest.\n- Immediately after you use your Relentless Endurance trait, you can use your reaction to make one weapon attack.",
+    "category": "General",
+    "prerequisite": "half-orc"
+  },
+  {
+    "slug": "prodigy",
+    "name": "Prodigy",
+    "source": "Xanathar's Guide",
+    "desc": "You have a knack for learning new things. You gain the following benefits:",
+    "body": "# Prodigy\n\nYou have a knack for learning new things. You gain the following benefits:\n\n- You gain one skills of your choice, one tool proficiency of your choice, and fluency in one language of your choice.\n- Choose one skill in which you have proficiency. You gain expertise with that skill, which means your proficiency bonus is doubled for any ability check you make with it. The skill you choose must be one that isn't already benefiting from a feature, such as Expertise, that doubles your proficiency bonus.",
+    "category": "General",
+    "prerequisite": "half-elf; half-orc; human"
+  },
+  {
+    "slug": "second-chance",
+    "name": "Second Chance",
+    "source": "Xanathar's Guide",
+    "desc": "Fortune favors you when someone tries to strike you. You gain the following benefits:",
+    "body": "# Second Chance\n\nFortune favors you when someone tries to strike you. You gain the following benefits:\n\n- When a creature you can see hits you with an attack roll, you can use your reaction to force that creature to reroll. Once you use this ability, you can't use it again until you roll initiative at the start of combat or until you finish a short or long rest.",
+    "category": "General",
+    "prerequisite": "halfling"
+  },
+  {
+    "slug": "squat-nimbleness",
+    "name": "Squat Nimbleness",
+    "source": "Xanathar's Guide",
+    "desc": "You are uncommonly nimble for your race. You gain the following benefits:",
+    "body": "# Squat Nimbleness\n\nYou are uncommonly nimble for your race. You gain the following benefits:\n\n- Increase your walking speed by 5 feet.\n- You gain proficiency in the Acrobatics or Athletics skill (your choice).\n- You have advantage on any Strength (Athletics) or Dexterity (Acrobatics) check you make to escape from being grappled.",
+    "category": "General",
+    "prerequisite": "dwarf; small race"
+  },
+  {
+    "slug": "wood-elf-magic",
+    "name": "Wood Elf Magic",
+    "source": "Xanathar's Guide",
+    "desc": "You learn the magic of the primeval woods, which are revered and protected by your people. You learn one druid cantrip of your choice. You also learn the longstrider and pass without trace spells, each of which you can cast once without expending a spell slot. You regain the ability to cast these two spells in this way when you finish a long rest. Wisdom is your spellcasting ability for all three spells.",
+    "body": "# Wood Elf Magic\n\nYou learn the magic of the primeval woods, which are revered and protected by your people. You learn one druid cantrip of your choice. You also learn the longstrider and pass without trace spells, each of which you can cast once without expending a spell slot. You regain the ability to cast these two spells in this way when you finish a long rest. Wisdom is your spellcasting ability for all three spells.",
+    "category": "General",
+    "prerequisite": "elf"
+  },
+  {
+    "slug": "alert",
+    "name": "Alert",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Alert\n\nYou gain the following benefits.\n\n\n### Initiative Proficiency\nWhen you roll Initiative, you can add your Proficiency to the roll.\n\n\n### Initiative Swap\nImmediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the Incapacitated condition.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "archery",
+    "name": "Archery",
+    "source": "XPHB",
+    "desc": "You gain a +2 bonus to attack rolls you make with Ranged weapons.",
+    "body": "# Archery\n\nYou gain a +2 bonus to attack rolls you make with Ranged weapons.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "blessed-warrior",
+    "name": "Blessed Warrior",
+    "source": "XPHB",
+    "desc": "You learn two Cleric cantrips of your choice. Guidance and Sacred Flame are recommended. The chosen cantrips count as Paladin spells for you, and Charisma is your spellcasting ability for them. Whenever you gain a Paladin level, you can replace one of these cantrips with another Cleric cantrip.",
+    "body": "# Blessed Warrior\n\nYou learn two Cleric cantrips of your choice. Guidance and Sacred Flame are recommended. The chosen cantrips count as Paladin spells for you, and Charisma is your spellcasting ability for them. Whenever you gain a Paladin level, you can replace one of these cantrips with another Cleric cantrip.",
+    "category": "FS:P",
+    "prerequisite": null
+  },
+  {
+    "slug": "blind-fighting",
+    "name": "Blind Fighting",
+    "source": "XPHB",
+    "desc": "You have Blindsight with a range of 10 feet.",
+    "body": "# Blind Fighting\n\nYou have Blindsight with a range of 10 feet.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "crafter",
+    "name": "Crafter",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Crafter\n\nYou gain the following benefits.\n\n\n### Tool Proficiency\nYou gain proficiency with three different Artisan's Tools of your choice from the Fast Crafting table.\n\n\n### Discount\nWhenever you buy a nonmagical item, you receive a 20 percent discount on it.\n\n\n### Fast Crafting\nWhen you finish a Long Rest, you can craft one piece of gear from the Fast Crafting table, provided you have the Artisan's Tools associated with that item and have proficiency with those tools. The item lasts until you finish another Long Rest, at which point the item falls apart.\n**Fast Crafting**\n\nArtisan's Tools | Crafted Gear\n--- | ---\nCarpenter's Tools | Ladder, Torch\nLeatherworker's Tools | Crossbow Bolt Case, Map or Scroll Case, Pouch\nMason's Tools | Block and Tackle\nPotter's Tools | Jug, Lamp\nSmith's Tools | Ball Bearings, Bucket, Caltrops, Grappling Hook, Iron Pot\nTinker's Tools | Bell, Shovel, Tinderbox\nWeaver's Tools | Basket, Rope, Net, Tent\nWoodcarver's Tools | Club, Greatclub, Quarterstaff",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "defense",
+    "name": "Defense",
+    "source": "XPHB",
+    "desc": "While you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+    "body": "# Defense\n\nWhile you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "druidic-warrior",
+    "name": "Druidic Warrior",
+    "source": "XPHB",
+    "desc": "You learn two Druid cantrips of your choice. Guidance and Starry Wisp are recommended. The chosen cantrips count as Ranger spells for you, and Wisdom is your spellcasting ability for them. Whenever you gain a Ranger level, you can replace one of these cantrips with another Druid cantrip.",
+    "body": "# Druidic Warrior\n\nYou learn two Druid cantrips of your choice. Guidance and Starry Wisp are recommended. The chosen cantrips count as Ranger spells for you, and Wisdom is your spellcasting ability for them. Whenever you gain a Ranger level, you can replace one of these cantrips with another Druid cantrip.",
+    "category": "FS:R",
+    "prerequisite": null
+  },
+  {
+    "slug": "dueling",
+    "name": "Dueling",
+    "source": "XPHB",
+    "desc": "When you're holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.",
+    "body": "# Dueling\n\nWhen you're holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "great-weapon-fighting",
+    "name": "Great Weapon Fighting",
+    "source": "XPHB",
+    "desc": "When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the 2h or V property to gain this benefit.",
+    "body": "# Great Weapon Fighting\n\nWhen you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the 2h or V property to gain this benefit.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "healer",
+    "name": "Healer",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Healer\n\nYou gain the following benefits.\n\n\n### Battle Medic\nIf you have a Healer's Kit, you can expend one use of it and tend to a creature within 5 feet of yourself as a Utilize action. That creature can expend one of its Hit Point Dice, and you then roll that die. The creature regains a number of Hit Points equal to the roll plus your Proficiency.\n\n\n### Healing Rerolls\nWhenever you roll a die to determine the number of Hit Points you restore with a spell or with this feat's Battle Medic benefit, you can reroll the die if it rolls a 1, and you must use the new roll.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "interception",
+    "name": "Interception",
+    "source": "XPHB",
+    "desc": "When a creature you can see hits another creature within 5 feet of you with an attack roll, you can take a Reaction to reduce the damage dealt to the target by 1d10 plus your Proficiency. You must be holding a Shield or a Simple or Martial weapon to use this Reaction.",
+    "body": "# Interception\n\nWhen a creature you can see hits another creature within 5 feet of you with an attack roll, you can take a Reaction to reduce the damage dealt to the target by 1d10 plus your Proficiency. You must be holding a Shield or a Simple or Martial weapon to use this Reaction.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "lucky",
+    "name": "Lucky",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Lucky\n\nYou gain the following benefits.\n\n\n### Luck Points\nYou have a number of Luck Points equal to your Proficiency and can spend the points on the benefits below. You regain your expended Luck Points when you finish a Long Rest.\n\n\n### Advantage\nWhen you roll a d20 for a D20 Test, you can spend 1 Luck Point to give yourself Advantage on the roll.\n\n\n### Disadvantage\nWhen a creature rolls a d20 for an attack roll against you, you can spend 1 Luck Point to impose Disadvantage on that roll.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "magic-initiate",
+    "name": "Magic Initiate",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Magic Initiate\n\nYou gain the following benefits.\n\n\n### Two Cantrips\nYou learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).\n\n\n### Level 1 Spell\nChoose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.\n\n\n### Spell Change\nWhenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.\n\n\n### Repeatable\nYou can take this feat more than once, but you must choose a different spell list each time.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "musician",
+    "name": "Musician",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Musician\n\nYou gain the following benefits.\n\n\n### Instrument Training\nYou gain proficiency with three Musical Instruments of your choice.\n\n\n### Encouraging Song\nAs you finish a Short Rest or Long Rest, you can play a song on a Musical Instrument with which you have proficiency and give Heroic Inspiration to allies who hear the song. The number of allies you can affect in this way equals your Proficiency.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "protection",
+    "name": "Protection",
+    "source": "XPHB",
+    "desc": "When a creature you can see attacks a target other than you that is within 5 feet of you, you can take a Reaction to interpose your Shield if you're holding one. You impose Disadvantage on the triggering attack roll and all other attack rolls against the target until the start of your next turn if you remain within 5 feet of the target.",
+    "body": "# Protection\n\nWhen a creature you can see attacks a target other than you that is within 5 feet of you, you can take a Reaction to interpose your Shield if you're holding one. You impose Disadvantage on the triggering attack roll and all other attack rolls against the target until the start of your next turn if you remain within 5 feet of the target.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "savage-attacker",
+    "name": "Savage Attacker",
+    "source": "XPHB",
+    "desc": "You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.",
+    "body": "# Savage Attacker\n\nYou've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "skilled",
+    "name": "Skilled",
+    "source": "XPHB",
+    "desc": "You gain proficiency in any combination of three Skill List; Skills or tools of your choice.",
+    "body": "# Skilled\n\nYou gain proficiency in any combination of three Skill List; Skills or tools of your choice.\n\n\n### Repeatable\nYou can take this feat more than once.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "tavern-brawler",
+    "name": "Tavern Brawler",
+    "source": "XPHB",
+    "desc": "You gain the following benefits.",
+    "body": "# Tavern Brawler\n\nYou gain the following benefits.\n\n\n### Enhanced Unarmed Strike\nWhen you hit with your Unarmed Strike and deal damage, you can deal Bludgeoning damage equal to 1d4 plus your Strength modifier instead of the normal damage of an Unarmed Strike.\n\n\n### Damage Rerolls\nWhenever you roll a damage die for your Unarmed Strike, you can reroll the die if it rolls a 1, and you must use the new roll.\n\n\n### Improvised Weaponry\nYou have proficiency with improvised weapons.\n\n\n### Push\nWhen you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can deal damage to the target and also push it 5 feet away from you. You can use this benefit only once per turn.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "thrown-weapon-fighting",
+    "name": "Thrown Weapon Fighting",
+    "source": "XPHB",
+    "desc": "When you hit with a ranged attack roll using a weapon that has the T property, you gain a +2 bonus to the damage roll.",
+    "body": "# Thrown Weapon Fighting\n\nWhen you hit with a ranged attack roll using a weapon that has the T property, you gain a +2 bonus to the damage roll.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "tough",
+    "name": "Tough",
+    "source": "XPHB",
+    "desc": "Your Hit Points maximum increases by an amount equal to twice your character level when you gain this feat. Whenever you gain a character level thereafter, your Hit Points maximum increases by an additional 2 Hit Points.",
+    "body": "# Tough\n\nYour Hit Points maximum increases by an amount equal to twice your character level when you gain this feat. Whenever you gain a character level thereafter, your Hit Points maximum increases by an additional 2 Hit Points.",
+    "category": "O",
+    "prerequisite": null
+  },
+  {
+    "slug": "two-weapon-fighting",
+    "name": "Two-Weapon Fighting",
+    "source": "XPHB",
+    "desc": "When you make an extra attack as a result of using a weapon that has the L property, you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage.",
+    "body": "# Two-Weapon Fighting\n\nWhen you make an extra attack as a result of using a weapon that has the L property, you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage.",
+    "category": "FS",
+    "prerequisite": null
+  },
+  {
+    "slug": "unarmed-fighting",
+    "name": "Unarmed Fighting",
+    "source": "XPHB",
+    "desc": "When you hit with your Unarmed Strike and deal damage, you can deal Bludgeoning damage equal to 1d6 plus your Strength modifier instead of the normal damage of an Unarmed Strike. If you aren't holding any weapons or a Shield when you make the attack roll, the d6 becomes a d8.",
+    "body": "# Unarmed Fighting\n\nWhen you hit with your Unarmed Strike and deal damage, you can deal Bludgeoning damage equal to 1d6 plus your Strength modifier instead of the normal damage of an Unarmed Strike. If you aren't holding any weapons or a Shield when you make the attack roll, the d6 becomes a d8.\n\nAt the start of each of your turns, you can deal 1d4 Bludgeoning damage to one creature Grappled by you.",
+    "category": "FS",
+    "prerequisite": null
+  }
+]

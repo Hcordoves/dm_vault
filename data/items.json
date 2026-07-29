@@ -1,1 +1,2792 @@
-[{"name": "Axespear", "slug": "axespear", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "25 gp", "damage_dice": "1d8", "damage_type": "slashing", "weight": "8 lb.", "properties": ["double-headed (1d4)", "two-handed"]}, {"name": "Barge Pole", "slug": "barge-pole", "category": "Simple Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "1 sp", "damage_dice": "1d6", "damage_type": "bludgeoning", "weight": "5 lb.", "properties": ["reach", "special", "two-handed"]}, {"name": "Battleaxe", "slug": "battleaxe", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "10 gp", "damage_dice": "1d8", "damage_type": "slashing", "weight": "4 lb.", "properties": ["versatile (1d10)"]}, {"name": "Bladed Scarf", "slug": "bladed-scarf", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "100 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "3 lb.", "properties": ["finesse", "reach", "special"]}, {"name": "Blowgun", "slug": "blowgun", "category": "Martial Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "10 gp", "damage_dice": "1", "damage_type": "piercing", "weight": "1 lb.", "properties": ["ammunition (range 25/100)", "loading"]}, {"name": "Blunderbuss", "slug": "blunderbuss", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "75 gp", "damage_dice": "2d4", "damage_type": "piercing", "weight": "12 lb.", "properties": ["ammunition", "gunpowder", "loading", "special", "two-handed"]}, {"name": "Bolas", "slug": "bolas", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "5 gp", "damage_dice": "", "damage_type": "", "weight": "2 lb.", "properties": ["special", "thrown (range 5/15)"]}, {"name": "Chain Hook", "slug": "chain-hook", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "15 gp", "damage_dice": "1d6", "damage_type": "slashing", "weight": "3 lb.", "properties": ["reach", "special", "thrown (range 10/20)"]}, {"name": "Chakram", "slug": "chakram", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "15 gp", "damage_dice": "1d6", "damage_type": "slashing", "weight": "1 lb.", "properties": ["thrown (range 20/60)"]}, {"name": "Climbing Adze", "slug": "climbing-adze", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "6 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "3 lb.", "properties": ["light"]}, {"name": "Clockwork Crossbow", "slug": "clockwork-crossbow", "category": "Simple Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "100 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "8 lb.", "properties": ["ammunition (60/240)", "magazine (6)", "two-handed"]}, {"name": "Club", "slug": "club", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "1 sp", "damage_dice": "1d4", "damage_type": "bludgeoning", "weight": "2 lb.", "properties": ["light"]}, {"name": "Club Shield", "slug": "club-shield", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "25 gp", "damage_dice": "1d4", "damage_type": "bludgeoning", "weight": "2 lb.", "properties": ["light", "special"]}, {"name": "Crossbow, hand", "slug": "crossbow-hand", "category": "Martial Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "75 gp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "3 lb.", "properties": ["ammunition (range 30/120)", "light", "loading"]}, {"name": "Crossbow, heavy", "slug": "crossbow-heavy", "category": "Martial Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "50 gp", "damage_dice": "1d10", "damage_type": "piercing", "weight": "18 lb.", "properties": ["ammunition (range 100/400)", "heavy", "loading", "two-handed"]}, {"name": "Crossbow, light", "slug": "crossbow-light", "category": "Simple Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "25 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "5 lb.", "properties": ["ammunition (range 80/320)", "loading", "two-handed"]}, {"name": "Dagger", "slug": "dagger", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "2 gp", "damage_dice": "1d4", "damage_type": "piercing", "weight": "1 lb.", "properties": ["finesse", "light", "thrown (range 20/60)"]}, {"name": "Dart", "slug": "dart", "category": "Simple Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 cp", "damage_dice": "1d4", "damage_type": "piercing", "weight": "1/4 lb.", "properties": ["finesse", "thrown (range 20/60)"]}, {"name": "Double Axe", "slug": "double-axe", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d8", "damage_type": "slashing", "weight": "10 lb.", "properties": ["double-headed (1d6)", "heavy", "two-handed"]}, {"name": "Dwarven Arquebus", "slug": "dwarven-arquebus", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "100 gp", "damage_dice": "2d6", "damage_type": "piercing", "weight": "20 lb.", "properties": ["ammunition (range 25/100)", "gunpowder", "heavy", "loading", "two-handed"]}, {"name": "Dwarven Axe", "slug": "dwarven-axe", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "15 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "6 lb.", "properties": ["special", "versatile (1d10)"]}, {"name": "Dwarven Revolving Musket", "slug": "dwarven-revolving-musket", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "200 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "12 lb.", "properties": ["ammunition (range 80/320)", "gunpowder", "magazine (8)", "two-handed"]}, {"name": "Elven Dueling Blade", "slug": "elven-dueling-blade", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "4 lb.", "properties": ["finesse", "two-handed"]}, {"name": "Flail", "slug": "flail", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "10 gp", "damage_dice": "1d8", "damage_type": "bludgeoning", "weight": "2 lb.", "properties": []}, {"name": "Glaive", "slug": "glaive", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "20 gp", "damage_dice": "1d10", "damage_type": "slashing", "weight": "6 lb.", "properties": ["heavy", "reach", "two-handed"]}, {"name": "Granite Fist", "slug": "granite-fist", "category": "Simple Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "25 gp", "damage_dice": "1d4", "damage_type": "bludgeoning", "weight": "5 lb.", "properties": [""]}, {"name": "Greataxe", "slug": "greataxe", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "30 gp", "damage_dice": "1d12", "damage_type": "slashing", "weight": "7 lb.", "properties": ["heavy", "two-handed"]}, {"name": "Greatclub", "slug": "greatclub", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "2 sp", "damage_dice": "1d8", "damage_type": "bludgeoning", "weight": "10 lb.", "properties": ["two-handed"]}, {"name": "Greatsword", "slug": "greatsword", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "50 gp", "damage_dice": "2d6", "damage_type": "slashing", "weight": "6 lb.", "properties": ["heavy", "two-handed"]}, {"name": "Halberd", "slug": "halberd", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "20 gp", "damage_dice": "1d10", "damage_type": "slashing", "weight": "6 lb.", "properties": ["heavy", "reach", "two-handed"]}, {"name": "Hand Trebuchet", "slug": "hand-trebuchet", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "4 gp", "damage_dice": "", "damage_type": "", "weight": "3 lb.", "properties": ["ammunition (range 60/240)", "special"]}, {"name": "Handaxe", "slug": "handaxe", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 gp", "damage_dice": "1d6", "damage_type": "slashing", "weight": "2 lb.", "properties": ["light", "thrown (range 20/60)"]}, {"name": "Javelin", "slug": "javelin", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 sp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "2 lb.", "properties": ["thrown (range 30/120)"]}, {"name": "Joining Dirks", "slug": "joining-dirks", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "2 lb.", "properties": ["finesse", "light", "special"]}, {"name": "Khopesh", "slug": "khopesh", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "25 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "4 lb.", "properties": ["versatile (1d8)"]}, {"name": "Lance", "slug": "lance", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "10 gp", "damage_dice": "1d12", "damage_type": "piercing", "weight": "6 lb.", "properties": ["reach", "special"]}, {"name": "Light hammer", "slug": "light-hammer", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "2 gp", "damage_dice": "1d4", "damage_type": "bludgeoning", "weight": "2 lb.", "properties": ["light", "thrown (range 20/60)"]}, {"name": "Light Pick", "slug": "light-pick", "category": "Simple Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "3 gp", "damage_dice": "1d4", "damage_type": "piercing", "weight": "2 lb.", "properties": ["light", "thrown (20/60)", ""]}, {"name": "Longbow", "slug": "longbow", "category": "Martial Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "50 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "2 lb.", "properties": ["ammunition (range 150/600)", "heavy", "two-handed"]}, {"name": "Longsword", "slug": "longsword", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "15 gp", "damage_dice": "1d8", "damage_type": "slashing", "weight": "3 lb.", "properties": ["versatile (1d10)"]}, {"name": "Mace", "slug": "mace", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 gp", "damage_dice": "1d6", "damage_type": "bludgeoning", "weight": "4 lb.", "properties": []}, {"name": "Maul", "slug": "maul", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "10 gp", "damage_dice": "2d6", "damage_type": "bludgeoning", "weight": "10 lb.", "properties": ["heavy", "two-handed"]}, {"name": "Morningstar", "slug": "morningstar", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "15 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "4 lb.", "properties": null}, {"name": "Musket", "slug": "musket", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d10", "damage_type": "piercing", "weight": "10 lb.", "properties": ["ammunition (range 80/320)", "gunpowder", "loading", "two-handed"]}, {"name": "Net", "slug": "net", "category": "Martial Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "1 gp", "damage_dice": "0", "damage_type": "", "weight": "3 lb.", "properties": ["special", "thrown (range 5/15)"]}, {"name": "Pike", "slug": "pike", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 gp", "damage_dice": "1d10", "damage_type": "piercing", "weight": "18 lb.", "properties": ["heavy", "reach", "two-handed"]}, {"name": "Pistol", "slug": "pistol", "category": "Simple Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "25 gp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "5 lb.", "properties": ["ammunition (range 30/120)", "gunpowder", "light", "loading"]}, {"name": "Pneumatic War Pick", "slug": "pneumatic-war-pick", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d4", "damage_type": "piercing", "weight": "4 lb.", "properties": ["special"]}, {"name": "Quarterstaff", "slug": "quarterstaff", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "2 sp", "damage_dice": "1d6", "damage_type": "bludgeoning", "weight": "4 lb.", "properties": ["versatile (1d8)"]}, {"name": "Rapier", "slug": "rapier", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "25 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "2 lb.", "properties": ["finesse"]}, {"name": "Scimitar", "slug": "scimitar", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "25 gp", "damage_dice": "1d6", "damage_type": "slashing", "weight": "3 lb.", "properties": ["finesse", "light"]}, {"name": "Shashka", "slug": "shashka", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "20 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "4 lb.", "properties": ["special", "versatile (1d10)"]}, {"name": "Shortbow", "slug": "shortbow", "category": "Simple Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "25 gp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "2 lb.", "properties": ["ammunition (range 80/320)", "two-handed"]}, {"name": "Shortsword", "slug": "shortsword", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "10 gp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "2 lb.", "properties": ["finesse", "light"]}, {"name": "Shotel", "slug": "shotel", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "3 lb.", "properties": ["finesse", "special"]}, {"name": "Sickle", "slug": "sickle", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "1 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "2 lb.", "properties": ["light"]}, {"name": "Sling", "slug": "sling", "category": "Simple Ranged Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "1 sp", "damage_dice": "1d4", "damage_type": "bludgeoning", "weight": "0 lb.", "properties": ["ammunition (range 30/120)"]}, {"name": "Spear", "slug": "spear", "category": "Simple Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "1 gp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "3 lb.", "properties": ["thrown (range 20/60)", "versatile (1d8)"]}, {"name": "Stone Rake", "slug": "stone-rake", "category": "Simple Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "5 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "5 lb.", "properties": ["two-handed"]}, {"name": "Temple Sword", "slug": "temple-sword", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "35 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "3 lb.", "properties": ["finesse", "light"]}, {"name": "Trident", "slug": "trident", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 gp", "damage_dice": "1d6", "damage_type": "piercing", "weight": "4 lb.", "properties": ["thrown (range 20/60)", "versatile (1d8)"]}, {"name": "War pick", "slug": "war-pick", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "5 gp", "damage_dice": "1d8", "damage_type": "piercing", "weight": "2 lb.", "properties": []}, {"name": "Warhammer", "slug": "warhammer", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "15 gp", "damage_dice": "1d8", "damage_type": "bludgeoning", "weight": "2 lb.", "properties": ["versatile (1d10)"]}, {"name": "Whip", "slug": "whip", "category": "Martial Melee Weapons", "document__slug": "wotc-srd", "document__title": "5e Core Rules", "document__license_url": "http://open5e.com/legal", "document__url": "http://dnd.wizards.com/articles/features/systems-reference-document-srd", "cost": "2 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "3 lb.", "properties": ["finesse", "reach"]}, {"name": "Whipsaw", "slug": "whipsaw", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "15 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "2 lb.", "properties": ["finesse"]}, {"name": "Wormsilk Net", "slug": "wormsilk-net", "category": "Martial Ranged Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "60 gp", "damage_dice": "", "damage_type": "", "weight": "2 lb.", "properties": ["special", "thrown (range 10/20)"]}, {"name": "Wormsilk Whip", "slug": "wormsilk-whip", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "50 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "3 lb.", "properties": ["finesse", "reach"]}, {"name": "Wrist Knife", "slug": "wrist-knife", "category": "Martial Melee Weapons", "document__slug": "toh", "document__title": "Tome of Heroes", "document__license_url": "http://open5e.com/legal", "document__url": "https://koboldpress.com/kpstore/product/tome-of-heroes-for-5th-edition/", "cost": "4 gp", "damage_dice": "1d4", "damage_type": "slashing", "weight": "1 lb.", "properties": ["finesse", "light"]}]
+[
+  {
+    "slug": "jewel-of-three-prayers-awakened",
+    "name": "Jewel of Three Prayers (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Jewel of Three Prayers (Awakened)",
+    "source": "CRCotN"
+  },
+  {
+    "slug": "jewel-of-three-prayers-exalted",
+    "name": "Jewel of Three Prayers (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Jewel of Three Prayers (Exalted)",
+    "source": "CRCotN"
+  },
+  {
+    "slug": "jakarions-staff-of-frost",
+    "name": "Jakarion's Staff of Frost",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Jakarion's Staff of Frost",
+    "source": "Curse of Strahd"
+  },
+  {
+    "slug": "blade-of-broken-mirrors-awakened",
+    "name": "Blade of Broken Mirrors (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Blade of Broken Mirrors (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "blade-of-broken-mirrors-exalted",
+    "name": "Blade of Broken Mirrors (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Blade of Broken Mirrors (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "danoths-visor-awakened",
+    "name": "Danoth's Visor (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Danoth's Visor (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "danoths-visor-exalted",
+    "name": "Danoth's Visor (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Danoth's Visor (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "grimoire-infinitus-awakened",
+    "name": "Grimoire Infinitus (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Grimoire Infinitus (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "grimoire-infinitus-exalted",
+    "name": "Grimoire Infinitus (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Grimoire Infinitus (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "grovelthrash-awakened",
+    "name": "Grovelthrash (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Grovelthrash (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "grovelthrash-exalted",
+    "name": "Grovelthrash (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Grovelthrash (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "hide-of-the-feral-guardian-awakened",
+    "name": "Hide of the Feral Guardian (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Hide of the Feral Guardian (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "hide-of-the-feral-guardian-exalted",
+    "name": "Hide of the Feral Guardian (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Hide of the Feral Guardian (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "infiltrators-key-awakened",
+    "name": "Infiltrator's Key (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Infiltrator's Key (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "infiltrators-key-exalted",
+    "name": "Infiltrator's Key (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Infiltrator's Key (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "lash-of-shadows-awakened",
+    "name": "Lash of Shadows (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Lash of Shadows (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "lash-of-shadows-exalted",
+    "name": "Lash of Shadows (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Lash of Shadows (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "mace-of-the-black-crown-awakened",
+    "name": "Mace of the Black Crown (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Mace of the Black Crown (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "mace-of-the-black-crown-exalted",
+    "name": "Mace of the Black Crown (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Mace of the Black Crown (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "ruins-wake-awakened",
+    "name": "Ruin's Wake (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Ruin's Wake (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "ruins-wake-exalted",
+    "name": "Ruin's Wake (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Ruin's Wake (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "silken-spite-awakened",
+    "name": "Silken Spite (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Silken Spite (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "silken-spite-exalted",
+    "name": "Silken Spite (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Silken Spite (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "stormgirdle-awakened",
+    "name": "Stormgirdle (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Stormgirdle (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "stormgirdle-exalted",
+    "name": "Stormgirdle (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Stormgirdle (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "the-bloody-end-awakened",
+    "name": "The Bloody End (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# The Bloody End (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "the-bloody-end-exalted",
+    "name": "The Bloody End (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# The Bloody End (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "verminshroud-awakened",
+    "name": "Verminshroud (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Verminshroud (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "verminshroud-exalted",
+    "name": "Verminshroud (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Verminshroud (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "will-of-the-talon-awakened",
+    "name": "Will of the Talon (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Will of the Talon (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "will-of-the-talon-exalted",
+    "name": "Will of the Talon (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Will of the Talon (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "wreath-of-the-prism-awakened",
+    "name": "Wreath of the Prism (Awakened)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Wreath of the Prism (Awakened)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "wreath-of-the-prism-exalted",
+    "name": "Wreath of the Prism (Exalted)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Wreath of the Prism (Exalted)",
+    "source": "Explorer's Guide to Wildemount"
+  },
+  {
+    "slug": "prosthetic-limb",
+    "name": "Prosthetic Limb",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Prosthetic Limb",
+    "source": "FRHoF"
+  },
+  {
+    "slug": "professor-skant",
+    "name": "Professor Skant",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "The professor orb owned by Vellynne Harpell and stolen by Nass Lantomir calls itself Professor Skant. It is lawful good, and it has a Wisdom of 11 and a Charisma of 9 (as a professor orb, it has an Intelligence of 18). It speaks and reads Common, Draconic, Elvish, and Loross (the dead language of the Empire of Netheril). Professor Skant is a chatterbox and assumes all humanoids are dunderheads. When elaborating on its areas of expertise, it adopts an unintentionally patronizing tone. It has the following four areas of expertise:",
+    "body": "# Professor Skant\n\nThe professor orb owned by Vellynne Harpell and stolen by Nass Lantomir calls itself Professor Skant. It is lawful good, and it has a Wisdom of 11 and a Charisma of 9 (as a professor orb, it has an Intelligence of 18). It speaks and reads Common, Draconic, Elvish, and Loross (the dead language of the Empire of Netheril). Professor Skant is a chatterbox and assumes all humanoids are dunderheads. When elaborating on its areas of expertise, it adopts an unintentionally patronizing tone. It has the following four areas of expertise:\n\n- The history of Netheril (see the \"Fate of Netheril\" sidebar)\n- Vampirism and the traits of vampires\n- Rituals surrounding the making, bottling, and drinking of Elverquisst (a rare, ruby-colored elven liquor distilled from sunshine and rare summer fruits)\n- The tarrasque (see the Monster Manual)\n\n\nWhen making an Intelligence check to recall lore from any of its areas of expertise, the orb has a +9 bonus to its roll (including its Intelligence modifier).\n\nProfessor Skant takes the form of a smooth, solid, 5-pound sphere of smoky gray quartz about the size of a grapefruit. Close examination reveals two or more pinpricks of silver light deep inside the sphere.\n\nProfessor Skant can see and hear normally out to a range of 60 feet. Unlike most sentient items, the orb has no will of its own and can't initiate a conflict with the creature in possession of it.\n\nIn addition to the knowledge it possesses, Professor Skant can cast the mage hand cantrip at will. It uses the spell only to transport itself. Its spellcasting ability is Intelligence.",
+    "source": "Icewind Dale Rime of the Frostmaiden"
+  },
+  {
+    "slug": "book-of-vile-darkness-variant",
+    "name": "Book of Vile Darkness (Variant)",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Book of Vile Darkness (Variant)",
+    "source": "KftGV"
+  },
+  {
+    "slug": "enchanted-three-dragon-ante-set",
+    "name": "Enchanted Three-Dragon Ante Set",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Enchanted Three-Dragon Ante Set",
+    "source": "LLK"
+  },
+  {
+    "slug": "abacus",
+    "name": "Abacus",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "acid-vial",
+    "name": "Acid (Vial)",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "25 gp",
+    "desc": "As an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon.\nOn a hit, the target takes 2d6 acid damage.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 1 lb\n\nAs an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon.\nOn a hit, the target takes 2d6 acid damage.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "alchemists-fire-flask",
+    "name": "Alchemist'S Fire (Flask)",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "50 gp",
+    "desc": "This sticky, adhesive fluid ignites when exposed to air.\nAs an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's fire as an improvised weapon.\nOn a hit, the target takes 1d4 fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 50 gp\n- Weight: 1 lb\n\nThis sticky, adhesive fluid ignites when exposed to air.\nAs an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's fire as an improvised weapon.\nOn a hit, the target takes 1d4 fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "alchemists-supplies",
+    "name": "Alchemist'S Supplies",
+    "type": "Tools",
+    "weight": "8 lb",
+    "cost": "50 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 50 gp\n- Weight: 8 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "alms-box",
+    "name": "Alms Box",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "A small box for alms, typically found in a priest's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nA small box for alms, typically found in a priest's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "amulet",
+    "name": "Amulet",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "5 gp",
+    "desc": "A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic.\nAppendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 1 lb\n\nA holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic.\nAppendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "animal-feed-1-day",
+    "name": "Animal Feed (1 Day)",
+    "type": "Mounts and Vehicles",
+    "weight": "10 lb",
+    "cost": "5 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 5 cp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "antitoxin-vial",
+    "name": "Antitoxin (Vial)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "50 gp",
+    "desc": "A creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour. It confers no benefit to undead or constructs.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 50 gp\n- Weight: -\n\nA creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour. It confers no benefit to undead or constructs.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "arrow",
+    "name": "Arrow",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "backpack",
+    "name": "Backpack",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "bagpipes",
+    "name": "Bagpipes",
+    "type": "Tools",
+    "weight": "6 lb",
+    "cost": "30 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 30 gp\n- Weight: 6 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "ball-bearings-bag-of-1000",
+    "name": "Ball Bearings (Bag Of 1,000)",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "1 gp",
+    "desc": "As an action, you can spill these tiny metal balls from their pouch to cover a level, square area that is 10 feet on a side.\nA creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall prone.\nA creature moving through the area at half speed doesn't need to make the save.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 2 lb\n\nAs an action, you can spill these tiny metal balls from their pouch to cover a level, square area that is 10 feet on a side.\nA creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall prone.\nA creature moving through the area at half speed doesn't need to make the save.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-breastplate",
+    "name": "Barding  Breastplate",
+    "type": "Mounts and Vehicles",
+    "weight": "40 lb",
+    "cost": "1600 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 1600 gp\n- Weight: 40 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-chain-mail",
+    "name": "Barding  Chain Mail",
+    "type": "Mounts and Vehicles",
+    "weight": "110 lb",
+    "cost": "300 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 300 gp\n- Weight: 110 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-chain-shirt",
+    "name": "Barding  Chain Shirt",
+    "type": "Mounts and Vehicles",
+    "weight": "40 lb",
+    "cost": "200 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 200 gp\n- Weight: 40 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-half-plate",
+    "name": "Barding  Half Plate",
+    "type": "Mounts and Vehicles",
+    "weight": "80 lb",
+    "cost": "3000 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 3000 gp\n- Weight: 80 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-hide",
+    "name": "Barding  Hide",
+    "type": "Mounts and Vehicles",
+    "weight": "24 lb",
+    "cost": "40 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 40 gp\n- Weight: 24 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-leather",
+    "name": "Barding  Leather",
+    "type": "Mounts and Vehicles",
+    "weight": "20 lb",
+    "cost": "40 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 40 gp\n- Weight: 20 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-padded",
+    "name": "Barding  Padded",
+    "type": "Mounts and Vehicles",
+    "weight": "16 lb",
+    "cost": "20 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 20 gp\n- Weight: 16 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-plate",
+    "name": "Barding  Plate",
+    "type": "Mounts and Vehicles",
+    "weight": "130 lb",
+    "cost": "6000 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 6000 gp\n- Weight: 130 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-ring-mail",
+    "name": "Barding  Ring Mail",
+    "type": "Mounts and Vehicles",
+    "weight": "80 lb",
+    "cost": "12 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 12 gp\n- Weight: 80 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-scale-mail",
+    "name": "Barding  Scale Mail",
+    "type": "Mounts and Vehicles",
+    "weight": "90 lb",
+    "cost": "200 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 200 gp\n- Weight: 90 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-splint",
+    "name": "Barding  Splint",
+    "type": "Mounts and Vehicles",
+    "weight": "120 lb",
+    "cost": "800 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 800 gp\n- Weight: 120 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barding-studded-leather",
+    "name": "Barding  Studded Leather",
+    "type": "Mounts and Vehicles",
+    "weight": "26 lb",
+    "cost": "180 gp",
+    "desc": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 180 gp\n- Weight: 26 lb\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "barrel",
+    "name": "Barrel",
+    "type": "Adventuring Gear",
+    "weight": "70 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 70 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "basket",
+    "name": "Basket",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "4 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 4 sp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "battleaxe",
+    "name": "Battleaxe",
+    "type": "Weapon",
+    "weight": "4 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 10 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "bedroll",
+    "name": "Bedroll",
+    "type": "Adventuring Gear",
+    "weight": "7 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 7 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "bell",
+    "name": "Bell",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "bit-and-bridle",
+    "name": "Bit And Bridle",
+    "type": "Mounts and Vehicles",
+    "weight": "1 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 2 gp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "blanket",
+    "name": "Blanket",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "5 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "block-and-tackle",
+    "name": "Block And Tackle",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "1 gp",
+    "desc": "A set of pulleys with a cable threaded through them and a hook to attach to objects, a block and tackle allows you to hoist up to four times the weight you can normally lift.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 5 lb\n\nA set of pulleys with a cable threaded through them and a hook to attach to objects, a block and tackle allows you to hoist up to four times the weight you can normally lift.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "block-of-incense",
+    "name": "Block Of Incense",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "A block of incense, typically found in a priest's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nA block of incense, typically found in a priest's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "blowgun-needle",
+    "name": "Blowgun Needle",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "blowgun",
+    "name": "Blowgun",
+    "type": "Weapon",
+    "weight": "1 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 10 gp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "book",
+    "name": "Book",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "25 gp",
+    "desc": "A book might contain poetry, historical accounts, information pertaining to a particular field of lore, diagrams and notes on gnomish contraptions, or just about anything else that can be represented using text or pictures. A book of spells is a spellbook (described later in this section).",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 5 lb\n\nA book might contain poetry, historical accounts, information pertaining to a particular field of lore, diagrams and notes on gnomish contraptions, or just about anything else that can be represented using text or pictures. A book of spells is a spellbook (described later in this section).\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "bottle-glass",
+    "name": "Bottle, Glass",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "breastplate",
+    "name": "Breastplate",
+    "type": "Armor",
+    "weight": "20 lb",
+    "cost": "400 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 400 gp\n- Weight: 20 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "brewers-supplies",
+    "name": "Brewer'S Supplies",
+    "type": "Tools",
+    "weight": "9 lb",
+    "cost": "20 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 20 gp\n- Weight: 9 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "bucket",
+    "name": "Bucket",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "5 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 cp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "burglars-pack",
+    "name": "Burglar'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "16 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 16 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "calligraphers-supplies",
+    "name": "Calligrapher'S Supplies",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "10 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 10 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "caltrops",
+    "name": "Caltrops",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "5 cp",
+    "desc": "As an action, you can spread a bag of caltrops to cover a square area that is 5 feet on a side.\nAny creature that enters the area must succeed on a DC 15 Dexterity saving throw or stop moving this turn and take 1 piercing damage.\nTaking this damage reduces the creature's walking speed by 10 feet until the creature regains at least 1 hit point.\nA creature moving through the area at half speed doesn't need to make the save.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 cp\n- Weight: 2 lb\n\nAs an action, you can spread a bag of caltrops to cover a square area that is 5 feet on a side.\nAny creature that enters the area must succeed on a DC 15 Dexterity saving throw or stop moving this turn and take 1 piercing damage.\nTaking this damage reduces the creature's walking speed by 10 feet until the creature regains at least 1 hit point.\nA creature moving through the area at half speed doesn't need to make the save.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "camel",
+    "name": "Camel",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 50 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "candle",
+    "name": "Candle",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 cp",
+    "desc": "For 1 hour, a candle sheds bright light in a 5-foot radius and dim light for an additional 5 feet.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 cp\n- Weight: -\n\nFor 1 hour, a candle sheds bright light in a 5-foot radius and dim light for an additional 5 feet.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "carpenters-tools",
+    "name": "Carpenter'S Tools",
+    "type": "Tools",
+    "weight": "6 lb",
+    "cost": "8 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 8 gp\n- Weight: 6 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "carriage",
+    "name": "Carriage",
+    "type": "Mounts and Vehicles",
+    "weight": "600 lb",
+    "cost": "100 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 100 gp\n- Weight: 600 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "cart",
+    "name": "Cart",
+    "type": "Mounts and Vehicles",
+    "weight": "200 lb",
+    "cost": "15 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 15 gp\n- Weight: 200 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "cartographers-tools",
+    "name": "Cartographer'S Tools",
+    "type": "Tools",
+    "weight": "6 lb",
+    "cost": "15 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 15 gp\n- Weight: 6 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "case-crossbow-bolt",
+    "name": "Case, Crossbow Bolt",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 gp",
+    "desc": "This wooden case can hold up to twenty crossbow bolts.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 1 lb\n\nThis wooden case can hold up to twenty crossbow bolts.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "case-map-or-scroll",
+    "name": "Case, Map Or Scroll",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 gp",
+    "desc": "This cylindrical leather case can hold up to ten rolled-up sheets of paper or five rolled-up sheets of parchment.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 1 lb\n\nThis cylindrical leather case can hold up to ten rolled-up sheets of paper or five rolled-up sheets of parchment.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "censer",
+    "name": "Censer",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "A censer, typically found in a priest's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nA censer, typically found in a priest's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "chain-10-feet",
+    "name": "Chain (10 Feet)",
+    "type": "Adventuring Gear",
+    "weight": "10 lb",
+    "cost": "5 gp",
+    "desc": "A chain has 10 hit points. It can be burst with a successful DC 20 Strength check.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 10 lb\n\nA chain has 10 hit points. It can be burst with a successful DC 20 Strength check.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "chain-mail",
+    "name": "Chain Mail",
+    "type": "Armor",
+    "weight": "55 lb",
+    "cost": "75 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 75 gp\n- Weight: 55 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "chain-shirt",
+    "name": "Chain Shirt",
+    "type": "Armor",
+    "weight": "20 lb",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 50 gp\n- Weight: 20 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "chalk-1-piece",
+    "name": "Chalk (1 Piece)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 cp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "chariot",
+    "name": "Chariot",
+    "type": "Mounts and Vehicles",
+    "weight": "100 lb",
+    "cost": "250 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 250 gp\n- Weight: 100 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "chest",
+    "name": "Chest",
+    "type": "Adventuring Gear",
+    "weight": "25 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 25 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "climbers-kit",
+    "name": "Climber'S Kit",
+    "type": "Adventuring Gear",
+    "weight": "12 lb",
+    "cost": "25 gp",
+    "desc": "A climber's kit includes special pitons, boot tips, gloves, and a harness. You can use the climber's kit as an action to anchor yourself; when you do, you can't fall more than 25 feet from the point where you anchored yourself, and you can't climb more than 25 feet away from that point without undoing the anchor.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 12 lb\n\nA climber's kit includes special pitons, boot tips, gloves, and a harness. You can use the climber's kit as an action to anchor yourself; when you do, you can't fall more than 25 feet from the point where you anchored yourself, and you can't climb more than 25 feet away from that point without undoing the anchor.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "clothes-common",
+    "name": "Clothes, Common",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "5 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "clothes-costume",
+    "name": "Clothes, Costume",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "clothes-fine",
+    "name": "Clothes, Fine",
+    "type": "Adventuring Gear",
+    "weight": "6 lb",
+    "cost": "15 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 15 gp\n- Weight: 6 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "clothes-travelers",
+    "name": "Clothes, Traveler'S",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "club",
+    "name": "Club",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "1 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 1 sp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "cobblers-tools",
+    "name": "Cobbler'S Tools",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "5 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 5 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "component-pouch",
+    "name": "Component Pouch",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "25 gp",
+    "desc": "A component pouch is a small, watertight leather belt pouch that has compartments to hold all the material components and other special items you need to cast your spells, except for those components that have a specific cost (as indicated in a spell's description).",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 2 lb\n\nA component pouch is a small, watertight leather belt pouch that has compartments to hold all the material components and other special items you need to cast your spells, except for those components that have a specific cost (as indicated in a spell's description).\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "cooks-utensils",
+    "name": "Cook'S Utensils",
+    "type": "Tools",
+    "weight": "8 lb",
+    "cost": "1 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 1 gp\n- Weight: 8 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "crossbow-bolt",
+    "name": "Crossbow Bolt",
+    "type": "Adventuring Gear",
+    "weight": "1.5 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 1.5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "crossbow-hand",
+    "name": "Crossbow, Hand",
+    "type": "Weapon",
+    "weight": "3 lb",
+    "cost": "75 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 75 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "crossbow-heavy",
+    "name": "Crossbow, Heavy",
+    "type": "Weapon",
+    "weight": "18 lb",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 50 gp\n- Weight: 18 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "crossbow-light",
+    "name": "Crossbow, Light",
+    "type": "Weapon",
+    "weight": "5 lb",
+    "cost": "25 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 25 gp\n- Weight: 5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "crowbar",
+    "name": "Crowbar",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "2 gp",
+    "desc": "Using a crowbar grants advantage to Strength checks where the crowbar's leverage can be applied.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 5 lb\n\nUsing a crowbar grants advantage to Strength checks where the crowbar's leverage can be applied.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "crystal",
+    "name": "Crystal",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "10 gp",
+    "desc": "An arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 1 lb\n\nAn arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "dagger",
+    "name": "Dagger",
+    "type": "Weapon",
+    "weight": "1 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 2 gp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "dart",
+    "name": "Dart",
+    "type": "Weapon",
+    "weight": "0.25 lb",
+    "cost": "5 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 cp\n- Weight: 0.25 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "dice-set",
+    "name": "Dice Set",
+    "type": "Tools",
+    "weight": "-",
+    "cost": "1 sp",
+    "desc": "This item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante). A few common examples appear on the Tools table, but other kinds of gaming sets exist. If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 1 sp\n- Weight: -\n\nThis item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante). A few common examples appear on the Tools table, but other kinds of gaming sets exist. If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "diplomats-pack",
+    "name": "Diplomat'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "39 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 39 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "disguise-kit",
+    "name": "Disguise Kit",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "25 gp",
+    "desc": "This pouch of cosmetics, hair dye, and small props lets you create disguises that change your physical appearance. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to create a visual disguise.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 3 lb\n\nThis pouch of cosmetics, hair dye, and small props lets you create disguises that change your physical appearance. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to create a visual disguise.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "donkey",
+    "name": "Donkey",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "8 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 8 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "drum",
+    "name": "Drum",
+    "type": "Tools",
+    "weight": "3 lb",
+    "cost": "6 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 6 gp\n- Weight: 3 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "dulcimer",
+    "name": "Dulcimer",
+    "type": "Tools",
+    "weight": "10 lb",
+    "cost": "25 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 25 gp\n- Weight: 10 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "dungeoneers-pack",
+    "name": "Dungeoneer'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "12 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 12 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "elephant",
+    "name": "Elephant",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "200 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 200 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "emblem",
+    "name": "Emblem",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "5 gp",
+    "desc": "A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic.\nAppendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: -\n\nA holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic.\nAppendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "entertainers-pack",
+    "name": "Entertainer'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "40 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 40 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "explorers-pack",
+    "name": "Explorer'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "fishing-tackle",
+    "name": "Fishing Tackle",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "1 gp",
+    "desc": "This kit includes a wooden rod, silken line, corkwood bobbers, steel hooks, lead sinkers, velvet lures, and narrow netting.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 4 lb\n\nThis kit includes a wooden rod, silken line, corkwood bobbers, steel hooks, lead sinkers, velvet lures, and narrow netting.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "flail",
+    "name": "Flail",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 10 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "flask-or-tankard",
+    "name": "Flask Or Tankard",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "2 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 cp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "flute",
+    "name": "Flute",
+    "type": "Tools",
+    "weight": "1 lb",
+    "cost": "2 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 2 gp\n- Weight: 1 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "forgery-kit",
+    "name": "Forgery Kit",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "15 gp",
+    "desc": "This small box contains a variety of papers and parchments, pens and inks, seals and sealing wax, gold and silver leaf, and other supplies necessary to create convincing forgeries of physical documents. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to create a physical forgery of a document.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 15 gp\n- Weight: 5 lb\n\nThis small box contains a variety of papers and parchments, pens and inks, seals and sealing wax, gold and silver leaf, and other supplies necessary to create convincing forgeries of physical documents. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to create a physical forgery of a document.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "galley",
+    "name": "Galley",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "30000 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 30000 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "glaive",
+    "name": "Glaive",
+    "type": "Weapon",
+    "weight": "6 lb",
+    "cost": "20 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 20 gp\n- Weight: 6 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "glassblowers-tools",
+    "name": "Glassblower'S Tools",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "30 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 30 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "grappling-hook",
+    "name": "Grappling Hook",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "greataxe",
+    "name": "Greataxe",
+    "type": "Weapon",
+    "weight": "7 lb",
+    "cost": "30 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 30 gp\n- Weight: 7 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "greatclub",
+    "name": "Greatclub",
+    "type": "Weapon",
+    "weight": "10 lb",
+    "cost": "2 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 2 sp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "greatsword",
+    "name": "Greatsword",
+    "type": "Weapon",
+    "weight": "6 lb",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 50 gp\n- Weight: 6 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "halberd",
+    "name": "Halberd",
+    "type": "Weapon",
+    "weight": "6 lb",
+    "cost": "20 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 20 gp\n- Weight: 6 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "half-plate-armor",
+    "name": "Half Plate Armor",
+    "type": "Armor",
+    "weight": "40 lb",
+    "cost": "750 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 750 gp\n- Weight: 40 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "hammer-sledge",
+    "name": "Hammer, Sledge",
+    "type": "Adventuring Gear",
+    "weight": "10 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "hammer",
+    "name": "Hammer",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "handaxe",
+    "name": "Handaxe",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "healers-kit",
+    "name": "Healer'S Kit",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "5 gp",
+    "desc": "This kit is a leather pouch containing bandages, salves, and splints. The kit has ten uses. As an action, you can expend one use of the kit to stabilize a creature that has 0 hit points, without needing to make a Wisdom (Medicine) check.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 3 lb\n\nThis kit is a leather pouch containing bandages, salves, and splints. The kit has ten uses. As an action, you can expend one use of the kit to stabilize a creature that has 0 hit points, without needing to make a Wisdom (Medicine) check.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "herbalism-kit",
+    "name": "Herbalism Kit",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "5 gp",
+    "desc": "This kit contains a variety of instruments such as clippers, mortar and pestle, and pouches and vials used by herbalists to create remedies and potions. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to identify or apply herbs. Also, proficiency with this kit is required to create antitoxin and potions of healing.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 3 lb\n\nThis kit contains a variety of instruments such as clippers, mortar and pestle, and pouches and vials used by herbalists to create remedies and potions. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to identify or apply herbs. Also, proficiency with this kit is required to create antitoxin and potions of healing.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "hide-armor",
+    "name": "Hide Armor",
+    "type": "Armor",
+    "weight": "12 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 10 gp\n- Weight: 12 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "holy-water-flask",
+    "name": "Holy Water (Flask)",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "25 gp",
+    "desc": "As an action, you can splash the contents of this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. In either case, make a ranged attack against a target creature, treating the holy water as an improvised weapon.\nIf the target is a fiend or undead, it takes 2d6 radiant damage.\nA cleric or paladin may create holy water by performing a special ritual.\nThe ritual takes 1 hour to perform, uses 25 gp worth of powdered silver, and requires the caster to expend a 1st-level spell slot.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 1 lb\n\nAs an action, you can splash the contents of this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. In either case, make a ranged attack against a target creature, treating the holy water as an improvised weapon.\nIf the target is a fiend or undead, it takes 2d6 radiant damage.\nA cleric or paladin may create holy water by performing a special ritual.\nThe ritual takes 1 hour to perform, uses 25 gp worth of powdered silver, and requires the caster to expend a 1st-level spell slot.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "horn",
+    "name": "Horn",
+    "type": "Tools",
+    "weight": "2 lb",
+    "cost": "3 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 3 gp\n- Weight: 2 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "horse-draft",
+    "name": "Horse, Draft",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 50 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "horse-riding",
+    "name": "Horse, Riding",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "75 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 75 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "hourglass",
+    "name": "Hourglass",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "25 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 25 gp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "hunting-trap",
+    "name": "Hunting Trap",
+    "type": "Adventuring Gear",
+    "weight": "25 lb",
+    "cost": "5 gp",
+    "desc": "When you use your action to set it, this trap forms a saw-toothed steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground.\nA creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 piercing damage and stop moving. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet long).\nA creature can use its action to make a DC 13 Strength check, freeing itself or another creature within its reach on a success. Each failed check deals 1 piercing damage to the trapped creature.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 25 lb\n\nWhen you use your action to set it, this trap forms a saw-toothed steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground.\nA creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 piercing damage and stop moving. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet long).\nA creature can use its action to make a DC 13 Strength check, freeing itself or another creature within its reach on a success. Each failed check deals 1 piercing damage to the trapped creature.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "ink-1-ounce-bottle",
+    "name": "Ink (1 Ounce Bottle)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "ink-pen",
+    "name": "Ink Pen",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "2 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 cp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "javelin",
+    "name": "Javelin",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "5 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 sp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "jewelers-tools",
+    "name": "Jeweler'S Tools",
+    "type": "Tools",
+    "weight": "2 lb",
+    "cost": "25 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 25 gp\n- Weight: 2 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "jug-or-pitcher",
+    "name": "Jug Or Pitcher",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "2 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 cp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "keelboat",
+    "name": "Keelboat",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "3000 gp",
+    "desc": "Keelboats and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can't be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A rowboat weighs 100 pounds, in case adventurers carry it over land.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 3000 gp\n- Weight: -\n\nKeelboats and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can't be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A rowboat weighs 100 pounds, in case adventurers carry it over land.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "ladder-10-foot",
+    "name": "Ladder (10 Foot)",
+    "type": "Adventuring Gear",
+    "weight": "25 lb",
+    "cost": "1 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 sp\n- Weight: 25 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lamp",
+    "name": "Lamp",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "5 sp",
+    "desc": "A lamp casts bright light in a 15-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: 1 lb\n\nA lamp casts bright light in a 15-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lance",
+    "name": "Lance",
+    "type": "Weapon",
+    "weight": "6 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 10 gp\n- Weight: 6 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lantern-bullseye",
+    "name": "Lantern, Bullseye",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "10 gp",
+    "desc": "A bullseye lantern casts bright light in a 60-foot cone and dim light for an additional 60 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 2 lb\n\nA bullseye lantern casts bright light in a 60-foot cone and dim light for an additional 60 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lantern-hooded",
+    "name": "Lantern, Hooded",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "5 gp",
+    "desc": "A hooded lantern casts bright light in a 30-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil. As an action, you can lower the hood, reducing the light to dim light in a 5-foot radius.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 2 lb\n\nA hooded lantern casts bright light in a 30-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil. As an action, you can lower the hood, reducing the light to dim light in a 5-foot radius.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "leather-armor",
+    "name": "Leather Armor",
+    "type": "Armor",
+    "weight": "10 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 10 gp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "leatherworkers-tools",
+    "name": "Leatherworker'S Tools",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "5 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 5 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "light-hammer",
+    "name": "Light Hammer",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 2 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "little-bag-of-sand",
+    "name": "Little Bag Of Sand",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "A small bag of sand, typically found in a scholar's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nA small bag of sand, typically found in a scholar's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lock",
+    "name": "Lock",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "10 gp",
+    "desc": "A key is provided with the lock. Without the key, a creature proficient with thieves' tools can pick this lock with a successful DC 15 Dexterity check. Your GM may decide that better locks are available for higher prices.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 1 lb\n\nA key is provided with the lock. Without the key, a creature proficient with thieves' tools can pick this lock with a successful DC 15 Dexterity check. Your GM may decide that better locks are available for higher prices.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "longbow",
+    "name": "Longbow",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 50 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "longship",
+    "name": "Longship",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "10000 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 10000 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "longsword",
+    "name": "Longsword",
+    "type": "Weapon",
+    "weight": "3 lb",
+    "cost": "15 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 15 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lute",
+    "name": "Lute",
+    "type": "Tools",
+    "weight": "2 lb",
+    "cost": "35 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 35 gp\n- Weight: 2 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "lyre",
+    "name": "Lyre",
+    "type": "Tools",
+    "weight": "2 lb",
+    "cost": "30 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 30 gp\n- Weight: 2 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "mace",
+    "name": "Mace",
+    "type": "Weapon",
+    "weight": "4 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "magnifying-glass",
+    "name": "Magnifying Glass",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "100 gp",
+    "desc": "This lens allows a closer look at small objects. It is also useful as a substitute for flint and steel when starting fires. Lighting a fire with a magnifying glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.\nA magnifying glass grants advantage on any ability check made to appraise or inspect an item that is small or highly detailed.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 100 gp\n- Weight: -\n\nThis lens allows a closer look at small objects. It is also useful as a substitute for flint and steel when starting fires. Lighting a fire with a magnifying glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.\nA magnifying glass grants advantage on any ability check made to appraise or inspect an item that is small or highly detailed.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "manacles",
+    "name": "Manacles",
+    "type": "Adventuring Gear",
+    "weight": "6 lb",
+    "cost": "2 gp",
+    "desc": "These metal restraints can bind a Small or Medium creature. Escaping the manacles requires a successful DC 20 Dexterity check. Breaking them requires a successful DC 20 Strength check.\nEach set of manacles comes with one key. Without the key, a creature proficient with thieves' tools can pick the manacles' lock with a successful DC 15 Dexterity check. Manacles have 15 hit points.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 6 lb\n\nThese metal restraints can bind a Small or Medium creature. Escaping the manacles requires a successful DC 20 Dexterity check. Breaking them requires a successful DC 20 Strength check.\nEach set of manacles comes with one key. Without the key, a creature proficient with thieves' tools can pick the manacles' lock with a successful DC 15 Dexterity check. Manacles have 15 hit points.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "masons-tools",
+    "name": "Mason'S Tools",
+    "type": "Tools",
+    "weight": "8 lb",
+    "cost": "10 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 10 gp\n- Weight: 8 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "mastiff",
+    "name": "Mastiff",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "25 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 25 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "maul",
+    "name": "Maul",
+    "type": "Weapon",
+    "weight": "10 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 10 gp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "mess-kit",
+    "name": "Mess Kit",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "2 sp",
+    "desc": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 sp\n- Weight: 1 lb\n\nThis tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "mirror-steel",
+    "name": "Mirror, Steel",
+    "type": "Adventuring Gear",
+    "weight": "0.5 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 0.5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "morningstar",
+    "name": "Morningstar",
+    "type": "Weapon",
+    "weight": "4 lb",
+    "cost": "15 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 15 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "mule",
+    "name": "Mule",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "8 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 8 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "navigators-tools",
+    "name": "Navigator'S Tools",
+    "type": "Tools",
+    "weight": "2 lb",
+    "cost": "25 gp",
+    "desc": "This set of instruments is used for navigation at sea. Proficiency with navigator's tools lets you chart a ship's course and follow navigation charts. In addition, these tools allow you to add your proficiency bonus to any ability check you make to avoid getting lost at sea.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 25 gp\n- Weight: 2 lb\n\nThis set of instruments is used for navigation at sea. Proficiency with navigator's tools lets you chart a ship's course and follow navigation charts. In addition, these tools allow you to add your proficiency bonus to any ability check you make to avoid getting lost at sea.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "net",
+    "name": "Net",
+    "type": "Weapon",
+    "weight": "3 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 1 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "oil-flask",
+    "name": "Oil (Flask)",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 sp",
+    "desc": "Oil usually comes in a clay flask that holds 1 pint.\nAs an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon.\nOn a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil.\nYou can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level.\nIf lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 sp\n- Weight: 1 lb\n\nOil usually comes in a clay flask that holds 1 pint.\nAs an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon.\nOn a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil.\nYou can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level.\nIf lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "orb",
+    "name": "Orb",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "20 gp",
+    "desc": "An arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 20 gp\n- Weight: 3 lb\n\nAn arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "padded-armor",
+    "name": "Padded Armor",
+    "type": "Armor",
+    "weight": "8 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 5 gp\n- Weight: 8 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "painters-supplies",
+    "name": "Painter'S Supplies",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "10 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 10 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pan-flute",
+    "name": "Pan Flute",
+    "type": "Tools",
+    "weight": "2 lb",
+    "cost": "12 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 12 gp\n- Weight: 2 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "paper-one-sheet",
+    "name": "Paper (One Sheet)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "2 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 sp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "parchment-one-sheet",
+    "name": "Parchment (One Sheet)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 sp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "perfume-vial",
+    "name": "Perfume (Vial)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pick-miners",
+    "name": "Pick, Miner'S",
+    "type": "Adventuring Gear",
+    "weight": "10 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pike",
+    "name": "Pike",
+    "type": "Weapon",
+    "weight": "18 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 gp\n- Weight: 18 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "piton",
+    "name": "Piton",
+    "type": "Adventuring Gear",
+    "weight": "0.25 lb",
+    "cost": "5 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 cp\n- Weight: 0.25 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "plate-armor",
+    "name": "Plate Armor",
+    "type": "Armor",
+    "weight": "65 lb",
+    "cost": "1500 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 1500 gp\n- Weight: 65 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "playing-card-set",
+    "name": "Playing Card Set",
+    "type": "Tools",
+    "weight": "-",
+    "cost": "5 sp",
+    "desc": "This item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante). A few common examples appear on the Tools table, but other kinds of gaming sets exist. If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 5 sp\n- Weight: -\n\nThis item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante). A few common examples appear on the Tools table, but other kinds of gaming sets exist. If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "poison-basic-vial",
+    "name": "Poison, Basic (Vial)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "100 gp",
+    "desc": "You can use the poison in this vial to coat one slashing or piercing weapon or up to three pieces of ammunition. Applying the poison takes an action. A creature hit by the poisoned weapon or ammunition must make a DC 10 Constitution saving throw or take 1d4 poison damage. Once applied, the poison retains potency for 1 minute before drying.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 100 gp\n- Weight: -\n\nYou can use the poison in this vial to coat one slashing or piercing weapon or up to three pieces of ammunition. Applying the poison takes an action. A creature hit by the poisoned weapon or ammunition must make a DC 10 Constitution saving throw or take 1d4 poison damage. Once applied, the poison retains potency for 1 minute before drying.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "poisoners-kit",
+    "name": "Poisoner'S Kit",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "50 gp",
+    "desc": "A poisoner's kit includes the vials, chemicals, and other equipment necessary for the creation of poisons. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to craft or use poisons.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 50 gp\n- Weight: 2 lb\n\nA poisoner's kit includes the vials, chemicals, and other equipment necessary for the creation of poisons. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to craft or use poisons.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pole-10-foot",
+    "name": "Pole (10 Foot)",
+    "type": "Adventuring Gear",
+    "weight": "7 lb",
+    "cost": "5 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 cp\n- Weight: 7 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pony",
+    "name": "Pony",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "30 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 30 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pot-iron",
+    "name": "Pot, Iron",
+    "type": "Adventuring Gear",
+    "weight": "10 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 10 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "potters-tools",
+    "name": "Potter'S Tools",
+    "type": "Tools",
+    "weight": "3 lb",
+    "cost": "10 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 10 gp\n- Weight: 3 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "pouch",
+    "name": "Pouch",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "5 sp",
+    "desc": "A cloth or leather pouch can hold up to 20 sling bullets or 50 blowgun needles, among other things. A compartmentalized pouch for holding spell components is called a component pouch (described earlier in this section).",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: 1 lb\n\nA cloth or leather pouch can hold up to 20 sling bullets or 50 blowgun needles, among other things. A compartmentalized pouch for holding spell components is called a component pouch (described earlier in this section).\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "priests-pack",
+    "name": "Priest'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "19 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 19 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "quarterstaff",
+    "name": "Quarterstaff",
+    "type": "Weapon",
+    "weight": "4 lb",
+    "cost": "2 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 2 sp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "quiver",
+    "name": "Quiver",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 gp",
+    "desc": "A quiver can hold up to 20 arrows.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 1 lb\n\nA quiver can hold up to 20 arrows.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "ram-portable",
+    "name": "Ram, Portable",
+    "type": "Adventuring Gear",
+    "weight": "35 lb",
+    "cost": "4 gp",
+    "desc": "You can use a portable ram to break down doors. When doing so, you gain a +4 bonus on the Strength check. One other character can help you use the ram, giving you advantage on this check.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 4 gp\n- Weight: 35 lb\n\nYou can use a portable ram to break down doors. When doing so, you gain a +4 bonus on the Strength check. One other character can help you use the ram, giving you advantage on this check.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "rapier",
+    "name": "Rapier",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "25 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 25 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "rations-1-day",
+    "name": "Rations (1 Day)",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "5 sp",
+    "desc": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: 2 lb\n\nRations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "reliquary",
+    "name": "Reliquary",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "5 gp",
+    "desc": "A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic.\nAppendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 2 lb\n\nA holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic.\nAppendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "ring-mail",
+    "name": "Ring Mail",
+    "type": "Armor",
+    "weight": "40 lb",
+    "cost": "30 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 30 gp\n- Weight: 40 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "robes",
+    "name": "Robes",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "rod",
+    "name": "Rod",
+    "type": "Adventuring Gear",
+    "weight": "2 lb",
+    "cost": "10 gp",
+    "desc": "An arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 2 lb\n\nAn arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "rope-hempen-50-feet",
+    "name": "Rope, Hempen (50 Feet)",
+    "type": "Adventuring Gear",
+    "weight": "10 lb",
+    "cost": "1 gp",
+    "desc": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: 10 lb\n\nRope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "rope-silk-50-feet",
+    "name": "Rope, Silk (50 Feet)",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "10 gp",
+    "desc": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 5 lb\n\nRope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "rowboat",
+    "name": "Rowboat",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "50 gp",
+    "desc": "Keelboats and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can't be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A rowboat weighs 100 pounds, in case adventurers carry it over land.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 50 gp\n- Weight: -\n\nKeelboats and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can't be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A rowboat weighs 100 pounds, in case adventurers carry it over land.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sack",
+    "name": "Sack",
+    "type": "Adventuring Gear",
+    "weight": "0.5 lb",
+    "cost": "1 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 cp\n- Weight: 0.5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "saddle-exotic",
+    "name": "Saddle, Exotic",
+    "type": "Mounts and Vehicles",
+    "weight": "50 lb",
+    "cost": "60 gp",
+    "desc": "An exotic saddle is required for riding any aquatic or flying mount.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 60 gp\n- Weight: 50 lb\n\nAn exotic saddle is required for riding any aquatic or flying mount.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "saddle-military",
+    "name": "Saddle, Military",
+    "type": "Mounts and Vehicles",
+    "weight": "30 lb",
+    "cost": "20 gp",
+    "desc": "A military saddle braces the rider, helping you keep your seat on an active mount in battle. It gives you advantage on any check you make to remain mounted.",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 20 gp\n- Weight: 30 lb\n\nA military saddle braces the rider, helping you keep your seat on an active mount in battle. It gives you advantage on any check you make to remain mounted.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "saddle-pack",
+    "name": "Saddle, Pack",
+    "type": "Mounts and Vehicles",
+    "weight": "15 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 5 gp\n- Weight: 15 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "saddle-riding",
+    "name": "Saddle, Riding",
+    "type": "Mounts and Vehicles",
+    "weight": "25 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 10 gp\n- Weight: 25 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "saddlebags",
+    "name": "Saddlebags",
+    "type": "Mounts and Vehicles",
+    "weight": "8 lb",
+    "cost": "4 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 4 gp\n- Weight: 8 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sailing-ship",
+    "name": "Sailing Ship",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "10000 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 10000 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "scale-mail",
+    "name": "Scale Mail",
+    "type": "Armor",
+    "weight": "45 lb",
+    "cost": "50 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 50 gp\n- Weight: 45 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "scale-merchants",
+    "name": "Scale, Merchant'S",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "5 gp",
+    "desc": "A scale includes a small balance, pans, and a suitable assortment of weights up to 2 pounds. With it, you can measure the exact weight of small objects, such as raw precious metals or trade goods, to help determine their worth.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 3 lb\n\nA scale includes a small balance, pans, and a suitable assortment of weights up to 2 pounds. With it, you can measure the exact weight of small objects, such as raw precious metals or trade goods, to help determine their worth.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "scholars-pack",
+    "name": "Scholar'S Pack",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "40 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 40 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "scimitar",
+    "name": "Scimitar",
+    "type": "Weapon",
+    "weight": "3 lb",
+    "cost": "25 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 25 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sealing-wax",
+    "name": "Sealing Wax",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "5 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "shawm",
+    "name": "Shawm",
+    "type": "Tools",
+    "weight": "1 lb",
+    "cost": "2 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 2 gp\n- Weight: 1 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "shield",
+    "name": "Shield",
+    "type": "Armor",
+    "weight": "6 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 10 gp\n- Weight: 6 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "shortbow",
+    "name": "Shortbow",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "25 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 25 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "shortsword",
+    "name": "Shortsword",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "10 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 10 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "shovel",
+    "name": "Shovel",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sickle",
+    "name": "Sickle",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 1 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "signal-whistle",
+    "name": "Signal Whistle",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "5 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 cp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "signet-ring",
+    "name": "Signet Ring",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sled",
+    "name": "Sled",
+    "type": "Mounts and Vehicles",
+    "weight": "300 lb",
+    "cost": "20 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 20 gp\n- Weight: 300 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sling-bullet",
+    "name": "Sling Bullet",
+    "type": "Adventuring Gear",
+    "weight": "1.5 lb",
+    "cost": "4 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 4 cp\n- Weight: 1.5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sling",
+    "name": "Sling",
+    "type": "Weapon",
+    "weight": "-",
+    "cost": "1 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 1 sp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "small-knife",
+    "name": "Small Knife",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "A small knife, typically found in a scholar's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nA small knife, typically found in a scholar's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "smiths-tools",
+    "name": "Smith'S Tools",
+    "type": "Tools",
+    "weight": "8 lb",
+    "cost": "20 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 20 gp\n- Weight: 8 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "soap",
+    "name": "Soap",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "2 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 cp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "spear",
+    "name": "Spear",
+    "type": "Weapon",
+    "weight": "3 lb",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 1 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "spellbook",
+    "name": "Spellbook",
+    "type": "Adventuring Gear",
+    "weight": "3 lb",
+    "cost": "50 gp",
+    "desc": "Essential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 50 gp\n- Weight: 3 lb\n\nEssential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "spike-iron",
+    "name": "Spike, Iron",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "1 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 sp\n- Weight: 5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "splint-armor",
+    "name": "Splint Armor",
+    "type": "Armor",
+    "weight": "60 lb",
+    "cost": "200 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 200 gp\n- Weight: 60 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "sprig-of-mistletoe",
+    "name": "Sprig Of Mistletoe",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 gp",
+    "desc": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: -\n\nA druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "spyglass",
+    "name": "Spyglass",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1000 gp",
+    "desc": "Objects viewed through a spyglass are magnified to twice their size.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1000 gp\n- Weight: 1 lb\n\nObjects viewed through a spyglass are magnified to twice their size.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "stabling-1-day",
+    "name": "Stabling (1 Day)",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "5 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 5 sp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "staff",
+    "name": "Staff",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "5 gp",
+    "desc": "An arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 4 lb\n\nAn arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "string-10-feet",
+    "name": "String (10 Feet)",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "A 10-foot length of string, typically found in a burglar's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nA 10-foot length of string, typically found in a burglar's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "studded-leather-armor",
+    "name": "Studded Leather Armor",
+    "type": "Armor",
+    "weight": "13 lb",
+    "cost": "45 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Armor\n- Cost: 45 gp\n- Weight: 13 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "tent-two-person",
+    "name": "Tent, Two Person",
+    "type": "Adventuring Gear",
+    "weight": "20 lb",
+    "cost": "2 gp",
+    "desc": "A simple and portable canvas shelter, a tent sleeps two.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 gp\n- Weight: 20 lb\n\nA simple and portable canvas shelter, a tent sleeps two.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "thieves-tools",
+    "name": "Thieves' Tools",
+    "type": "Tools",
+    "weight": "1 lb",
+    "cost": "25 gp",
+    "desc": "This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 25 gp\n- Weight: 1 lb\n\nThis set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "tinderbox",
+    "name": "Tinderbox",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "5 sp",
+    "desc": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch--or anything else with abundant, exposed fuel--takes an action.\nLighting any other fire takes 1 minute.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 sp\n- Weight: 1 lb\n\nThis small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch--or anything else with abundant, exposed fuel--takes an action.\nLighting any other fire takes 1 minute.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "tinkers-tools",
+    "name": "Tinker'S Tools",
+    "type": "Tools",
+    "weight": "10 lb",
+    "cost": "50 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 50 gp\n- Weight: 10 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "torch",
+    "name": "Torch",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 cp",
+    "desc": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 cp\n- Weight: 1 lb\n\nA torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "totem",
+    "name": "Totem",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 gp",
+    "desc": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: -\n\nA druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "trident",
+    "name": "Trident",
+    "type": "Weapon",
+    "weight": "4 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 gp\n- Weight: 4 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "vestments",
+    "name": "Vestments",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "0 cp",
+    "desc": "Religious clothing, typically found in a priest's pack.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 0 cp\n- Weight: -\n\nReligious clothing, typically found in a priest's pack.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "vial",
+    "name": "Vial",
+    "type": "Adventuring Gear",
+    "weight": "-",
+    "cost": "1 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "viol",
+    "name": "Viol",
+    "type": "Tools",
+    "weight": "1 lb",
+    "cost": "30 gp",
+    "desc": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 30 gp\n- Weight: 1 lb\n\nSeveral of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "wagon",
+    "name": "Wagon",
+    "type": "Mounts and Vehicles",
+    "weight": "400 lb",
+    "cost": "35 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 35 gp\n- Weight: 400 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "wand",
+    "name": "Wand",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "10 gp",
+    "desc": "An arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 1 lb\n\nAn arcane focus is a special item--an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item--designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "war-pick",
+    "name": "War Pick",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "5 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 5 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "warhammer",
+    "name": "Warhammer",
+    "type": "Weapon",
+    "weight": "2 lb",
+    "cost": "15 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 15 gp\n- Weight: 2 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "warhorse",
+    "name": "Warhorse",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "400 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 400 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "warship",
+    "name": "Warship",
+    "type": "Mounts and Vehicles",
+    "weight": "-",
+    "cost": "25000 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Mounts and Vehicles\n- Cost: 25000 gp\n- Weight: -\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "waterskin",
+    "name": "Waterskin",
+    "type": "Adventuring Gear",
+    "weight": "5 lb",
+    "cost": "2 sp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 2 sp\n- Weight: 5 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "weavers-tools",
+    "name": "Weaver'S Tools",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "1 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 1 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "whetstone",
+    "name": "Whetstone",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "1 cp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 1 cp\n- Weight: 1 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "whip",
+    "name": "Whip",
+    "type": "Weapon",
+    "weight": "3 lb",
+    "cost": "2 gp",
+    "desc": "",
+    "body": "## Overview\n\n- Category: Weapon\n- Cost: 2 gp\n- Weight: 3 lb\n\n\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "woodcarvers-tools",
+    "name": "Woodcarver'S Tools",
+    "type": "Tools",
+    "weight": "5 lb",
+    "cost": "1 gp",
+    "desc": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+    "body": "## Overview\n\n- Category: Tools\n- Cost: 1 gp\n- Weight: 5 lb\n\nThese special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "wooden-staff",
+    "name": "Wooden Staff",
+    "type": "Adventuring Gear",
+    "weight": "4 lb",
+    "cost": "5 gp",
+    "desc": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 5 gp\n- Weight: 4 lb\n\nA druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "yew-wand",
+    "name": "Yew Wand",
+    "type": "Adventuring Gear",
+    "weight": "1 lb",
+    "cost": "10 gp",
+    "desc": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "body": "## Overview\n\n- Category: Adventuring Gear\n- Cost: 10 gp\n- Weight: 1 lb\n\nA druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.\n\n## Description\n\n## Additional Details",
+    "source": "SRD"
+  },
+  {
+    "slug": "devlins-staff-of-striking",
+    "name": "Devlin's Staff of Striking",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Devlin's Staff of Striking",
+    "source": "Tomb of Annihilation"
+  },
+  {
+    "slug": "charred-wand-of-magic-missiles",
+    "name": "Charred Wand of Magic Missiles",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Charred Wand of Magic Missiles",
+    "source": "Waterdeep Dragon Heist"
+  },
+  {
+    "slug": "horn-of-the-endless-maze",
+    "name": "Horn of the Endless Maze",
+    "type": "Instrument",
+    "weight": null,
+    "cost": null,
+    "desc": "You can use an action to blow this horn. In response, warrior spirits from the Abyss appear within 60 feet of you. These spirits look like minotaurs, and use the berserker statistics. They return to Abyss after 1 hour or when they drop to 0 hit points. Once you use the horn, it can't be used again until 7 days have passed.",
+    "body": "# Horn of the Endless Maze\n\nYou can use an action to blow this horn. In response, warrior spirits from the Abyss appear within 60 feet of you. These spirits look like minotaurs, and use the berserker statistics. They return to Abyss after 1 hour or when they drop to 0 hit points. Once you use the horn, it can't be used again until 7 days have passed.\n\nThe horn summons 3d4 + 3 berserker. To use the horn, you must be proficient with all simple weapons.\n\nIf you blow the horn without meeting its requirement, the summoned berserker attack you. If you meet the requirement, they are friendly to you and your companions and follow your commands.",
+    "source": "Waterdeep Dungeon of the Mad Mage"
+  },
+  {
+    "slug": "cloak-of-billowing",
+    "name": "Cloak of Billowing",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Cloak of Billowing",
+    "source": "WttHC"
+  },
+  {
+    "slug": "dread-helm",
+    "name": "Dread Helm",
+    "type": null,
+    "weight": null,
+    "cost": null,
+    "desc": "",
+    "body": "# Dread Helm",
+    "source": "WttHC"
+  }
+]
