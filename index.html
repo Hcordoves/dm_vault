@@ -2185,8 +2185,16 @@ const CR_STAT = {
   "27": {hp:693, dpr:257, atk:4}, "28": {hp:738, dpr:275, atk:4},
   "29": {hp:783, dpr:293, atk:4}, "30": {hp:828, dpr:311, atk:5},
 };
-function crStat(cr) { return CR_STAT[String(cr)] || {hp:10,dpr:5,atk:1}; }
-function crToXP(cr) { return CR_XP[String(cr)] || 0; }
+// Some monsters store fractional CRs as decimals ("0.25"), others as fractions ("1/4").
+// Turn either form into the table key ("1/4", "2", …); anything else is left as is.
+function crKey(cr) {
+  const s = String(cr).trim();
+  if (!/^\d+(\.\d+)?$/.test(s)) return s;
+  const n = parseFloat(s);
+  return n === 0.125 ? "1/8" : n === 0.25 ? "1/4" : n === 0.5 ? "1/2" : String(n);
+}
+function crStat(cr) { return CR_STAT[crKey(cr)] || {hp:10,dpr:5,atk:1}; }
+function crToXP(cr) { return CR_XP[crKey(cr)] || 0; }
 
 // ── Encounter state ────────────────────────────────────────────────
 let encounterMonsters = []; // [{slug, name, cr, xp, count}]
