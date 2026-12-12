@@ -988,6 +988,7 @@ tr:hover .enc-add-btn { opacity: 1; pointer-events: all; }
 
     <button class="home-btn active" id="btn-home" onclick="goHome()">⌂ Home</button>
     <button class="home-btn" id="btn-party" onclick="openPartyModal()">👥 Party</button>
+    <button class="home-btn" id="btn-encounter" aria-expanded="false" onclick="toggleEncounterCalc()">⚔ Encounter Calculator</button>
     <div id="nav-section-label" style="padding:0 14px;font-size:13px;color:var(--text-dim);display:none;align-items:center;gap:8px;height:100%;"></div>
 
     <div class="nav-right">
@@ -1310,6 +1311,7 @@ function goHome() {
   document.getElementById("body").style.display      = "none";
   document.getElementById("btn-home").classList.add("active");
   document.getElementById("nav-section-label").style.display = "none";
+  syncEncounterBtn();
 }
 
 async function navigate(sec) {
@@ -1328,6 +1330,7 @@ async function navigate(sec) {
   document.getElementById("data-table").dataset.section = sec; // phone CSS hides some columns per section
   document.getElementById("body").classList.remove("filters-open");
   setMenu(false);
+  syncEncounterBtn();
 
   document.getElementById("page-title").innerHTML = `${cfg.icon} <span>${cfg.title}</span>`;
   document.getElementById("search-input").value   = "";
@@ -2224,6 +2227,7 @@ function encRemove(slug) {
     encPanelOpen = false;
   }
   renderEncounter();
+  syncEncounterBtn();
 }
 function clearEncounter() {
   encounterMonsters = [];
@@ -2231,12 +2235,39 @@ function clearEncounter() {
   document.getElementById("enc-panel").classList.remove("open");
   encPanelOpen = false;
   renderEncounter();
+  syncEncounterBtn();
 }
 function toggleEncPanel() {
   encPanelOpen = !encPanelOpen;
   document.getElementById("enc-panel").classList.toggle("open", encPanelOpen);
   document.getElementById("enc-chevron").textContent = encPanelOpen ? "▼" : "▲";
   if (encPanelOpen) { renderEncParty(); renderEncounter(); }
+  // An empty calculator (opened from the nav button) goes away again when collapsed
+  if (!encPanelOpen && !encounterMonsters.length) {
+    document.getElementById("encounter-bar").classList.remove("visible");
+  }
+  syncEncounterBtn();
+}
+
+// Nav button: opens the calculator even with no monsters added; tapping again closes it.
+// From the Home page it opens the Monsters list first, since that's where monsters are added.
+async function toggleEncounterCalc() {
+  const bar = document.getElementById("encounter-bar");
+  if (bar.classList.contains("visible") && encPanelOpen &&
+      document.getElementById("body").style.display !== "none") {
+    toggleEncPanel();
+    return;
+  }
+  if (document.getElementById("body").style.display === "none") await navigate("monsters");
+  bar.classList.add("visible");
+  if (!encPanelOpen) toggleEncPanel();
+}
+function syncEncounterBtn() {
+  const on = encPanelOpen && document.getElementById("encounter-bar").classList.contains("visible")
+          && document.getElementById("body").style.display !== "none";
+  const btn = document.getElementById("btn-encounter");
+  btn.classList.toggle("active", on);
+  btn.setAttribute("aria-expanded", on);
 }
 function encMultiplier(n) {
   if (n <= 1) return 1; if (n === 2) return 1.5;
@@ -2300,7 +2331,7 @@ function renderEncounter() {
         <button onclick="encChangeCount('${e.slug}',1)">+</button>
       </div>
       <button class="enc-remove" onclick="encRemove('${e.slug}')" title="Remove">×</button>
-    </div>`).join("") || `<div style="font-size:13px;color:var(--text-dim);padding:8px 0;font-style:italic">No monsters added yet.</div>`;
+    </div>`).join("") || `<div style="font-size:13px;color:var(--text-dim);padding:8px 0;font-style:italic">Add monsters from the Monsters list to build an encounter.</div>`;
 
   // ── Monster totals ────────────────────────────────────────────
   const totalCount  = encounterMonsters.reduce((s,e) => s + e.count, 0);
