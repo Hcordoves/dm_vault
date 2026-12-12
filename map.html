@@ -237,6 +237,60 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(-
 ::-webkit-scrollbar { width: 5px; }
 ::-webkit-scrollbar-track { background: var(--bg2); }
 ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+/* Menu button only appears on phones */
+.menu-btn { display: none; }
+
+/* ── Phones and small tablets ────────────────────────────────
+   Everything below applies only to screens 760px wide or less.
+   The desktop layout above is untouched. */
+@media (max-width: 760px) {
+  #app { height: 100vh; height: 100dvh; }
+
+  /* Top bar: title plus a menu button; the controls open as a drop-down */
+  #topbar { flex-wrap: wrap; height: auto; padding: 0; gap: 0; }
+  /* Title takes the whole first row (beside the menu button), so the
+     menu's buttons always wrap onto their own row below it */
+  .top-brand { flex: 1 0 calc(100% - 54px); min-width: 0; padding: 8px 14px; }
+  .top-logo { font-size: 14px; white-space: normal; }
+  .top-divider, .top-instructions { display: none; }
+  .menu-btn {
+    display: flex; flex-direction: column; justify-content: center; gap: 5px;
+    width: 44px; height: 44px; margin-right: 10px; padding: 0 11px;
+    background: none; border: 1px solid var(--border2); border-radius: 4px; cursor: pointer;
+  }
+  .menu-btn span { display: block; height: 2px; background: var(--red-lite); border-radius: 1px; transition: transform .2s, opacity .2s; }
+  #app.menu-open .menu-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  #app.menu-open .menu-btn span:nth-child(2) { opacity: 0; }
+  #app.menu-open .menu-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* Wiki link and Place Pin show as a row inside the open menu */
+  #back-btn, #pin-mode-btn { display: none; }
+  #app.menu-open #back-btn,
+  #app.menu-open #pin-mode-btn {
+    display: flex; justify-content: center; flex: 1;
+    margin: 0 0 10px 10px; padding: 10px 12px; font-size: 13px;
+  }
+  #app.menu-open #pin-mode-btn { margin-right: 10px; }
+
+  /* The map fills the screen; the location list drops down over it */
+  #body { position: relative; }
+  #sidebar {
+    display: none; position: absolute; top: 0; left: 0; right: 0;
+    width: 100%; max-height: 65%; z-index: 1100;
+    border-right: none; border-bottom: 1px solid var(--border2);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+  }
+  #app.menu-open #sidebar { display: flex; }
+  #sidebar-search { font-size: 16px; } /* stops iPhone zooming in on focus */
+  .sidebar-tab { padding: 8px 4px; font-size: 12px; }
+  .loc-item { padding: 11px 14px; }
+  .loc-action-btn { padding: 7px 10px; font-size: 13px; }
+
+  #placing-indicator { max-width: calc(100% - 24px); white-space: normal; text-align: center; }
+  #no-map-msg { padding: 20px; }
+  #no-map-msg code { max-width: 100%; overflow-wrap: anywhere; }
+}
 </style>
 </head>
 <body>
@@ -244,10 +298,13 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(-
 
   <!-- Top bar -->
   <div id="topbar">
-    <div>
+    <div class="top-brand">
       <div class="top-logo">Knights of Legend <span>— World Map</span></div>
       <div class="top-sub">Forgotten Realms · Faerûn</div>
     </div>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
     <div class="top-divider"></div>
     <a href="players/index.html" id="back-btn">← Player Wiki</a>
     <div class="top-divider"></div>
@@ -405,6 +462,16 @@ async function removePin(slug) {
   writePins(pins);
 }
 
+// ── Phone menu ────────────────────────────────────────────────────
+// The menu-open class only changes anything on phone-width screens.
+function setMenu(open) {
+  document.getElementById("app").classList.toggle("menu-open", open);
+  document.getElementById("menu-btn").setAttribute("aria-expanded", open);
+  if (map) setTimeout(() => map.invalidateSize(), 50);
+}
+function toggleMenu() { setMenu(!document.getElementById("app").classList.contains("menu-open")); }
+function closeMenu()  { if (document.getElementById("app").classList.contains("menu-open")) setMenu(false); }
+
 // ── Map interactions ──────────────────────────────────────────────
 function togglePinMode() {
   pinMode = !pinMode;
@@ -425,6 +492,7 @@ function startPlacing(slug) {
   el.classList.add("visible");
   document.getElementById("map-container").style.cursor = "crosshair";
   map.closePopup();
+  closeMenu(); // on phones, get the list out of the way so the map can be tapped
 }
 
 function onMapClick(e) {
@@ -623,6 +691,7 @@ function locItemClick(slug) {
 
 function focusLocation(slug) {
   if (!pins[slug] || !markers[slug]) return;
+  closeMenu(); // on phones, show the map instead of the list
   const pos = pins[slug];
   map.setView([pos.lat, pos.lng], 1, { animate: true });
   openPopup(slug, markers[slug]);

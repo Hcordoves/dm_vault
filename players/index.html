@@ -553,6 +553,68 @@ html, body { height: 100%; background: var(--bg); color: var(--text); font-famil
 ::-webkit-scrollbar { width: 5px; }
 ::-webkit-scrollbar-track { background: var(--bg2); }
 ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+/* Menu button only appears on phones */
+.menu-btn { display: none; }
+
+/* ── Phones and small tablets ────────────────────────────────
+   Everything below applies only to screens 760px wide or less.
+   The desktop layout above is untouched. */
+@media (max-width: 760px) {
+  html, body { height: auto; }
+  body { overflow-x: hidden; }
+
+  /* Top bar: title plus a menu button; the tabs open as a drop-down list */
+  #topbar { flex-wrap: wrap; padding: 0; }
+  .top-brand { padding: 10px 16px; margin-right: 0; flex: 1; min-width: 0; }
+  .top-brand .title { font-size: 15px; white-space: normal; }
+  .top-divider, .top-era { display: none; }
+  .menu-btn {
+    display: flex; flex-direction: column; justify-content: center; gap: 5px;
+    width: 44px; height: 44px; margin-right: 10px; padding: 0 11px;
+    background: none; border: 1px solid var(--border2); border-radius: 4px; cursor: pointer;
+  }
+  .menu-btn span { display: block; height: 2px; background: var(--gold); border-radius: 1px; transition: transform .2s, opacity .2s; }
+  #topbar.menu-open .menu-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  #topbar.menu-open .menu-btn span:nth-child(2) { opacity: 0; }
+  #topbar.menu-open .menu-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-tabs { display: none; width: 100%; flex: none; flex-direction: column; gap: 0; padding: 4px 0 8px; border-top: 1px solid var(--border); }
+  #topbar.menu-open .nav-tabs { display: flex; }
+  .nav-tab { text-align: left; padding: 13px 18px; font-size: 13px; border-radius: 0; }
+  .nav-tab.active { border-left: 3px solid var(--gold-dark); padding-left: 15px; }
+
+  /* The page scrolls normally instead of inside fixed-height panes */
+  #body { display: block; height: auto; overflow: visible; }
+  #content { overflow: visible; }
+
+  /* The card grid already lists everything, so the sidebar list is hidden */
+  #sidebar { display: none; }
+
+  /* Tighter page padding */
+  #home-view { padding: 20px 16px 48px; }
+  #cards-view, #sessions-view, #party-view, #notes-view { padding: 18px 16px 40px; }
+
+  /* "Where we are" table: label above value */
+  .status-card td { display: block; padding: 2px 4px; }
+  .status-card td:first-child { width: auto; padding-top: 10px; }
+  .status-card tr:first-child td:first-child { padding-top: 2px; }
+
+  /* Two cards per row, shorter portraits */
+  .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .card-image { height: 130px; }
+  .card-body { padding: 10px; }
+  .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* Notes form fields stack */
+  .notes-form-row { flex-direction: column; }
+
+  /* Detail panel opens full screen, above the top bar */
+  #detail-panel { top: 0; width: 100%; max-width: 100%; border-left: none; z-index: 200; }
+  .detail-content { padding: 16px 16px 32px; }
+
+  /* Nothing wider than the screen */
+  img, table, input, textarea, select { max-width: 100%; }
+}
 </style>
 </head>
 <body>
@@ -564,8 +626,12 @@ html, body { height: 100%; background: var(--bg); color: var(--text); font-famil
       <div class="title">⚔ Tale of the Unnamed Heroes</div>
       <div class="subtitle">Knights of Legend · Player Wiki</div>
     </div>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false"
+      onclick="const t=document.getElementById('topbar');const o=t.classList.toggle('menu-open');this.setAttribute('aria-expanded',o)">
+      <span></span><span></span><span></span>
+    </button>
     <div class="top-divider"></div>
-    <div class="nav-tabs">
+    <div class="nav-tabs" onclick="if(event.target.closest('.nav-tab')){document.getElementById('topbar').classList.remove('menu-open');document.getElementById('menu-btn').setAttribute('aria-expanded','false')}">
       <button class="nav-tab active" data-section="home"     onclick="showSection('home')">Home</button>
       <button class="nav-tab"        data-section="sessions" onclick="showSection('sessions')">Sessions</button>
       <button class="nav-tab"        data-section="party"    onclick="showSection('party')">The Party</button>
