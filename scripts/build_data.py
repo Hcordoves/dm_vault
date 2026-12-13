@@ -1,15 +1,21 @@
 """
 build_data.py — DM Vault data builder
 Fetches all standard content from the open5e API and writes compact JSON
-files to static/data/ for GitHub Pages hosting.
+files to this repo's data/ folder (the one the site reads) for GitHub Pages hosting.
 
-Run from the dm_site folder:
-    python scripts/build_data.py
+Also copies your campaign content (NPCs, locations) from the dm_site cache
+folder to data/.
 
-Also copies your campaign content (NPCs, locations) from cache/ to static/data/.
+Run from anywhere:
+    python scripts/build_data.py --cache "<path to dm_site>\\cache"
+
+The cache folder can also be set with the DM_SITE_CACHE environment variable.
+Without either, it looks for a "cache" folder next to this repo's folder.
 """
 
+import argparse
 import json
+import os
 import shutil
 import sys
 import time
@@ -18,7 +24,8 @@ from pathlib import Path
 
 OPEN5E = "https://api.open5e.com/v1"
 OUT    = Path(__file__).parent.parent / "data"
-CACHE  = Path(__file__).parent.parent.parent / "cache"
+DEFAULT_CACHE = Path(os.environ.get("DM_SITE_CACHE") or Path(__file__).parent.parent.parent / "cache")
+CACHE  = DEFAULT_CACHE  # replaced by --cache in main()
 
 # How many items to fetch per page
 PAGE_SIZE = 5000
@@ -56,8 +63,16 @@ def fetch_all(endpoint: str) -> list:
 
 
 def main():
+    global CACHE
+    parser = argparse.ArgumentParser(description="Build the DM Vault data files in data/.")
+    parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE,
+                        help="dm_site cache folder with npcs.json and locations.json "
+                             "(default: DM_SITE_CACHE, or a 'cache' folder next to this repo)")
+    CACHE = parser.parse_args().cache
+
     OUT.mkdir(parents=True, exist_ok=True)
-    print(f"Output folder: {OUT}\n")
+    print(f"Output folder: {OUT}")
+    print(f"Cache folder:  {CACHE}\n")
 
     # ── open5e sections ────────────────────────────────────────────
     for endpoint, filename in ENDPOINTS.items():
@@ -80,9 +95,9 @@ def main():
             data = json.loads(dst.read_text(encoding="utf-8"))
             print(f"  → {name}.json: {len(data)} entries")
         else:
-            print(f"  WARNING: cache/{name}.json not found — skipping")
+            print(f"  WARNING: {src} not found — skipping (use --cache to point at the dm_site cache folder)")
 
-    print("\nDone! Commit static/data/ to GitHub to publish the data.")
+    print("\nDone! Commit data/ to GitHub to publish the data.")
 
 
 if __name__ == "__main__":
