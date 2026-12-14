@@ -2,8 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Tale of the Unnamed Heroes — Player Wiki</title>
+<!-- Installable app: manifest, icons, iPhone home-screen tags -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c9a84c">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Unnamed Heroes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -625,6 +634,23 @@ html, body { height: 100%; background: var(--bg); color: var(--text); font-famil
   .cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .quick-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* Installed on a phone, the app runs full screen: keep the top bar and the
+   detail panel clear of the iPhone notch/status bar and rounded corners.
+   (env() is 0 in a normal browser tab, so nothing changes there.) */
+#topbar {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+@media (max-width: 760px), (pointer: coarse) and (max-height: 500px) {
+  #topbar {
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+  #detail-topbar { padding-top: calc(14px + env(safe-area-inset-top, 0px)); }
+  #content { padding-bottom: env(safe-area-inset-bottom, 0px); }
+}
 </style>
 </head>
 <body>
@@ -649,7 +675,7 @@ html, body { height: 100%; background: var(--bg); color: var(--text); font-famil
       <button class="nav-tab"        data-section="locations"onclick="showSection('locations')">Locations</button>
       <button class="nav-tab"        data-section="factions" onclick="showSection('factions')">Factions</button>
       <button class="nav-tab"        data-section="notes"    onclick="showSection('notes')">Notes</button>
-      <button class="nav-tab"        data-section="map"      onclick="window.open('../map.html','_blank')">Map</button>
+      <button class="nav-tab"        data-section="map"      onclick="location.href='map.html'">Map</button>
     </div>
     <div class="top-era">1508 DR · Chapter 4</div>
   </div>
@@ -1229,6 +1255,12 @@ function renderNotesSection() {
   const authorEl = document.getElementById("note-author");
   if (authorEl && !authorEl.value && savedAuthor) authorEl.value = savedAuthor;
 
+  if (FIREBASE_CONFIG && (!navigator.onLine || typeof firebase === "undefined")) {
+    showNotesOffline();
+    return;
+  }
+  setNotesFormEnabled(true);
+
   if (!FIREBASE_CONFIG) {
     document.getElementById("notes-list").innerHTML = `
       <div class="notes-setup-msg">
@@ -1279,7 +1311,34 @@ function renderNotesSection() {
   }
 }
 
+// Notes live in Firebase, so they need the internet. Offline, the list and
+// the form are replaced by a short message; they come back when online.
+function showNotesOffline() {
+  const container = document.getElementById("notes-list");
+  if (container) container.innerHTML =
+    `<div class="notes-empty notes-offline">📡 Notes need a connection.<br>They'll be back when you're online.</div>`;
+  setNotesFormEnabled(false);
+}
+
+function setNotesFormEnabled(on) {
+  ["note-author", "note-category", "note-text", "note-submit"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.disabled = !on;
+  });
+}
+
+window.addEventListener("offline", () => {
+  if (currentSection === "notes") showNotesOffline();
+});
+window.addEventListener("online", () => {
+  if (currentSection !== "notes") return;
+  // Opened offline before the Firebase scripts were ever saved: reload to get them.
+  if (typeof firebase === "undefined") { location.reload(); return; }
+  renderNotesSection();
+});
+
 function renderNotesList() {
+  if (!navigator.onLine) { showNotesOffline(); return; }
   const filtered = notesFilter === "all"
     ? allNotes
     : allNotes.filter(n => n.category === notesFilter);
@@ -1380,5 +1439,6 @@ function escapeAttr(str) {
 document.addEventListener("keydown", function(e) { if (e.key === "Escape") closeDetail(); });
 init();
 </script>
+<script src="pwa.js"></script>
 </body>
 </html>

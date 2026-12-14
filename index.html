@@ -2,9 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Knights of Legend — DM Vault</title>
-<link rel="icon" type="image/png" href="favicon.png" onerror="this.remove()">
+<!-- Installable app "KOL DM Vault" (separate from the player app in players/) -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c53131">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="KOL DM Vault">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -968,6 +976,20 @@ tr:hover .enc-add-btn { opacity: 1; pointer-events: all; }
   #enc-panel { max-height: 45vh; }
   .char-class-input { flex-basis: 0; } /* name and class share one row when sideways */
 }
+
+/* Full-screen app on a phone: keep bars clear of the notch, status bar and
+   home indicator. (env() is 0 in a normal browser tab.) */
+#topnav {
+  height: calc(50px + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+@media (max-width: 760px), (pointer: coarse) and (max-height: 500px) {
+  #topnav { height: auto; }
+  .panel-close-bar { padding-top: calc(6px + env(safe-area-inset-top, 0px)); }
+  #encounter-bar { padding-bottom: env(safe-area-inset-bottom, 0px); }
+}
 </style>
 </head>
 <body>
@@ -1274,7 +1296,7 @@ async function loadSystems() {
 function setSystem(id) { system = id; navigate(section); }
 
 function goToMap() {
-  window.open('map.html', '_blank');
+  window.open('players/map.html', '_blank');
 }
 
 // ── Navigation ────────────────────────────────────────────────────
@@ -2604,6 +2626,17 @@ function savePartyModal() {
   closePartyModal();
   encResourceState = {}; // reset resource states on party save
   if (encPanelOpen) { renderEncParty(); renderEncounter(); }
+}
+</script>
+<script>
+// Installable app: register the DM service worker (sw.js) and check for a
+// newer version whenever the app comes back to the screen.
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js", { scope: "./", updateViaCache: "none" }).then(reg => {
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") reg.update().catch(() => {});
+    });
+  }).catch(e => console.warn("Service worker not registered:", e));
 }
 </script>
 </body>

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Stamp a new VERSION into the service workers (players/sw.js, sw.js) when the
+# files they serve change, so installed apps pick up every push.
+# Enabled with: git config core.hooksPath .githooks
+for py in python python3 py; do
+  if command -v "$py" >/dev/null 2>&1 && "$py" -c "import sys" >/dev/null 2>&1; then
+    exec "$py" scripts/stamp_sw_versions.py
+  fi
+done
+echo "pre-commit: Python not found; service worker versions were not updated." >&2
+exit 1
